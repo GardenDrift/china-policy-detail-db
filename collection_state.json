@@ -1,0 +1,65 @@
+{
+  "processed": {
+    "github:git@github.com:GardenDrift/china-policy-db.git:otherfile:27037560": "success",
+    "github:git@github.com:GardenDrift/china-policy-db.git:otherfile:27033381": "success",
+    "github:git@github.com:GardenDrift/china-policy-db.git:otherfile:27032872": "success",
+    "github:git@github.com:GardenDrift/china-policy-db.git:bumenfile:27034233": "success",
+    "github:git@github.com:GardenDrift/china-policy-db.git:bumenfile:27034159": "success",
+    "github:git@github.com:GardenDrift/china-policy-db.git:bumenfile:27034143": "success",
+    "github:git@github.com:GardenDrift/china-policy-db.git:bumenfile:27034141": "success",
+    "github:git@github.com:GardenDrift/china-policy-db.git:bumenfile:27015607": "success",
+    "github:git@github.com:GardenDrift/china-policy-db.git:otherfile:27007713": "success",
+    "github:git@github.com:GardenDrift/china-policy-db.git:otherfile:27003359": "success"
+  },
+  "batches": [
+    {
+      "path": "batches/20261210T061653629769Z.jsonl.gz",
+      "sha256": "672fdb1c40360949cfb221bb5958bba44aa200bf3d26c91974de1ab3457dc375",
+      "records": 10,
+      "source": {
+        "commit": "3f09ec2e22762abaef0dfb665c4a9722480d803c",
+        "manifest": {
+          "datasets": {
+            "gov_policy": {
+              "csv_path": "gov_policy/parsed/policy_documents.csv",
+              "first_pub_date": "2005-01-10",
+              "jsonl_path": "gov_policy/parsed/policy_documents.jsonl",
+              "last_pub_date": "2026-12-08",
+              "record_count": 36589
+            },
+            "pboc_ops": {
+              "csv_path": "pboc_ops/parsed/articles.csv",
+              "first_pub_date": "2004-01-05",
+              "jsonl_path": "pboc_ops/parsed/articles.jsonl",
+              "last_pub_date": "2026-12-09",
+              "record_count": 5326
+            }
+          },
+          "generated_at": "2026-12-09T06:52:31+00:00",
+          "schema_version": 1
+        },
+        "index_sha256": "c1d0a8537a2d273984ab7f4436c2f72c30bc0029ee04d95d2b0b76a08bd66781",
+        "fields": [
+          "article_id",
+          "category",
+          "category_id",
+          "childtype",
+          "index",
+          "parsed_at",
+          "pcode",
+          "pub_date",
+          "puborg",
+          "raw_id",
+          "raw_ptime",
+          "raw_pubtime",
+          "raw_sha256",
+          "source",
+          "summary",
+          "title",
+          "url"
+        ],
+        "count": 36589
+      }
+    }
+  ]
+}
