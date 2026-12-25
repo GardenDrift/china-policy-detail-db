@@ -1,0 +1,743 @@
+国家标准化管理委员会关于下达《数据中心能效限定值及能效等级》等360项国家标准外文版计划的通知
+
+各有关部门办公厅（办公室、综合司）：
+
+经研究，国家标准化管理委员会决定下达《数据中心能效限定值及能效等级》等360项国家标准外文版计划（附后），包括6项强制性国家标准外文版计划、353项推荐性国家标准外文版计划、1项国家标准指导性技术文件外文版计划。本批国家标准外文版计划包括英语346项、德语1项、俄语4项、法语1项、柬埔寨语1项、葡萄牙语2项、日语4项、越南语1项。
+
+请你单位按要求做好国家标准外文版的组织翻译、征求意见和技术审查工作，加强与有关方面的协调，广泛听取意见，确保国家标准外文版的质量和水平。
+
+国家标准化管理委员会
+
+2022年12月28日
+
+（此件公开发布）
+
+附件：
+
+360项国家标准外文版计划项目汇总表
+
+360项国家标准外文版计划项目汇总表
+
+序号 | 外文版项目计划编号 | 国家标准/计划编号 | 国家标准/计划名称 | 外文名称 | 翻译语种 | 主管部门 | 归口单位 | 翻译承担单位 | 完成周期
+
+1 | W20223035 | GB 40879-2021 | 数据中心能效限定值及能效等级 | Maximum allowable values of energy efficiency and energy efficiency grades for data centers | 英语 | 国家标准化管理委员会 | 全国能源基础与管理标准化技术委员会 | 中国标准化研究院 | 一年
+
+2 | W20223037 | 20205239-Q-624 | 浅（滩）海石油设施检验规程 | The Survey Codefor Petroleum Facilities in Beach-shallow Water | 英语 | 国家标准化管理委员会 | 全国石油天然气标准化技术委员会 | 中石化胜利海上石油工程技术检验有限公司 | 与中文标准同步
+
+3 | W20223039 | 20205248-Q-624 | 石油天然气工业  浅(滩)海钢质固定平台安全规则 | Safety rules for steel fixed platform in shallow water and shoal | 英语 | 国家标准化管理委员会 | 全国石油天然气标准化技术委员会 | 中国石油化工股份有限公司胜利油田分公司 | 与中文标准同步
+
+4 | W20223034 | 20205242-Q-624 | 油气输送管道完整性管理规范 | Oil and gas pipeline integrity management specification | 英语 | 国家标准化管理委员会 | 全国石油天然气标准化技术委员会 | 国家管网北方管道公司 | 与中文标准同步
+
+5 | W20223032 | GB 146.1-2020 | 标准轨距铁路限界 第1部分：机车车辆限界 | Gauge for standard gauge railways – Part 1: Rolling stock gauge | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+6 | W20223033 | GB 146.2-2020 | 标准轨距铁路限界 第2部分：建筑限界 | Gauge for standard gauge railways—Part 2: Structure gauge | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+7 | W20223031 | 20204842-T-339 | 民用无人驾驶航空器系统身份识别 第10部分：三维空间位置标识编码 | Identification of civil unmanned aerial vehicle system—Part 10：Three-dimensional location coding for UAV identification | 英语 | 工业和信息化部（电子） | 工业和信息化部（电子） | 北京大学时空大数据协同创新中心 | 与中文标准同步
+
+8 | W20223027 | 20205114-T-339 | 车用动力电池回收利用 管理规范 第2部分：回收服务网点 | Recovery of traction battery used in electric vehicle—management specification—part2：tack-back servie network | 英语 | 工业和信息化部 | 全国汽车标准化技术委员会 | 中国汽车技术研究中心有限公司、广东邦普循环科技有限公司 | 与中文标准同步
+
+9 | W20222953 | 20202529-T-339 | 客车定型试验规程 | Bus and Coach-Engineering approval evaluation process | 英语 | 工业和信息化部 | 全国汽车标准化技术委员会 | 郑州宇通客车股份有限公司、中国公路车辆机械有限公司 | 与中文标准同步
+
+10 | W20222957 | 20205121-T-339 | 旅居车辆  居住要求 | Leisure accommodation vehicle - Habitation requirements | 英语 | 工业和信息化部 | 全国汽车标准化技术委员会 | 交通运输部公路科学研究所、中国汽车技术研究中心有限公司 | 与中文标准同步
+
+11 | W20222938 | 20205123-T-339 | 旅居车辆  术语及其定义 | Leisure accommodation vehicles － vocabulary | 英语 | 工业和信息化部 | 全国汽车标准化技术委员会 | 中国汽车技术研究中心有限公司、交通运输部公路科学研究所 | 与中文标准同步
+
+12 | W20222952 | 20205115-T-339 | 燃料电池电动汽车 车载氢系统技术条件 | Fuel cell electric vehicles onboard hydrogen system specification | 英语 | 工业和信息化部 | 全国汽车标准化技术委员会 | 中国汽车技术研究中心有限公司、上海重塑能源科技有限公司、重庆长安新能源汽车科技有限公司、上海捷氢科技股份有限公司、重庆大学、襄阳达安汽车检测中心有限公司、上海机动车检测认证技术研究中心有限公司 | 与中文标准同步
+
+13 | W20223007 | 20204853-T-339 | 多媒体设备充电线、数据线通用规范 | Multimedia device charging line, data line general specification | 英语 | 工业和信息化部（电子） | 全国音频、视频及多媒体系统与设备标准化技术委员会 | 中国电子技术标准化研究院、深圳创维新世界科技有限公司 | 与中文标准同步
+
+14 | W20222919 | 20204889-T-469 | 电子特气 六氯乙硅烷 | Electronic specialty gas—Hexachlorodisilane | 英语 | 国家标准化管理委员会 | 全国半导体设备和材料标准化技术委员会 | 洛阳中硅高科技有限公司 | 与中文标准同步
+
+15 | W20222918 | 20204890-T-469 | 电子特气 一氧化氮 | Electronic specialty gas—Nitric oxide | 英语 | 国家标准化管理委员会 | 全国半导体设备和材料标准化技术委员会 | 大连保税区科利德化工科技开发有限公司 | 与中文标准同步
+
+16 | W20222916 | 20204891-T-469 | 硅片表面光泽度的测试方法 | Test method for surface gloss of silicon wafer | 英语 | 国家标准化管理委员会 | 全国半导体设备和材料标准化技术委员会 | 浙江金瑞泓科技股份有限公司 | 与中文标准同步
+
+17 | W20222917 | 20204893-T-469 | 碳化硅外延层厚度的测试  红外反射法 | Test method for thickness of silicon carbide epitaxial layers —Infrared reflectance method | 英语 | 国家标准化管理委员会 | 全国半导体设备和材料标准化技术委员会 | 芜湖启迪半导体有限公司 | 与中文标准同步
+
+18 | W20222866 | GB/T 41102-2021 | 包装PET瓶坯注塑成型模具系统通用技术要求 | General technical requirements for injection moulding system for PET preform in packaging field | 英语 | 国家标准化管理委员会 | 全国包装机械标准化技术委员会 | 广东星联精密机械有限公司、合肥通用机电产品检测院有限公司 | 一年
+
+19 | W20222867 | GB/T 41345-2022 | 塑料瓶盖压塑成型模具通用技术要求 | General technical requirements for compression moulding system for plastic closure in packaging field | 英语 | 国家标准化管理委员会 | 全国包装机械标准化技术委员会 | 广东星联精密机械有限公司、合肥通用机电产品检测院有限公司 | 一年
+
+20 | W20222868 | GB/T 40372-2021 | 消毒剂灌装生产线通用技术条件 | General technical specifications for disinfectant packaging line | 英语 | 国家标准化管理委员会 | 全国包装机械标准化技术委员会 | 江苏汤姆智能装备有限公司、合肥通用机电产品检测院有限公司 | 一年
+
+21 | W20222750 | GB/T 40062-2021 | 变性燃料乙醇和燃料乙醇中总无机氯的测定方法 离子色谱法 | Method for determination of total inorganic chloride in denatured fuel ethanol and fuel ethanol—Ion chromatography | 英语 | 国家标准化管理委员会 | 全国变性燃料乙醇和燃料乙醇标准化技术委员会 | 全国变性燃料乙醇和燃料乙醇标准化技术委员会 | 一年
+
+22 | W20222781 | GB/T 35727-2017 | 中低压直流配电电压导则 | Guideline for standard voltages of medium and low voltage DC distribution system | 英语 | 国家标准化管理委员会 | 全国电压电流等级和频率标准化技术委员会 | 中国科学院电工研究所、中机生产力促进中心 | 一年
+
+23 | W20222804 | GB/T 37538-2019 | 电子商务交易产品质量网上监测规范 | Specification for online monitoring of e-commerce transaction commodity | 英语 | 国家标准化管理委员会 | 全国电子业务标准化技术委员会 | 中国计量大学、杭州标准化研究院 | 一年
+
+24 | W20222698 | GB/T 30569-2014 | 直齿锥齿轮精密冷锻件  结构设计规范 | Structural design specification for precision cold forging of straight bevel gear | 英语 | 国家标准化管理委员会 | 全国锻压标准化技术委员会 | 江苏太平洋精锻科技股份有限公司、武汉理工大学、北京机电研究所有限公司 | 一年
+
+25 | W20222805 | GB/T 37795-2019 | 陶瓷滤膜装置 | Ceramic filtration membrane device | 英语 | 国家标准化管理委员会 | 全国分离膜标准化技术委员会 | 江苏久吾高科技股份有限公司 | 一年
+
+26 | W20222914 | 20202804-T-469 | 成套装置完整性管理 | Integrity management of units | 英语 | 国家标准化管理委员会 | 全国锅炉压力容器标准化技术委员会 | 合肥通用机械研究院有限公司、中国特种设备检测研究院 | 与中文标准同步
+
+27 | W20222912 | 20202807-T-469 | 承压设备介质危害分类导则 | Guidelines for classification on hazard of medium in pressure equipments | 英语 | 国家标准化管理委员会 | 全国锅炉压力容器标准化技术委员会 | 中国特种设备检测研究院、合肥通用机械研究院有限公司 | 与中文标准同步
+
+28 | W20222682 | GB/T 13922-2011 | 水处理设备性能试验 | Performance test for water treatment equipment | 英语 | 国家标准化管理委员会 | 全国锅炉压力容器标准化技术委员会 | 中国锅炉与锅炉水处理协会 | 一年
+
+29 | W20222681 | GB/T 150.1-2011 | 压力容器  第1部分：通用要求 | Pressure vessels-Part 1: General requirements | 英语 | 国家标准化管理委员会 | 全国锅炉压力容器标准化技术委员会 | 中国特种设备检测研究院 | 一年
+
+30 | W20222798 | GB/T 14190-2017 | 纤维级聚酯（PET）切片试验方法 | Test methods of fiber grade polyester（PET）chip | 英语 | 国家标准化管理委员会 | 全国化学纤维标准化技术委员会 | 中国石化仪征化纤有限责任公司 | 一年
+
+31 | W20222827 | GB/T 39489-2020 | 全尾砂膏体充填技术规范 | Technical specification for the total tailings paste backfill | 英语 | 国家标准化管理委员会 | 全国黄金标准化技术委员会 | 北京科技大学、中国恩菲工程技术有限公司、中南大学、飞翼股份有限公司、北京金诚信矿山技术研究院有限公司、长春黄金研究院有限公司、山东黄金矿业科技有限公司、伽师县铜辉矿业有限责任公司、贵州川恒化工股份有限公司、中国有色矿业集团有限公司、金川集团股份有限公司 | 一年
+
+32 | W20222967 | 20204986-T-469 | 机动车检验术语 | Terms of motor vehicle inspection | 英语 | 国家标准化管理委员会 | 全国机动车运行安全技术检测设备标准化技术委员会 | 长安大学、中国测试技术研究院、深圳市康士柏实业有限公司 | 与中文标准同步
+
+33 | W20222762 | GB/T 37050-2019 | 紧固螺纹检测体系 | Fastening screw thread gaging systems for acceptability | 英语 | 国家标准化管理委员会 | 全国螺纹标准化技术委员会 | 上海市计量测试技术研究院 | 一年
+
+34 | W20222800 | GB/T 2608-2012 | 硅砖 | Silica refractory bricks | 俄语 | 国家标准化管理委员会 | 全国耐火材料标准化技术委员会 | 中钢集团洛阳耐火材料研究院有限公司 | 一年
+
+35 | W20222799 | GB/T 22589-2017 | 镁碳砖 | Magnesia carbon bricks | 俄语 | 国家标准化管理委员会 | 全国耐火材料标准化技术委员会 | 中钢集团洛阳耐火材料研究院有限公司 | 一年
+
+36 | W20223029 | 20204877-T-469 | 车用高压储氢气瓶组合阀门 | High pressure hydrogen storage cylinder assembly valve | 英语 | 国家标准化管理委员会 | 全国气瓶标准化技术委员会 | 浙江大学 | 与中文标准同步
+
+37 | W20222915 | 20204876-T-469 | 高压氢气瓶塑料内胆和氢气相容性试验方法 | Test method for evaluating hydrogen compatibility of plastic liner of high pressure gaseous hydrogen cylinders | 英语 | 国家标准化管理委员会 | 全国气瓶标准化技术委员会 | 浙江大学 | 与中文标准同步
+
+38 | W20222920 | 20204902-T-469 | 半精炼石蜡 | Semi-refined paraffin wax | 英语 | 国家标准化管理委员会 | 全国石油产品和润滑剂标准化技术委员会 | 中国石油化工股份有限公司大连石油化工研究院 | 与中文标准同步
+
+39 | W20222768 | GB/T 34624-2017 | 全封闭型电动机-压缩机用弹簧 技术条件 | Springs installed in hermetic motor-compressor—Technical specifications | 英语 | 国家标准化管理委员会 | 全国弹簧标准化技术委员会 | 张家港市迪尔弹簧制造有限公司、中机生产力促进中心 | 一年
+
+40 | W20222807 | GB/T 15244-2013 | 微束分析  硅酸盐玻璃的定量分析  波谱法及能谱法 | Microbeam analysis Quantitative analysis of silicate glass by waelength dispersive x-ray spectrometry and energy disperisve x-ray spectrometry | 英语 | 国家标准化管理委员会 | 全国微束分析标准化技术委员会 | 中国科学院上海硅酸盐研究所 | 一年
+
+41 | W20222913 | 20202774-T-469 | 锗酸铋(BGO)晶体 痕量元素化学分析 辉光放电质谱法 | Bismuth germanate (BGO) crystal – Determination of trace elements – Glow discharge mass spectrometry method | 英语 | 国家标准化管理委员会 | 全国微束分析标准化技术委员会 | 中国科学院上海硅酸盐研究所 | 与中文标准同步
+
+42 | W20222984 | GB/T 18354-2021 | 物流术语 | Logistics terminology | 英语 | 国家标准化管理委员会 | 全国物流标准化技术委员会 | 中国物流与采购联合会、北京物资学院 | 一年
+
+43 | W20222983 | 20204963-T-469 | 医药物流质量管理审核规范 | Audit specification for quality management of pharmaceutical logistics | 英语 | 国家标准化管理委员会 | 全国物流标准化技术委员会 | 中国物流与采购联合会医药物流分会 | 与中文标准同步
+
+44 | W20222821 | GB/T 35976-2018 | 板带精整与表面处理装备 安全技术条件 | Strip finishing and processing equipment—Safety requirements | 英语 | 国家标准化管理委员会 | 全国冶金设备标准化技术委员会 | 全国冶金设备标准化技术委员会 | 一年
+
+45 | W20222820 | GB/T 34901-2017 | 冷轧带材板形闭环测控系统 | Shape closed-loop control system for cold rolling strip | 英语 | 国家标准化管理委员会 | 全国冶金设备标准化技术委员会 | 全国冶金设备标准化技术委员会 | 一年
+
+46 | W20222819 | GB/T 35981-2018 | 冶金设备 焊接吊耳 技术规范 | Metallurgical equipment—Welding lug—Technical specifications | 英语 | 国家标准化管理委员会 | 全国冶金设备标准化技术委员会 | 全国冶金设备标准化技术委员会 | 一年
+
+47 | W20222903 | 20210881-T-469 | 铸铁件交货验收通用技术条件 | Iron casting-General technical delivery requirements | 英语 | 国家标准化管理委员会 | 全国铸造标准化技术委员会 | 共享装备股份有限公司 | 与中文标准同步
+
+48 | W20222796 | GB/T 38440-2019 | 铸铁楔压强度试验方法 | Test method for penetration strength of cast iron | 英语 | 国家标准化管理委员会 | 全国铸造标准化技术委员会 | 烟台市产品质量监督检验所 | 一年
+
+49 | W20222701 | GB/T 26890-2011 | 粮油机械  磨辊磨光拉丝机 | Grain and oil machinery Grinding and fluting machine | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 河南工业大学 | 一年
+
+50 | W20222697 | GB/T 25231-2010 | 粮油机械  喷风碾米机 | Grain and oil machinery—Jet-air whitening machine | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 国粮武汉科学研究设计院有限公司 | 一年
+
+51 | W20222709 | GB/T 26891-2011 | 粮油机械  双螺旋榨油机 | Grain and oil machinery- Twin-screw press | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 国粮武汉科学研究设计院有限公司 | 一年
+
+52 | W20222699 | GB/T 34669-2017 | 粮油机械 磨辊 | Grain and oil machinery -Roll | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 河南工业大学、布勒中国 | 一年
+
+53 | W20222711 | GB/T 26897-2011 | 粮油机械 铁辊碾米机 | Grain and oil machinery—Iron roll whitener | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 国粮武汉科学研究设计院有限公司 | 一年
+
+54 | W20222710 | GB/T 35324-2017 | 粮油机械 凸齿脱胚磨 | Grain and oil machinery – Grind mill | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 国粮武汉科学研究设计院有限公司 | 一年
+
+55 | W20222700 | GB/T 35325-2017 | 粮油机械 网带初清筛 | Grain and oil machinery -- Endless screen precleaner | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 郑州中粮科研设计院有限公司、郑州中粮检测技术有限公司 | 一年
+
+56 | W20222767 | GB/T 39598-2021 | 基于极限甲醛释放量的人造板室内承载限量指南 | A guide to the limited quantity in indoor loading for wood-based panel based on its ultimate formaldehyde emission | 英语 | 国家林业和草原局 | 全国人造板标准化技术委员会 | 中国林业科学研究院木材工业研究所 | 一年
+
+57 | W20222766 | GB/T 39600-2021 | 人造板及其制品甲醛释放量分级 | Formaldehyde emission grading for wood-based panel and finishing products | 英语 | 国家林业和草原局 | 全国人造板标准化技术委员会 | 中国林业科学研究院木材工业研究所 | 一年
+
+58 | W20222934 | 20202581-T-432 | 木结构用竹材轻型墙板 | Bamboo light-quality partitions for wood construction | 英语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江省林业科学研究院、浙江工业大学工程设计集团、杭州国立工贸集团有限公司 | 与中文标准同步
+
+59 | W20222930 | 20202581-T-432 | 木结构用竹材轻型墙板 | 木構造用の軽量竹ウォールボード | 日语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江省林业科学研究院、浙江工业大学工程设计集团、杭州国立工贸集团有限公司 | 与中文标准同步
+
+60 | W20222932 | 20202581-T-432 | 木结构用竹材轻型墙板 | Panneau mural léger en bambou pour structure en b | 法语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江省林业科学研究院、浙江工业大学工程设计集团、杭州国立工贸集团有限公司 | 与中文标准同步
+
+61 | W20222931 | 20202581-T-432 | 木结构用竹材轻型墙板 | Легкая стенная плита из бамбукового материала используется для деревянных конструкций | 俄语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江省林业科学研究院、浙江工业大学工程设计集团、杭州国立工贸集团有限公司 | 与中文标准同步
+
+62 | W20222929 | 20202581-T-432 | 木结构用竹材轻型墙板 | Lichtwnde Paneel aus Bambus für den Holzstruktu | 德语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江省林业科学研究院、浙江工业大学工程设计集团、杭州国立工贸集团有限公司 | 与中文标准同步
+
+63 | W20222844 | GB/T 30365-2013 | 寝具竹炭 | Bamboo charcoal for home furnishing | 英语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江农林大学 | 一年
+
+64 | W20222845 | GB/T 30365-2013 | 寝具竹炭 | しんぐたけすみ | 日语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江农林大学 | 一年
+
+65 | W20222841 | GB/T 28669-2012 | 燃料用竹炭 | Bamboo charcoal for fuel | 英语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江农林大学 | 一年
+
+66 | W20222843 | GB/T 28669-2012 | 燃料用竹炭 | ねんりょうようたけすみ | 日语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江农林大学 | 一年
+
+67 | W20222900 | 20204641-T-432 | 竹炭板 | Bamboo charcoal based panel | 英语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江农林大学 | 与中文标准同步
+
+68 | W20222899 | 20204641-T-432 | 竹炭板 | 竹の炭の板 | 日语 | 国家林业和草原局 | 全国竹藤标准化技术委员会 | 浙江农林大学 | 与中文标准同步
+
+69 | W20222933 | GB/T 41690-2022 | 原棉异性纤维定量试验方法  手工法 | Quantitative test method for foreign fibers in raw cotton—Manual method | 英语 | 国家市场监督管理总局 | 全国纤维标准化技术委员会 | 国家纺织产品质量监督检验中心（江阴）、江苏省纤维检验局、常州市纤维检验所 | 一年
+
+70 | W20222993 | 20205073-T-424 | 海参及其制品中海参多糖的测定 高效液相色谱法 | Determination of sea cucumber polysaccharides in sea cucumber and interrelated products-----High performance liquid chromatography | 英语 | 国家市场监督管理总局 | 中国标准化研究院 | 中国海洋大学 | 与中文标准同步
+
+71 | W20222831 | GB/T 3367.1-2018 | 内燃机车词汇 第1部分：基本词汇 | Glossary of terms for diesel locomotive- Part 1 ：General terms | 英语 | 国家铁路局 | 国家铁路局 | 中车大连机车研究所有限公司 | 一年
+
+72 | W20222833 | GB/T 3367.2-2018 | 内燃机车词汇 第2部分： 柴油机 | Glossary of terms for diesel locomotive- Part 2 ：Diesel engine | 英语 | 国家铁路局 | 国家铁路局 | 中车大连机车研究所有限公司 | 一年
+
+73 | W20222834 | GB/T 3367.3-2018 | 内燃机车词汇 第3部分：车体、转向架及制动装置 | Glossary of terms for diesel locomotive- Part 3 ：Car body，bogie and brake equipment | 英语 | 国家铁路局 | 国家铁路局 | 中车大连机车研究所有限公司 | 一年
+
+74 | W20222738 | GB/T 3367.4-2018 | 内燃机车词汇 第4部分：液力传动系统 | Glossary of terms for diesel locomotive- Part 4 ：Hydraulic transmission system | 英语 | 国家铁路局 | 国家铁路局 | 中车大连所 | 一年
+
+75 | W20222740 | GB/T 3367.5-2018 | 内燃机车词汇 第5部分：辅助装置 | Glossary of terms for diesel locomotive- Part 5 ：Auxiliary devices | 英语 | 国家铁路局 | 国家铁路局 | 中车大连所 | 一年
+
+76 | W20222771 | GB/T 33259-2016 | 数字印刷质量要求及检验方法 | Quality requirements and test methods for digital printing | 英语 | 国家新闻出版署(国家版权局) | 全国印刷标准化技术委员会 | 江南大学、杭州电子科技大学、杭州电子科技大学 | 一年
+
+77 | W20222772 | GB/T 33244-2016 | 数字硬打样系统质量要求及检验方法 | Quality requirements and test methods for digital hard-copy proofing system | 英语 | 国家新闻出版署(国家版权局) | 全国印刷标准化技术委员会 | 杭州电子科技大学、杭州电子科技大学、江南大学 | 一年
+
+78 | W20222898 | GB/T 40222-2021 | 智能水电厂技术导则 | Guide for smart hydropower plant | 英语 | 中国电力企业联合会 | 中国电力企业联合会 | 南瑞集团有限公司、南京南瑞水利水电科技有限公司、国网新源控股有限公司 | 一年
+
+79 | W20222905 | GB/T 1002-2021 | 家用和类似用途单相插头插座  型式、基本参数和尺寸 | Single phase plugs and socket-outlets for household and similar purposes Types，basic parameters and dimensions | 英语 | 中国电器工业协会 | 全国电器附件标准化技术委员会 | 浙江志伦家居科技有限公司、中国电器科学研究院股份有限公司 | 一年
+
+80 | W20222826 | GB/T 11805-2019 | 水轮发电机组自动化元件（装置）及其系统基本技术条件 | General specifications of automatic control components(devices) and their related system for hydroturbine-generating sets | 英语 | 中国电器工业协会 | 全国水轮机标准化技术委员会 | 三峡机电工程技术有限公司、天津电气科学研究院有限公司、中国水利水电科学研究院自动化研究所 | 一年
+
+81 | W20222742 | GB/T 32612-2016 | 纺织品  2-甲氧基乙醇和2-乙氧基乙醇的测定 | Textiles—Determination of 2-methoxyethanol and 2-ethoxyethanol | 英语 | 中国纺织工业联合会 | 全国纺织品标准化技术委员会 | 福建省纤维检验中心、中纺标检验认证股份有限公司 | 一年
+
+82 | W20222744 | GB/T 37633-2019 | 纺织品 1,2-二氯乙烷、氯乙醇和氯乙酸的测定 | Textiles―Determination of 1,2-dichloroethane,ethylene chlorohydrin and chloroacetic acid | 英语 | 中国纺织工业联合会 | 全国纺织品标准化技术委员会 | 福建省纤维检验中心、中纺标检验认证股份有限公司 | 一年
+
+83 | W20222749 | GB/T 40270-2021 | 纺织品  基于消费者体验的通用技术要求 | Textiles — General technical requirements based on consumer experience | 英语 | 中国纺织工业联合会 | 中国纺织工业联合会 | 创标(北京)检测技术服务有限公司、纺织工业科学技术发展中心 | 一年
+
+84 | W20222748 | GB/T 23330-2019 | 服装 防雨性能要求 | Clothing—Requirements of protection against rain | 英语 | 中国纺织工业联合会 | 全国服装标准化技术委员会 | 上海纺织集团检测标准有限公司 | 一年
+
+85 | W20222937 | 20204796-T-608 | 服装理化性能的技术要求 | Requirements of physical and chemical performance of garments | 英语 | 中国纺织工业联合会 | 全国服装标准化技术委员会 | 上海纺织集团检测标准有限公司 | 与中文标准同步
+
+86 | W20222935 | 20204795-T-608 | 服装理化性能的检验方法 | Testing methods of physical and chemical performance of garments | 英语 | 中国纺织工业联合会 | 全国服装标准化技术委员会 | 上海纺织集团检测标准有限公司 | 与中文标准同步
+
+87 | W20222936 | 20202810-T-608 | 服装制图 | Pattern-making | 英语 | 中国纺织工业联合会 | 全国服装标准化技术委员会 | 上海纺织集团检测标准有限公司 | 与中文标准同步
+
+88 | W20222746 | GB/T 22700-2016 | 水洗整理服装 | Washed garments | 英语 | 中国纺织工业联合会 | 全国服装标准化技术委员会 | 上海纺织集团检测标准有限公司 | 一年
+
+89 | W20222795 | GB/T 14272-2021 | 羽绒服装 | Down garments | 英语 | 中国纺织工业联合会 | 全国服装标准化技术委员会 | 上海纺织集团检测标准有限公司、波司登羽绒服装有限公司 | 一年
+
+90 | W20222747 | GB/T 40180-2021 | 婴童浮力泳装 | Buoyant swimwear for infants and children | 英语 | 中国纺织工业联合会 | 中国纺织工业联合会 | 创标(北京)检测技术服务有限公司、纺织工业科学技术发展中心 | 一年
+
+91 | W20222885 | GB/T 41417-2022 | 纺织品 定量化学分析 聚芳噁二唑纤维与某些其他纤维的混合物 | Textiles - Quantitative chemical analysis - Mixtures of polyoxadiazole fiber and some other fibers | 英语 | 中国纺织工业联合会 | 全国纺织品标准化技术委员会 | 福建省纤维检验中心、中纺标检验认证股份有限公司 | 一年
+
+92 | W20222741 | GB/T 39076-2020 | 纺织品 新烟碱类农药残留的测定 | Textiles—Determination of neonicotinoid pesticide residues | 英语 | 中国纺织工业联合会 | 全国纺织品标准化技术委员会 | 福建省纤维检验中心、中纺标检验认证股份有限公司 | 一年
+
+93 | W20222743 | GB/T 6411-2008 | 针织内衣规格尺寸系列 | A series of size of knitted underwear | 英语 | 中国纺织工业联合会 | 全国纺织品标准化技术委员会 | 天纺标检测认证股份有限公司 | 一年
+
+94 | W20222745 | GB/T 39508-2020 | 针织婴幼儿及儿童服装 | Knitted garments for infants and children | 英语 | 中国纺织工业联合会 | 全国纺织品标准化技术委员会 | 天纺标检测认证股份有限公司 | 一年
+
+95 | W20222720 | GB/T 39033-2020 | 奥氏体-铁素体型双相不锈钢盘条 | Austenitic-ferritic duplex stainless steel wire rods | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 东北特殊钢集团股份有限公司、冶金工业信息标准研究院 | 一年
+
+96 | W20222810 | GB/T 21833.1-2020 | 奥氏体-铁素体型双相不锈钢无缝钢管  第1部分：热交换器用管 | Seamless austenitic-ferritic (duplex) stainless steel tubes and pipes—Part 1: Tubes for heat exchanger | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 江苏银环精密钢管有限公司、冶金工业信息标准研究院 | 一年
+
+97 | W20222814 | GB/T 21833.2-2020 | 奥氏体-铁素体型双相不锈钢无缝钢管  第2部分：流体输送用管 | Seamless austenitic-ferritic (duplex) stainless steel tubes and pipes—Part 2: Pipes for fluid service | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 江苏银环精密钢管有限公司、冶金工业信息标准研究院 | 一年
+
+98 | W20222811 | GB/T 1591-2018 | 低合金高强度结构钢 | High strength low allow structuaral steels | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 鞍钢股份有限公司 | 一年
+
+99 | W20222838 | GB/T 33160-2016 | 风力发电用齿轮钢 | Gear steel for wind power generation | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 浙江杰德机械科技有限公司、冶金工业信息标准研究院 | 一年
+
+100 | W20222718 | GB/T 18579-2019 | 高碳铬轴承钢丝 | High-carbon chromium bearing steel wires | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 东北特殊钢集团股份有限公司、冶金工业信息标准研究院 | 一年
+
+101 | W20222973 | 20204770-T-605 | 高应变海洋油气输送管用钢板 | High strain plates for submarine pipes of gas/oil transmission | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 鞍钢股份有限公司 | 与中文标准同步
+
+102 | W20223022 | 20214333-T-605 | 钢丝绳 蠕变试验方法 | Creep testing method for steel wire rope | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 贵州钢绳股份有限公司、冶金工业信息标准研究院 | 与中文标准同步
+
+103 | W20222817 | GB/T 34107-2017 | 轨道交通车辆制动系统用精密不锈钢无缝钢管 | Seamless precision stainless steel pipes for rail transit vehicle braking system | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 江苏银环精密钢管有限公司、冶金工业信息标准研究院 | 一年
+
+104 | W20222813 | GB/T 24593-2018 | 锅炉和热交换器用奥氏体不锈钢焊接钢管 | Welded austenitic stainless steel tubes for boiler and heat exchanger | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 浙江久立特材科技股份有限公司、冶金工业信息标准研究院 | 一年
+
+105 | W20222782 | GB/T 34206-2017 | 海洋工程混凝土用高耐蚀性合金带肋钢筋 | High corrosion resistance alloy rebars for the reinforcement of marine concrete | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 江苏沙钢集团有限公司、冶金工业信息标准研究院 | 一年
+
+106 | W20222839 | GB/T 33811-2017 | 合金工模具钢板 | Alloy tool and mould steel sheets and plates | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 抚顺特殊钢股份有限公司 | 一年
+
+107 | W20222972 | 20204767-T-605 | 核电站仪表引压用不锈钢无缝钢管 | Seamless stainless steel tubes and pipes for instrumentation pressure for nuclear power plant | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 浙江中达特钢股份有限公司、冶金工业信息标准研究院 | 与中文标准同步
+
+108 | W20222837 | GB/T 34564.2-2017 | 冷作模具钢 第2部分：火焰淬火钢 | Cold-work mould steel—Part 2: Flame quenchable steels | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 抚顺特殊钢股份有限公司 | 一年
+
+109 | W20222815 | GB/T 12771-2019 | 流体输送用不锈钢焊接钢管 | Welded stainless steel pipes for fluid transport | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 山西太钢不锈钢钢管有限公司、冶金工业信息标准研究院 | 一年
+
+110 | W20222784 | GB/T 37605-2019 | 耐蚀合金焊管 | Welded corrosion resistant alloy pipes and tubes | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 浙江久立特材科技股份有限公司、冶金工业信息标准研究院 | 一年
+
+111 | W20222783 | GB/T 37792-2019 | 耐蚀合金焊管通用技术条件 | General specification for welded corrosion resistant alloy pipes and tubes | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 浙江久立特材科技股份有限公司、冶金工业信息标准研究院 | 一年
+
+112 | W20222901 | 20201502-T-605 | 汽车用高强度冷连轧钢板及钢带  第13部分：中锰钢 | Continuously cold rolled high strength steel sheet and strip for automobile—Part 13：Medium manganese steel | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 鞍钢股份有限公司 | 与中文标准同步
+
+113 | W20222786 | GB/T 20564.9-2016 | 汽车用高强度冷连轧钢板及钢带  第9部分：淬火配分钢 | Continuously cold rolled high strength steel sheet and strip for automobile—Part 9：Quenching and partitioning steel | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 鞍钢股份有限公司、冶金工业信息标准研究院 | 一年
+
+114 | W20222971 | 20204771-T-605 | 汽车用高强度冷连轧钢板及钢带 第14部分：低密度钢 | Continuously cold rolled high strength steel sheet and strip for automobile—part 14: low density steel | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 鞍钢股份有限公司 | 与中文标准同步
+
+115 | W20222785 | GB/T 20887.7-2017 | 汽车用高强度热连轧钢板及钢带 第7部分：液压成形用钢 | Continuously hot rolled high strength steel sheet and strip for antuomobile — part 7：steels for hydraulic forming | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 鞍钢股份有限公司、冶金工业信息标准研究院 | 一年
+
+116 | W20222974 | 20204766-T-605 | 燃气管道涂覆钢管 | Coating steel pipes for gas piping | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 天津君诚管道实业集团有限公司、冶金工业信息标准研究院 | 与中文标准同步
+
+117 | W20222977 | 20204776-T-605 | 深海勘探用钢丝绳 | Steel wire rope for Deep-sea exploration and engineering | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 江苏狼山钢绳股份有限公司、冶金工业信息标准研究院 | 与中文标准同步
+
+118 | W20222816 | GB/T 33167-2016 | 石油化工加氢装置工业炉用不锈钢无缝钢管 | Seamless stainless steel tubes and pipes for industrial furnace of petroleum and chemical hydrogenation unit | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 中兴能源装备有限公司、冶金工业信息标准研究院 | 一年
+
+119 | W20222818 | GB/T 38810-2020 | 液化天然气用不锈钢无缝钢管 | Seamless stainless steel pipes for liquefied natural gas | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 江苏武进不锈股份有限公司、冶金工业信息标准研究院 | 一年
+
+120 | W20222975 | 20204777-T-605 | 医疗器械用钢丝绳 | Steel wire ropes for medical devices | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 江苏荣星工业股份有限公司、冶金工业信息标准研究院 | 与中文标准同步
+
+121 | W20222719 | GB/T 24583.3-2019 | 钒氮合金 氮含量的测定 蒸馏-中和滴定法 | Vanadium-nitrogen—Determination of nitrogen content—Distillation-neutralization titration method | 英语 | 中国钢铁工业协会 | 全国生铁及铁合金标准化技术委员会 | 攀钢集团研究院有限公司 | 一年
+
+122 | W20222717 | GB/T 24583.2-2019 | 钒氮合金　氮含量的测定 惰性气体熔融热导法 | Vanadium-nitrogen—Determination of nitrogen content—Thermo conductimetric method after fusion in a current of inert gas | 英语 | 中国钢铁工业协会 | 全国生铁及铁合金标准化技术委员会 | 攀钢集团研究院有限公司 | 一年
+
+123 | W20222723 | GB/T 304.2-2015 | 关节轴承  代号方法 | Spherical plain bearings—Identification code | 英语 | 中国机械工业联合会 | 全国滚动轴承标准化技术委员会 | 福建龙溪轴承（集团）股份有限公司、洛阳轴承研究所有限公司 | 一年
+
+124 | W20222724 | GB/T 27554-2011 | 滚动轴承  带座外球面球轴承  代号方法 | Rolling bearings—Insert bearing units—Identification code | 英语 | 中国机械工业联合会 | 全国滚动轴承标准化技术委员会 | 泛科轴承集团有限公司、洛阳轴承研究所有限公司 | 一年
+
+125 | W20222726 | GB/T 29717-2013 | 滚动轴承  风力发电机组偏航、变桨轴承 | Rolling bearings - Wind power generators yaw and pitch bearings | 英语 | 中国机械工业联合会 | 全国滚动轴承标准化技术委员会 | 洛阳LYC轴承有限公司、洛阳轴承研究所有限公司 | 一年
+
+126 | W20222725 | GB/T 29718-2013 | 滚动轴承  风力发电机组主轴轴承 | Rolling bearings - Wind power generators main bearings | 英语 | 中国机械工业联合会 | 全国滚动轴承标准化技术委员会 | 洛阳LYC轴承有限公司、洛阳轴承研究所有限公司 | 一年
+
+127 | W20222727 | GB/T 32562-2016 | 滚动轴承  摩擦力矩测量方法 | Rolling bearing-Measuring methods for friction torque | 英语 | 中国机械工业联合会 | 全国滚动轴承标准化技术委员会 | 重庆长江轴承股份有限公司、洛阳轴承研究所有限公司、杭州轴承试验研究中心有限公司 | 一年
+
+128 | W20222862 | GB/T 272-2017 | 滚动轴承 代号方法 | Rolling bearings—Identification code | 英语 | 中国机械工业联合会 | 全国滚动轴承标准化技术委员会 | 洛阳轴承研究所有限公司、斯凯孚（上海）汽车技术有限 公司 | 一年
+
+129 | W20222864 | GB/T 34891-2017 | 滚动轴承 高碳铬轴承钢零件 热处理技术条件 | Rolling bearings－Parts made from high-carbon chromium bearing steels －Specifications for heat treatment | 英语 | 中国机械工业联合会 | 全国滚动轴承标准化技术委员会 | 洛阳轴承研究所有限公司、斯凯孚（上海）汽车技术有限公司 | 一年
+
+130 | W20222787 | GB/T 38893-2020 | 工业车辆  安全监控管理系统 | Industrial trucks—Safety monitoring system | 英语 | 中国机械工业联合会 | 全国工业车辆标准化技术委员会 | 北京起重运输机械设计研究院有限公司、郑州嘉晨电器有限公司 | 一年
+
+131 | W20222791 | GB/T 33933.1-2017 | 天然石开采设备 安全要求 第1部分：圆盘式锯切机 | Natural stone mining equipments—Safety requirements—Part 1:Disk sawing machine | 英语 | 中国机械工业联合会 | 全国矿山机械标准化技术委员会 | 洛阳矿山机械工程设计研究院有限责任公司、福建省华隆机械有限公司 | 一年
+
+132 | W20222790 | GB/T 33933.2-2017 | 天然石开采设备 安全要求 第2部分：金刚石串珠锯 | Natural stone mining equipments—Safety requirements—Part 2: Diamond wire saws | 英语 | 中国机械工业联合会 | 全国矿山机械标准化技术委员会 | 洛阳矿山机械工程设计研究院有限责任公司、福建省华隆机械有限公司 | 一年
+
+133 | W20222789 | GB/T 33933.3-2017 | 天然石开采设备 安全要求 第3部分：臂式锯切机 | Natural stone mining equipments—Safety requirements—Part 3: Arm type sawing machine | 英语 | 中国机械工业联合会 | 全国矿山机械标准化技术委员会 | 洛阳矿山机械工程设计研究院有限责任公司、福建省华隆机械有限公司 | 一年
+
+134 | W20222689 | GB/T 14521-2015 | 连续搬运机械  术语 | Terms of continuous handling equipment | 英语 | 中国机械工业联合会 | 全国连续搬运机械标准化技术委员会 | 北京起重运输机械设计研究院有限公司 | 一年
+
+135 | W20223000 | 20204734-T-604 | 果树剪枝机 | Fruit tree pruning machine | 英语 | 中国机械工业联合会 | 全国农业机械标准化技术委员会 | 中国农业机械化科学研究院、杭州职业技术学院、江苏大学农业工程学院、中国农业大学、爱科（常州）农业机械有限公司 | 与中文标准同步
+
+136 | W20223003 | 20204699-T-604 | 植保无人飞机 | Plant Protection UAV | 英语 | 中国机械工业联合会 | 全国农业机械标准化技术委员会 | 中国农业机械化科学研究院、中国农业大学、农业农村部南京农业机械化研究所、江苏大学、深圳市大疆创新科技有限公司 | 一年
+
+137 | W20223018 | 20211793-T-604 | 空气分离设备术语 | Vocabulary of air separation plant | 英语 | 中国机械工业联合会 | 全国气体分离与液化设备标准化技术委员会 | 杭氧集团股份有限公司 | 与中文标准同步
+
+138 | W20222692 | GB/T 36697-2018 | 铸造起重机报废条件 | Discard qualification for ladle crane | 英语 | 中国机械工业联合会 | 全国起重机械标准化技术委员会 | 太原重工股份有限公司、北京起重运输机械设计研究院有限公司 | 一年
+
+139 | W20222793 | GB/T 38461-2020 | 食品包装用PET瓶吹瓶成型模具 | Blow mould for PET bottle in food field | 英语 | 中国机械工业联合会 | 全国食品包装机械标准化技术委员会 | 广东星联精密机械有限公司、合肥通用机电产品检测院有限公司 | 一年
+
+140 | W20222846 | GB/T 32819-2016 | 土方机械  零部件可回收利用性分类及标识 | Earth-moving machinery—Classification and marking for recoverability of components | 英语 | 中国机械工业联合会 | 全国土方机械标准化技术委员会 | 天津工程机械研究院有限公司 | 一年
+
+141 | W20222849 | GB/T 32804-2016 | 土方机械  零部件再制造  拆解技术规范 | Earth-moving machinery—Remanufacture of components—Technical specifications of disassembly | 英语 | 中国机械工业联合会 | 全国土方机械标准化技术委员会 | 天津工程机械研究院有限公司 | 一年
+
+142 | W20222853 | GB/T 32803-2016 | 土方机械  零部件再制造  分类技术规范 | Earth-moving machinery—Remanufacture of components—Technical specifications of classification | 英语 | 中国机械工业联合会 | 全国土方机械标准化技术委员会 | 天津工程机械研究院有限公司 | 一年
+
+143 | W20222848 | GB/T 32805-2016 | 土方机械  零部件再制造  清洗技术规范 | Earth-moving machinery—Remanufacture of components—Technical specifications of cleaning | 英语 | 中国机械工业联合会 | 全国土方机械标准化技术委员会 | 天津工程机械研究院有限公司 | 一年
+
+144 | W20222847 | GB/T 32806-2016 | 土方机械  零部件再制造  通用技术规范 | Earth-moving machinery—Remanufacture of components—General technical specifications | 英语 | 中国机械工业联合会 | 全国土方机械标准化技术委员会 | 天津工程机械研究院有限公司 | 一年
+
+145 | W20222850 | GB/T 32802-2016 | 土方机械  再制造零部件  出厂验收技术规范 | Earth-moving machinery—Remanufactured components—Technical specifications of pre-delivery inspection | 英语 | 中国机械工业联合会 | 全国土方机械标准化技术委员会 | 天津工程机械研究院有限公司 | 一年
+
+146 | W20222851 | GB/T 32801-2016 | 土方机械  再制造零部件  装配技术规范 | Earth-moving machinery—Remanufactured components—Technical specifications of assembly | 英语 | 中国机械工业联合会 | 全国土方机械标准化技术委员会 | 天津工程机械研究院有限公司 | 一年
+
+147 | W20222722 | GB/T 13928-2015 | 微型往复活塞空气压缩机 | Reciprocating minitype air compressors | 英语 | 中国机械工业联合会 | 全国压缩机标准化技术委员会 | 合肥通用机械研究院有限公司、复盛实业（上海）有限公司 | 一年
+
+148 | W20222788 | GB/T 36010-2018 | 铂铑40-铂铑20热电偶丝及分度表 | Platinum-40%rhodium/platinum-20%rhodium thermocomouple wires and temperature-electromotive force(EMF)tables | 英语 | 中国机械工业联合会 | 全国仪表功能材料标准化技术委员会 | 重庆材料研究院有限公司 | 一年
+
+149 | W20222840 | GB/T 22341.1-2008 | 冲天炉　第1部分：型式和基本参数 | Cupola - Part 1: Types and basic parameters | 英语 | 中国机械工业联合会 | 全国铸造机械标准化技术委员会 | 南安市中机标准化研究院有限公司、济南铸锻所检验检测科技有限公司、泉州市装备制造业协会 | 一年
+
+150 | W20223004 | 20204729-T-604 | 铸造机械  分类与型号编制方法 | Foundry machinery — Classification and type compilation method | 英语 | 中国机械工业联合会 | 全国铸造机械标准化技术委员会 | 南安市中机标准化研究院有限公司、济南铸锻所检验检测科技有限公司 | 与中文标准同步
+
+151 | W20223005 | 20204728-T-604 | 铸造机械  通用技术规范 | Foundry machinery- General technical requirements | 英语 | 中国机械工业联合会 | 全国铸造机械标准化技术委员会 | 济南铸锻所检验检测科技有限公司、南安市中机标准化研究院有限公司 | 与中文标准同步
+
+152 | W20222792 | GB/T 25371-2010 | 铸造机械  噪声声压级测量方法 | Foundry machinery—Measurement method of sound pressure level | 英语 | 中国机械工业联合会 | 全国铸造机械标准化技术委员会 | 南安市中机标准化研究院有限公司、济南铸锻所检验检测科技有限公司 | 一年
+
+153 | W20222794 | GB/T 34388-2017 | 铸造机械 噪声声功率级测量方法 | Foundry machinery—Noise measurement method of sound power levels | 英语 | 中国机械工业联合会 | 全国铸造机械标准化技术委员会 | 南安市中机标准化研究院有限公司、济南铸锻所检验检测科技有限公司 | 一年
+
+154 | W20222960 | 20204826-T-609 | 工农业机械用摩擦片 | Friction　linings　for　industrial and agricultural machines | 英语 | 中国建筑材料联合会 | 全国非金属矿产品及制品标准化技术委员会 | 咸阳非金属矿研究设计院有限公司 | 与中文标准同步
+
+155 | W20222961 | 20204822-T-609 | 累托石 | Rectorite | 英语 | 中国建筑材料联合会 | 全国非金属矿产品及制品标准化技术委员会 | 咸阳非金属矿研究设计院有限公司 | 与中文标准同步
+
+156 | W20222956 | 20204823-T-609 | 鳞片石墨 | Flake graphite | 英语 | 中国建筑材料联合会 | 全国非金属矿产品及制品标准化技术委员会 | 咸阳非金属矿研究设计院有限公司 | 与中文标准同步
+
+157 | W20222959 | 20204825-T-609 | 汽车用离合器面片 | Clutch facings for automobiles | 英语 | 中国建筑材料联合会 | 全国非金属矿产品及制品标准化技术委员会 | 咸阳非金属矿研究设计院有限公司 | 与中文标准同步
+
+158 | W20222958 | 20204824-T-609 | 微晶石墨 | Amorphous  graphite | 英语 | 中国建筑材料联合会 | 全国非金属矿产品及制品标准化技术委员会 | 咸阳非金属矿研究设计院有限公司 | 与中文标准同步
+
+159 | W20222999 | 20204828-T-609 | 电子染料液晶调光玻璃 | Electronic dye liquid crystal switchable glass | 英语 | 中国建筑材料联合会 | 全国工业玻璃和特种玻璃标准化技术委员会 | 京东方科技集团股份有限公司、中国建材检验认证集团股份有限公司 | 与中文标准同步
+
+160 | W20223001 | 20204829-T-609 | 智能玻璃术语 | Terminology of smart glass | 英语 | 中国建筑材料联合会 | 全国工业玻璃和特种玻璃标准化技术委员会 | 中国建材检验认证集团股份有限公司、京东方科技集团股份有限公司 | 与中文标准同步
+
+161 | W20222873 | 20213143-T-609 | 新型干法水泥生产成套装备技术要求 第4部分：水泥制备系统 | Technical requirement of dry process cement production complete equipment Part 4: cement preparation system | 英语 | 中国建筑材料联合会 | 全国建材装备标准化技术委员会 | 天津水泥工业设计研究院有限公司、中国建材机械工业协会 | 与中文标准同步
+
+162 | W20222872 | 20213142-T-609 | 新型干法水泥生产成套装备技术要求 第5部分：除尘系统 | Technical requirements of dry process cement production complete equipment-Part 5 Dedusting System | 英语 | 中国建筑材料联合会 | 全国建材装备标准化技术委员会 | 天津水泥工业设计研究院有限公司、中国建材机械工业协会 | 与中文标准同步
+
+163 | W20222871 | 20213145-T-609 | 新型干法水泥生产成套装备技术要求 第6部分：脱硫系统 | Technical requirements of dry process cement production complete equipment-Part 6 Desulfuration System | 英语 | 中国建筑材料联合会 | 全国建材装备标准化技术委员会 | 天津水泥工业设计研究院有限公司、中国建材机械工业协会 | 与中文标准同步
+
+164 | W20222870 | 20213144-T-609 | 新型干法水泥生产成套装备技术要求 第7部分：脱硝系统 | Technical requirements of dry process cement production complete equipment-Part:7 Denitration System | 英语 | 中国建筑材料联合会 | 全国建材装备标准化技术委员会 | 中材国际环境工程（北京）有限公司、中国建材机械工业协会 | 与中文标准同步
+
+165 | W20222732 | GB/T 10303-2015 | 膨胀珍珠岩绝热制品 | Expanded perlite thermal insulation | 英语 | 中国建筑材料联合会 | 全国绝热材料标准化技术委员会 | 河南建筑材料研究设计院有限责任公司、浙江阿斯克科技有限公司 | 一年
+
+166 | W20222730 | GB/T 7190.1-2018 | 机械通风冷却塔  第1部分：中小型开式冷却塔 | Mechanical draft cooling towers Part 1： Medium and small open cooling towers | 英语 | 中国建筑材料联合会 | 全国纤维增强塑料标准化技术委员会 | 北京玻璃钢研究设计院有限公司、江苏海鸥冷却塔股份有限公司、中国水利水电科学研究院、清华大学、斯必克（广州）冷却技术有限公司 | 一年
+
+167 | W20222729 | GB/T 7190.2-2018 | 机械通风冷却塔  第2部分：大型开式冷却塔 | Mechanical draft cooling towers Part 2： Large open cooling towers | 英语 | 中国建筑材料联合会 | 全国纤维增强塑料标准化技术委员会 | 北京玻璃钢研究设计院有限公司、江苏海鸥冷却塔股份有限公司、中国水利水电科学研究院、清华大学、斯必克（广州）冷却技术有限公司 | 一年
+
+168 | W20222728 | GB/T 7190.3-2019 | 机械通风冷却塔  第3部分：闭式冷却塔 | Mechanical draft cooling towers Part 3： Closed circuit cooling towers | 英语 | 中国建筑材料联合会 | 全国纤维增强塑料标准化技术委员会 | 北京玻璃钢研究设计院有限公司、江苏海鸥冷却塔股份有限公司、中国水利水电科学研究院、清华大学、斯必克（广州）冷却技术有限公司 | 一年
+
+169 | W20222893 | 20205032-T-607 | 白酒检验规则和标志、包装、运输、贮存 | General  principle  of  inspection  for  baijiu | 英语 | 中国轻工业联合会 | 全国白酒标准化技术委员会 | 中国食品发酵工业研究院有限公司 | 与中文标准同步
+
+170 | W20222890 | 20205031-T-607 | 白酒质量要求 第10部分：老白干香型白酒 | Quality requirements for baijiu Part 10: Laobaiganxiangxing baijiu | 英语 | 中国轻工业联合会 | 全国白酒标准化技术委员会 | 中国食品发酵工业研究院有限公司 | 与中文标准同步
+
+171 | W20222892 | 20205030-T-607 | 白酒质量要求 第4部分：酱香型白酒 | Quality requirements for baijiu Part 4: Jiangxiangxing baijiu | 英语 | 中国轻工业联合会 | 全国白酒标准化技术委员会 | 中国食品发酵工业研究院有限公司 | 与中文标准同步
+
+172 | W20223036  | 20213454-T-607 | 硼硅酸盐玻璃化学分析方法 | Chemical analytic test method of borosilicate glass | 英语 | 中国轻工业联合会 | 全国玻璃仪器标准化技术委员会 | 北京市药品包装材料检验所 | 与中文标准同步
+
+173 | W20222551 | 20213452-T-607 | 玻璃仪器 玻璃容器耐冷冻性试验方法 | Glass apparatus - Test method for freezing resistance of glass containers | 英语 | 中国轻工业联合会 | 全国玻璃仪器标准化技术委员会 | 国家轻工业玻璃产品质量监督检测中心 | 与中文标准同步
+
+174 | W20222891 | 20205034-T-607 | 烈性酒质量要求 第1部分：威士忌 | Quality requirements for liquor Part 1: Whisky | 英语 | 中国轻工业联合会 | 全国酿酒标准化技术委员会 | 中国食品发酵工业研究院有限公司 | 与中文标准同步
+
+175 | W20222889 | 20205035-T-607 | 烈性酒质量要求 第2部分：白兰地 | Quality requirements for liquor Part 2: Brandy | 英语 | 中国轻工业联合会 | 全国酿酒标准化技术委员会 | 中国食品发酵工业研究院有限公司 | 与中文标准同步
+
+176 | W20223016 | 20213458-T-607 | 皮革 抗菌性能的测定 第1部分：膜接触法 | Leather — Determination of antibacterial activity — Part 1: Film contact method | 英语 | 中国轻工业联合会 | 全国皮革工业标准化技术委员会 | 中轻检验认证有限公司 | 与中文标准同步
+
+177 | W20223017 | 20213460-T-607 | 皮革 色牢度试验 旋转摩擦色牢度 | Leather — Tests for colour fastness — Colour fastness to rotational rubbing | 英语 | 中国轻工业联合会 | 全国皮革工业标准化技术委员会 | 中轻检验认证有限公司 | 与中文标准同步
+
+178 | W20223015 | 20213459-T-607 | 皮革和毛皮 阻燃剂的测定 第1部分：气相色谱-质谱联用法 | Leather and Fur—Determination of flame retardants—Part 1：Gas chromatometry-mass spectrometry method | 英语 | 中国轻工业联合会 | 全国皮革工业标准化技术委员会 | 中轻检验认证有限公司 | 与中文标准同步
+
+179 | W20222904 | 20202655-T-607 | 日用陶瓷材料抗张强度测定方法 | Test method for tensile strength of domestic ceramic materials | 英语 | 中国轻工业联合会 | 全国日用陶瓷标准化技术委员会 | 国家轻工业陶瓷质量监督检测醴陵站 | 与中文标准同步
+
+180 | W20222906 | 20202653-T-607 | 日用陶瓷器的规格误差和缺陷尺寸的测定方法 | Test method for measurement of specification allowance and  size of defects of domestic ceramic ware | 英语 | 中国轻工业联合会 | 全国日用陶瓷标准化技术委员会 | 江西省陶瓷检测中心 | 与中文标准同步
+
+181 | W20222888 | 20213470-T-607 | 杯壶类产品分类及术语 | Classification and terminology of cups and kettles | 英语 | 中国轻工业联合会 | 全国食品直接接触材料及制品标准化技术委员会 | 北京市轻工产品质量监督检验一站、浙江哈尔斯真空器皿股份有限公司 | 与中文标准同步
+
+182 | W20222886 | 20205011-T-607 | 茶叶滤纸 | Filter paper for teabags | 英语 | 中国轻工业联合会 | 全国食品直接接触材料及制品标准化技术委员会 | 中轻纸品检验认证有限公司 | 与中文标准同步
+
+183 | W20222894 | 20202645-T-607 | 聚烯烃冷拉伸套筒膜 | Polyolefin cold stretch sleeve film | 英语 | 中国轻工业联合会 | 全国塑料制品标准化技术委员会 | 大连工业大学 | 与中文标准同步
+
+184 | W20222908 | GB/T 41794-2022 | 聚烯烃土工膜耐应力开裂性能的评价 切口恒定拉伸负荷法 | Standard test method for evaluation of stress crack resistance of polyolefin geomembranes using notched constant tensile load test | 英语 | 中国轻工业联合会 | 全国塑料制品标准化技术委员会 | 国家化学建筑材料测试中心（材料测试部） | 一年
+
+185 | W20222909 | GB/T 41793-2022 | 人造革合成革试验方法 潜在酚黄变的测定 | Test method of artificial leather and synthetic leather - Determination of the potential to phenolic yellowing of materials | 英语 | 中国轻工业联合会 | 全国塑料制品标准化技术委员会 | 浙江深蓝新材料科技有限公司 | 一年
+
+186 | W20222884 | 20213443-T-607 | 人造革合成革试验方法 表面褶皱的测定及评价 | Test method of artificial leather and synthetic leather – Testing and evaluating of the wrinkle of leather-appearance | 英语 | 中国轻工业联合会 | 全国塑料制品标准化技术委员会 | 浙江嘉科新材料科技有限公司 | 与中文标准同步
+
+187 | W20222757 | GB/T 38018-2019 | 鞋类 鞋底试验方法 抗疲劳性能 | Footwear—Test method for soles—Fatigue resistance | 英语 | 中国轻工业联合会 | 全国制鞋标准化技术委员会 | 中国皮革制鞋研究院有限公司 | 一年
+
+188 | W20222755 | GB/T 38011-2019 | 鞋类 整鞋试验方法 帮带拔出力 | Footwear—Test methods for whole shoe—Pull-out force of upper bands | 英语 | 中国轻工业联合会 | 全国制鞋标准化技术委员会 | 中国皮革制鞋研究院有限公司 | 一年
+
+189 | W20222754 | GB/T 38012-2019 | 鞋类 整鞋试验方法 缓震性能 | Footwear—Test methods for whole shoe—Impact shock attenuating property | 英语 | 中国轻工业联合会 | 全国制鞋标准化技术委员会 | 中国皮革制鞋研究院有限公司 | 一年
+
+190 | W20222842 | GB/T 3903.4-2017 | 鞋类 整鞋试验方法 硬度 | Footwear - Test methods for whole shoe - Hardness | 英语 | 中国轻工业联合会 | 全国制鞋标准化技术委员会 | 中国皮革制鞋研究院有限公司 | 一年
+
+191 | W20222753 | GB/T 3294-2018 | 鞋楦尺寸检测方法 | Test method of inspection for last sizes | 英语 | 中国轻工业联合会 | 全国制鞋标准化技术委员会 | 中国皮革制鞋研究院有限公司 | 一年
+
+192 | W20222801 | GB/T 31896-2015 | 计时仪器零部件分类、名称和编号  手表外观件 | Classification, terminology and numbering for parts and assemblies of the time measuring instruments — Watch casings | 英语 | 中国轻工业联合会 | 全国钟表标准化技术委员会 | 深圳市飞亚达科技发展有限公司 | 一年
+
+193 | W20222803 | GB/T 22779-2017 | 液晶式石英钟 | Liquid crystal displaying quartz clocks | 英语 | 中国轻工业联合会 | 全国钟表标准化技术委员会 | 西安轻工业钟表研究所有限公司 | 一年
+
+194 | W20222881 | 20212101-T-606 | 有机热载体炉 | Organic heat transfer material heaters | 英语 | 中国石油和化学工业联合会 | 全国化工机械与设备标准化技术委员会 | 天华化工机械及自动化研究设计院有限公司、安徽蕴德工程技术咨询有限公司 | 与中文标准同步
+
+195 | W20222693 | GB/T 11141-2014 | 工业用轻质烯烃中微量硫的测定 | Light olefins for industrial use-Determination of trace sulfur | 英语 | 中国石油和化学工业联合会 | 全国化学标准化技术委员会 | 中国石油化工股份有限公司上海石油化工研究院 | 一年
+
+196 | W20222694 | GB/T 12701-2014 | 工业用乙烯、丙烯中微量含氧化合物的测定  气相色谱法 | Ethylene and propylene for industrial use-Determination of trace oxygenates-Gas chromatographic method | 英语 | 中国石油和化学工业联合会 | 全国化学标准化技术委员会 | 中国石油化工股份有限公司上海石油化工研究院 | 一年
+
+197 | W20222765 | GB/T 29042-2020 | 汽车轮胎滚动阻力限值和等级 | Thresholds and grading of rolling resistance for motor vehicle tyres | 英语 | 中国石油和化学工业联合会 | 全国轮胎轮辋标准化技术委员会 | 北京橡胶工业研究设计院有限公司 | 一年
+
+198 | W20222756 | GB/T 2374-2017 | 染料 染色测定的一般条件规定 | Dyestuffs—General rules for dyeing test | 英语 | 中国石油和化学工业联合会 | 全国染料标准化技术委员会 | 沈阳沈化院测试技术有限公司、沈阳化工研究院有限公司 | 一年
+
+199 | W20222989 | 20205046-T-606 | 离子交换树脂粒度的测定方法 | Determination for particle size range，effective size and uniformity coefficient of ion exchange resins | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 中蓝晨光成都检测技术有限公司 | 与中文标准同步
+
+200 | W20223010 | 20205058-T-606 | 浸胶帆布 导热性能试验方法 | Dipped  canvas – Test method for thermal conductivity | 英语 | 中国石油和化学工业联合会 | 全国橡胶与橡胶制品标准化技术委员会 | 青岛科技大学 | 与中文标准同步
+
+201 | W20222773 | GB/T 24130-2009 | 柔性包装胶乳  取样 | Rubber latex in flexible packing — Sampling | 英语 | 中国石油和化学工业联合会 | 全国橡胶与橡胶制品标准化技术委员会 | 中国热带农业科学院农产品加工研究所、沈阳橡胶研究设计院有限公司 | 一年
+
+202 | W20222683 | GB/T 39285-2020 | 钯化合物分析方法 氯含量的测定 离子色谱法 | Method for chemical analysis of palladium compounds—Determination of chlorine content—Ion chromatography | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 浙江微通催化新材料有限公司 | 一年
+
+203 | W20222948 | 20204837-T-610 | 半导体封装用金基键合丝、带 | Gold bonding wire for semiconductor package | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 北京达博有色金属焊料有限责任公司 | 与中文标准同步
+
+204 | W20222685 | GB/T 39859-2021 | 镓基液态金属 | Gallium based liquid metal | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 云南科威液态金属谷研发有限公司 | 一年
+
+205 | W20222869 | 20213150-T-610 | 镓基液态金属热界面材料 | Gallium based liquid metal thermal interface materials | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 云南中宣液态金属科技有限公司 | 与中文标准同步
+
+206 | W20222695 | GB/T 40319-2021 | 拉深罐用铝合金板、带、箔材 | Wrought aluminum alloy sheets, strips and foils for drawn cans | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 山东南山铝业股份有限公司 | 一年
+
+207 | W20222825 | GB/T 38384-2019 | 球形钼粉 | Spherical molybdenum powder | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 金堆城钼业股份有限公司 | 一年
+
+208 | W20222824 | GB/T 13810-2017 | 外科植入物用钛及钛合金加工材 | Wrought titanium and titanium alloy for surgical implants | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 宝钛集团有限公司 | 一年
+
+209 | W20222760 | GB/T 32383-2020 | 城市轨道交通直线电机车辆通用技术条件 | General technical specification for linear motor vehicles for urban rail transit | 英语 | 住房和城乡建设部 | 全国城市轨道交通标准化技术委员会 | 中车青岛四方机车车辆股份有限公司 | 一年
+
+210 | W20222686 | GB/T 32065.3-2015 | 海洋仪器环境试验方法  第3部分：低温贮存试验 | Environmental test methods for oceanographic instruments part3: Low-temperature storage test | 英语 | 自然资源部(海洋) | 全国海洋标准化技术委员会 | 国家海洋标准计量中心 | 一年
+
+211 | W20222687 | GB/T 32065.5-2015 | 海洋仪器环境试验方法  第5部分：高温贮存试验 | Environmental test methods for oceanographic instruments-Part 5：High temperature storage test | 英语 | 自然资源部(海洋) | 全国海洋标准化技术委员会 | 国家海洋标准计量中心 | 一年
+
+212 | W20222828 | GB/T 7739.1-2019 | 金精矿化学分析方法  第1部分：金量和银量的测定 | Methods for chemical analysis of gold concerntrates—Part 1：Determination of gold and silver contents | 英语 | 国家标准化管理委员会 | 全国黄金标准化技术委员会 | 长春黄金研究院有限公司 | 一年
+
+213 | W20222985 | 20204964-T-469 | 农产品产地冷链物流服务规范 | Service specification for agricultural products cold chain logistics in the producing area | 英语 | 国家标准化管理委员会 | 全国物流标准化技术委员会 | 中国物流与采购联合会农产品供应链分会 | 与中文标准同步
+
+214 | W20222996 | 20204945-T-469 | 钐铁氮粘结永磁粉 | SmFeN bonded magnetic powders | 英语 | 国家标准化管理委员会 | 全国稀土标准化技术委员会 | 有研稀土新材料股份有限公司 | 与中文标准同步
+
+215 | W20222998 | 20204946-T-469 | 稀土系储氢合金  吸放氢反应动力学性能测试方法 | Test method for measurement of kinetic properties of hydrogenation dehydrogenation reaction of hydrogen storage alloys | 英语 | 国家标准化管理委员会 | 全国稀土标准化技术委员会 | 包头稀土研究院 | 与中文标准同步
+
+216 | W20222706 | GB/T 1536-2021 | 菜籽油 | Rapeseed oil | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 武汉轻工大学、国家粮食和物资储备局标准质量中心 | 一年
+
+217 | W20222708 | GB/T 1535-2017 | 大豆油 | Soybean oil | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 国家粮食和物资储备局科学研究院、国家粮食和物资储备局标准质量中心 | 一年
+
+218 | W20222705 | GB/T 22498-2008 | 粮油储藏  防护剂使用准则 | Grain and oil storage-Protectants application guideline | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 河南工业大学 | 一年
+
+219 | W20222704 | GB/T 22497-2008 | 粮油储藏  熏蒸剂使用准则 | Grain and oil storage-Fumigant application guideline | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 中储粮成都储藏研究院有限公司 | 一年
+
+220 | W20222707 | GB/T 5494-2019 | 粮油检验 粮食、油料的杂质、不完善粒检验 | Inspection of grain and oils—Determination of foreign matter and unsound kernels of grain and oilseeds | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 国家粮食和物资储备局标准质量中心、河南省粮油饲料产品质量监督检验中心 | 一年
+
+221 | W20222703 | GB/T 27628-2011 | 粮油检验  小麦粉粉色、麸星的测定 | Inspection of grain and oils— Determination of color and bran speck in wheat flour | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 河南工业大学、河南广电计量广电检测有限公司 | 一年
+
+222 | W20222966 | 20205076-T-424 | 苹果及苹果制品中根皮苷的检测方法 高效液相色谱法 | Determination of phloridzin in apple and apple products High performance liquid chromatography | 英语 | 国家市场监督管理总局 | 中国标准化研究院 | 北京化工大学、中国标准化研究院 | 与中文标准同步
+
+223 | W20222990 | 20205072-T-424 | 枸杞及其制品中枸杞多糖的测定 离子色谱法 | Determination of Lycium barbarum polysaccharides in Lycium barbarum L. and interrelated product by ion chromatography | 英语 | 国家市场监督管理总局 | 中国标准化研究院 | 中国科学院兰州化学物理研究所、兰州市食品药品检验检测研究院、中国标准化研究院、北京林业大学、宁夏中杞生物科技有限公司 | 与中文标准同步
+
+224 | W20222758 | GB/T 22291-2017 | 白茶 | White Tea | 英语 | 中华全国供销合作总社 | 全国茶叶标准化技术委员会 | 福建农林大学、中华全国供销合作总社杭州茶叶研究院 | 一年
+
+225 | W20222759 | GB/T 32743-2016 | 白茶加工技术规范 | Technical specification for white tea processing | 英语 | 中华全国供销合作总社 | 全国茶叶标准化技术委员会 | 福建农林大学、中华全国供销合作总社杭州茶叶研究院 | 一年
+
+226 | W20223038 | 20204787-T-605 | 铁矿粉 湿容量的测定 | Iron ores—Determination of moisture capacity | 英语 | 中国钢铁工业协会 | 全国铁矿石与直接还原铁标准化技术委员会 | 重庆大学 | 与中文标准同步
+
+227 | W20222691 | GB/T 7715-2014 | 工业用乙烯 | Ethylene for industrial use-Specification | 英语 | 中国石油和化学工业联合会 | 全国化学标准化技术委员会 | 中国石油化工股份有限公司上海石油化工研究院 | 一年
+
+228 | W20222928 | GB/T 40006.1-2021 | 塑料 再生塑料 第1部分：通则 | Plastics—Recycled Plastic—Part 1:General Rules | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 中蓝晨光成都检测技术有限公司 | 一年
+
+229 | W20222926 | GB/T 40006.2-2021 | 塑料 再生塑料 第2部分：聚乙烯(PE)材料 | Plastics—Recycled Plastics—Part 2:  Polyethylene（PE）materials | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 北京燕山石化高科技术有限责任公司 | 一年
+
+230 | W20222927 | GB/T 40006.3-2021 | 塑料 再生塑料 第3部分：聚丙烯(PP)材料 | Plastics—Recycled Plastics—Part 3:  Polypropylene（PP）materials | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 北京燕山石化高科技术有限责任公司 | 一年
+
+231 | W20222925 | GB/T 40006.5-2021 | 塑料 再生塑料 第5部分：丙烯腈-丁二烯-苯乙烯（ABS）材料 | Plastics—Recycled Plastics—Part 5:  Acrylonitrile-butadiene-styrene(ABS) materials | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 成都金发科技新材料有限公司 | 一年
+
+232 | W20222924 | GB/T 40006.6-2021 | 塑料 再生塑料 第6部分：聚苯乙烯(PS)和抗冲击聚苯乙烯（PS-I）材料 | Plastics—Recycled Plastics—Part 6: Polystyrene（PS）and impact-resistant polystyrene (PS-I) materials | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 中国石油天然气股份有限公司石油化工研究院 | 一年
+
+233 | W20222923 | GB/T 40006.7-2021 | 塑料 再生塑料 第7部分：聚碳酸酯(PC)材料 | Plastics—RecycledPlastics —Part:7  Polycarbonate(PC) materials | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 中蓝晨光成都检测技术有限公司 | 一年
+
+234 | W20222921 | GB/T 40006.8-2021 | 塑料 再生塑料  第8部分：聚酰胺(PA)材料 | Plastics-Recycled Plastics-Part 8: Polyamide (PA) materials | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 金发科技股份有限公司 | 一年
+
+235 | W20222922 | GB/T 40006.9-2021 | 塑料 再生塑料 第9部分：聚对苯二甲酸乙二醇酯(PET)材料 | Plastics—Recycled Plastics—Part 9: Poly(ethylene terephthalate)(PET)materials | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 中国石油天然气股份有限公司石油化工研究院 | 一年
+
+236 | W20223006 | 20205055-T-606 | 合成胶乳 第1部分：羧基丁苯胶乳(XSBRL) | Synthetic rubber latex—Part 1: Carboxyl styrene-butadiene rubber latex(XSBRL) | 英语 | 中国石油和化学工业联合会 | 全国橡胶与橡胶制品标准化技术委员会 | 中国石油天然气股份有限公司石油化工研究院、浙江天晨胶业股份有限公司 | 与中文标准同步
+
+237 | W20223008 | 20205053-T-606 | 炭黑原料油 石油炼制催化油浆 | Oil for use in the carbon black products —— Fluid catalytic cracking slurry oil In petroleum refining | 英语 | 中国石油和化学工业联合会 | 全国橡胶与橡胶制品标准化技术委员会 | 中国石油天然气股份有限公司规划总院、中昊黑元化工研究设计院有限公司 | 与中文标准同步
+
+238 | W20222875 | GB/T 1425-2021 | 贵金属及其合金熔化温度范围的测定  热分析试验方法 | Determination of melting temperature range- for precious metals and their alloys- Testing method of thermal analysis | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 贵研铂业股份有限公司、贵研检测科技（云南）有限公司 | 一年
+
+239 | W20222950 | 20204833-T-610 | 铝合金断裂韧度试验方法 | Standard Practice for Fracture Toughness Testing of Aluminum Alloys | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 有色金属技术经济研究院有限责任公司 | 与中文标准同步
+
+240 | W20222939 | GB/T 8005.4-2022 | 铝及铝合金术语  第4部分：回收铝 | Aluminium and aluminium alloy terms and definitions - Part 4: recycled aluminium | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 山东南山铝业股份有限公司 | 一年
+
+241 | W20222941 | GB/T 40382-2021 | 再生变形铝合金原料 | Recycling materials for wrought aluminum alloys | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 山东南山铝业股份有限公司 | 一年
+
+242 | W20222945 | 20202823-T-610 | 铅精矿化学分析方法 第16部分：铜、锌、铁、砷、镉、锑、铋、镁、铝含量的测定  电感耦合等离子体原子发射光谱法 | Methods for chemical analysis of lead concentrates — Determination of copper，zinc，iron，arsenic，cadmium，antimony，bismuth， magnesium and aluminum contents—Inductively coupled plasma atomic emission spectrometry | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 北矿检测技术有限公司 | 与中文标准同步
+
+243 | W20222946 | 20202891-T-610 | 铜合金弹性带材平面弯曲疲劳试验方法 | Copper alloy elastic strip bending fatigue test method | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 西北稀有金属材料研究院宁夏有限公司、中色（宁夏）东方集团有限公司 | 与中文标准同步
+
+244 | W20222942 | 20202825-T-610 | 铜合金护套无缝盘管 | Copper alloy sheath seamlesscoil tube | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 无锡隆达金属材料有限公司、西安西电光电缆有限责任公司、宝胜科技创新股份有限公司 | 与中文标准同步
+
+245 | W20222943 | 20202821-T-610 | 铜及铜合金海水冲刷腐蚀试验方法 | Test Method for Erosion Corrosion of Marine Water for Copper and Copper Alloys | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 国标（北京）检验认证有限公司 | 与中文标准同步
+
+246 | W20222770 | GB/T 39152-2020 | 铜及铜合金弯曲应力松弛试验方法 | Test method of the bending stress relaxation for copper and copper alloy | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 宁波兴业盛泰集团有限公司、宁波兴业鑫泰新型电子材料有限公司 | 一年
+
+247 | W20222951 | 20204834-T-610 | 铜精矿及主要含铜物料鉴别规范 | Specification for the Identification of Copper Concentrate and main copper bearing materials | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 防城海关综合技术服务中心 | 与中文标准同步
+
+248 | W20222949 | 20204836-T-610 | 钨条 | Tungsten bars and rods | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 株洲硬质合金集团有限公司 | 与中文标准同步
+
+249 | W20222769 | GB/T 728-2020 | 锡锭 | Tin ingot | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 云南锡业股份有限公司、有色金属技术经济研究院有限责任公司、广西华锡集团股份有限公司 | 一年
+
+250 | W20222944 | 20202894-T-610 | 锌精矿化学分析方法 第23部分：铟含量的测定 火焰原子吸收光谱法 | Methods for chemical analysis of zinc concentrates—Part23：Determination of indium content—The atomic absorption method | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 深圳市中金岭南有色金属股份有限公司 | 与中文标准同步
+
+251 | W20222947 | 20204835-T-610 | 增材制造用高熵合金粉 | High entropy alloy powder for addictive manufacturing | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 江苏威拉里新材料科技有限公司 | 与中文标准同步
+
+252 | W20222940 | GB/T 41882-2022 | 增材制造用铜及铜合金粉 | Copper and copper alloy powder for additive manufacturing | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 西安欧中材料科技有限公司 | 一年
+
+253 | W20222865 | GB/T 17766-2020 | 固体矿产资源储量分类 | Classifications for mineral resources and mineral reserves | 英语 | 自然资源部(国土) | 全国自然资源与国土空间规划标准化技术委员会 | 自然资源部矿产资源储量评审中心 | 一年
+
+254 | W20222863 | GB/T 19492-2020 | 油气矿产资源储量分类 | Classifications for petroleum resources and reserves | 英语 | 自然资源部(国土) | 全国自然资源与国土空间规划标准化技术委员会 | 自然资源部油气资源战略研究中心 | 一年
+
+255 | W20222852 | GB/T 8423.3-2018 | 石油天然气工业术语 第3部分：油气地面工程 | Petroleum and natural gas industries terminology—Part 3: Oil-gas surface engineering | 英语 | 国家标准化管理委员会 | 全国石油天然气标准化技术委员会 | 国家管网集团北方管道有限责任公司、石油工业标准化究所 | 一年
+
+256 | W20222854 | GB/T 35068-2018 | 油气管道运行规范 | Operation and maintenance specification for oil and gas pipeline | 英语 | 国家标准化管理委员会 | 全国石油天然气标准化技术委员会 | 中石油北方管道有限责任公司、中国石油大学（北京）、石油工业标准化研究所 | 一年
+
+257 | W20222855 | GB/T 35068-2018 | 油气管道运行规范 | нормы по эксплуатации нефтегазопровода | 俄语 | 国家标准化管理委员会 | 全国石油天然气标准化技术委员会 | 中石油北方管道有限责任公司、石油工业标准化究所、中油国际管道公司 | 一年
+
+258 | W20222731 | GB/T 5599-2019 | 机车车辆动力学性能评定及试验鉴定规范 | Specification for dynamic performance assessment and testing verification of rolling stock | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+259 | W20222733 | GB/T 4549.11-2004 | 铁道车辆词汇  第11部分:专用货车附属设备 | Railway vehicle vocabulary--Part 11: Equipments attached to the special purpose freight car | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+260 | W20222736 | GB/T 4549.3-2004 | 铁道车辆词汇  第3部分:制动装置 | Railway vehicle vocabulary--Part 3:Brake equipments | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+261 | W20222735 | GB/T 15165-1994 | 铁路车站及枢纽术语 | Terminology for railway station and terminal | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+262 | W20222836 | GB/T 25338.1-2019 | 铁路道岔转辙机  第1部分：通用技术条件 | Switch machines for railways—Part 1:General specification | 英语 | 国家铁路局 | 国家铁路局 | 西器公司 | 一年
+
+263 | W20222835 | GB/T 25338.2-2019 | 铁路道岔转辙机  第2部分：试验方法 | Switch machines for railways—Part 2: Test methods | 英语 | 国家铁路局 | 国家铁路局 | 西器公司 | 一年
+
+264 | W20222734 | GB/T 7179-1997 | 铁路货运术语 | Terminology for railway freight traffic | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+265 | W20223030 | GB/T 12818-2021 | 铁路客车组装后的检查与试验规则 | Rules for inspecting and testing of railway passenger car after completion of construction | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+266 | W20222829 | GB/T 13317-2010 | 铁路旅客运输词汇 | Vocabulary for railway passenger transport | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+267 | W20222737 | GB/T 25341.1-2019 | 铁路旅客运输服务质量 第1部分：总则 | Quality of railway passenger transport service—Part 1:General | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+268 | W20222739 | GB/T 25341.2-2019 | 铁路旅客运输服务质量 第2部分：服务过程 | Quality of railway passenger transport service—Part 2:Service process | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+269 | W20222968 | 20205133-T-347 | 铁路旅客运输服务质量 第3部分：服务评价 | Quality of railway passenger transport service—Part 3:Quality measurement | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 与中文标准同步
+
+270 | W20222830 | GB/T 36543-2018 | 铁路桥梁词汇 | Terms for railway bridge | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+271 | W20222832 | GB/T 36505-2018 | 铁路线路词汇 | Terms for railway permanent way | 英语 | 国家铁路局 | 国家铁路局 | 铁科院标准所 | 一年
+
+272 | W20223021 | 20211176-T-347 | 城市间轨道交通 中低速磁悬浮地面设备 牵引供电系统 | Railway application - Fixed installations of medium and low speed maglev transportation - Traction power supply system | 英语 | 国家铁路局 | 全国轨道交通电气设备与系统标准化技术委员会 | 中铁第四勘察设计院集团有限公司 | 与中文标准同步
+
+273 | W20223020 | 20214506-T-347 | 轨道交通 机车车辆用电力变流器 第7部分：城轨车辆辅助变流器 | Railway applications—Power converters installed on board rolling stock—Part 7：Auxiliary converter for urban rail vehicles | 英语 | 国家铁路局 | 全国轨道交通电气设备与系统标准化技术委员会 | 株洲中车时代电气股份有限公司 | 与中文标准同步
+
+274 | W20222716 | GB/T 17623-2017 | 绝缘油中溶解气体组分含量的气相色谱测定法 | Determination of componental contents of gases dissolved in insulating oil by gas chromatography method | 英语 | 中国电力企业联合会 | 全国电气化学标准化技术委员会 | 国网福建省电力有限公司电力科学研究院 | 一年
+
+275 | W20222897 | GB/T 30370-2022 | 火力发电机组一次调频试验及性能验收导则 | Guide of primary frequency control test and performance acceptance for thermal power generating units | 英语 | 中国电力企业联合会 | 全国电站过程监控及信息标准化技术委员会 | 华北电力科学研究院有限责任公司、国网浙江省电力有限公司电力科学研究院 | 一年
+
+276 | W20222780 | GB/T 38921-2020 | 火力发电厂汽轮机安全保护系统技术条件 | Specification of steam turbine safty protection system for thermal power plant | 英语 | 中国电力企业联合会 | 全国电站过程监控及信息标准化技术委员会 | 国网湖南省电力有限公司电力科学研究院、Muhammad Nawaz Shareef University of Agriculture、湖南省湘电试验研究院有限公司、上海新华控制技术集团科技有限公司、国网浙江省电力有限公司电力科学研究 | 一年
+
+277 | W20222878 | GB/T 41303-2022 | 塔式太阳能热发电站吸热器技术要求 | Technical requirements for receiver of solar power tower plant | 英语 | 中国电力企业联合会 | 全国太阳能光热发电标准化技术委员会 | 中国能源建设集团有限公司、浙江大学 | 一年
+
+278 | W20222877 | GB/T 41307-2022 | 塔式太阳能热发电站吸热器检测方法 | Test method for receiver of solar power tower plant | 英语 | 中国电力企业联合会 | 全国太阳能光热发电标准化技术委员会 | 中国能源建设集团有限公司、浙江大学 | 一年
+
+279 | W20222777 | GB/T 36550-2018 | 抽水蓄能电站基本名词术语 | Basic terminology of pumped storage power station | 英语 | 中国电力企业联合会 | 中国电力企业联合会 | 国网新源控股有限公司 | 一年
+
+280 | W20222778 | GB/T 32894-2016 | 抽水蓄能机组工况转换技术导则 | Technical guide of mode transition for pumped storage unit | 英语 | 中国电力企业联合会 | 中国电力企业联合会 | 国网新源控股有限公司、国网新源控股有限公司抽水蓄能技术经济研究院、中国南方电网调峰调频发电公司 | 一年
+
+281 | W20222823 | GB/T 38913-2020 | 核级锆及锆合金管材氢化物取向因子检测方法 | Test methods for hydride orientation fraction of nuclear grade zirconium and zirconium alloy tubes | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 国核锆铪理化检测有限公司 | 一年
+
+282 | W20222955 | 20205126-T-339 | 乘用车车门开启预警系统性能要求及试验方法 | Performance requirements and test methods for vehicle door opening warning system | 英语 | 工业和信息化部 | 全国汽车标准化技术委员会 | 中国汽车技术研究中心有限公司、浙江吉利控股集团有限公司 | 与中文标准同步
+
+283 | W20222954 | 20205125-T-339 | 乘用车后方交通穿行提示系统性能要求及试验方法 | Performance requirement and testing methods for rear cross traffic alert system of passenger cars | 英语 | 工业和信息化部 | 全国汽车标准化技术委员会 | 中国汽车技术研究中心有限公司、中国第一汽车集团有限公司 | 与中文标准同步
+
+284 | W20222812 | GB/T 23000-2017 | 信息化和工业化融合管理体系 基础和术语 | Integration of informatization and industrialization management systems—Fundamentals and vocabulary | 英语 | 工业和信息化部 | 全国信息化和工业化融合管理标准化技术委员会 | 国家工业信息安全发展研究中心、清华大学 | 一年
+
+285 | W20222809 | GB/T 23002-2017 | 信息化和工业化融合管理体系 实施指南 | Integration of informatization and industrialization management systems— Implementation guidance | 英语 | 工业和信息化部 | 全国信息化和工业化融合管理标准化技术委员会 | 国家工业信息安全发展研究中心、清华大学 | 一年
+
+286 | W20222808 | GB/T 23001-2017 | 信息化和工业化融合管理体系 要求 | Integration of informatization and industrialization management systems—Requirements | 英语 | 工业和信息化部 | 全国信息化和工业化融合管理标准化技术委员会 | 国家工业信息安全发展研究中心、清华大学 | 一年
+
+287 | W20223026 | GB/T 39061-2020 | 汽车产品召回编号规则与编号应用 | Recall Numbering Rulers and Application for Motor Vehicle Products | 英语 | 国家标准化管理委员会 | 全国产品缺陷与安全管理标准化技术委员会 | 中国标准化研究院 | 一年
+
+288 | W20222822 | GB/T 39603-2020 | 缺陷汽车产品召回效果评估指南 | Guidelines for Recall Effectiveness Evaluation of Defective Motor Vehicle Products | 英语 | 国家标准化管理委员会 | 全国产品缺陷与安全管理标准化技术委员会 | 中国标准化研究院 | 一年
+
+289 | W20222684 | GB/T 39063-2020 | 消费品召回 电子电器风险评估 | Consumer Product Recall  - Risk Assessment for Electronics and Electrical Appliances | 英语 | 国家标准化管理委员会 | 全国产品缺陷与安全管理标准化技术委员会 | 中国标准化研究院 | 一年
+
+290 | W20223011 | 20205000-T-469 | 煤矿涌水水源快速判识与预排水资源化利用技术导则 | Technical guidance for Discrimination of water resource and the pre-utilization of coal mine water | 英语 | 国家标准化管理委员会 | 全国节水标准化技术委员会 | 中国矿业大学（北京） | 与中文标准同步
+
+291 | W20223014 | GB/T 18916.60-2021 | 取水定额 第60部分：有机硅 | Norm of water intake -  Part XX：Organic silicon | 英语 | 国家标准化管理委员会 | 全国节水标准化技术委员会 | 中国标准化研究院 | 一年
+
+292 | W20223009 | GB/T 18916.62-2022 | 取水定额 第62部分：水泥 | Norm of water intake — Part XX： Cement | 英语 | 国家标准化管理委员会 | 全国节水标准化技术委员会 | 中国标准化研究院 | 一年
+
+293 | W20223013 | GB/T 18916.63-2022 | 取水定额 第63部分：平板玻璃 | Norm of water intake —  Part XX：Glass | 英语 | 国家标准化管理委员会 | 全国节水标准化技术委员会 | 中国标准化研究院 | 一年
+
+294 | W20223012 | 20204998-T-469 | 取水定额 第64部分：建筑卫生陶瓷 | Norm of water intake — Part XX：Sanitary ceramics product | 英语 | 国家标准化管理委员会 | 全国节水标准化技术委员会 | 中国标准化研究院 | 与中文标准同步
+
+295 | W20222690 | GB/T 38879-2020 | 颗粒 粒度分析 彩色图像分析法 | Particle—Size analysis—Color image analysis methods | 英语 | 国家标准化管理委员会 | 全国颗粒表征与分检及筛网标准化技术委员会 | 中国石油大庆油田有限责任公司勘探开发研究院 | 一年
+
+296 | W20222997 | 20204957-T-469 | 合格评定 测量设备期间核查的方法指南 | Conformity assessment——Guidelines on methods of intermediate checks for measuring equipment | 英语 | 国家标准化管理委员会 | 全国认证认可标准化技术委员会 | 中国合格评定国家认可中心 | 与中文标准同步
+
+297 | W20222856 | GB/T 41519-2022 | 页岩气开发过程水资源保护要求 | Technical requirements for water resources protection during shale gas development | 英语 | 国家标准化管理委员会 | 全国天然气标准化技术委员会 | 中国石油天然气股份有限公司西南油气田分公司安全环保与技术监督研究院、全国天然气标准化技术委员会秘书处、能源行业页岩气标准化技术委员会秘书处 | 一年
+
+298 | W20223019 | GB/T 41611-2022 | 页岩气术语和定义 | Terms and definitions of shale gas | 英语 | 国家标准化管理委员会 | 全国天然气标准化技术委员会 | 中国石油化工股份有限公司石油勘探开发研究院、全国天然气标准化技术委员会秘书处、能源行业页岩气标准化技术委员会秘书处 | 一年
+
+299 | W20222982 | 20204956-T-469 | 硝化纤维素混合物的稳定性测试方法 | Stability tests for nitrocellulose mixtures | 英语 | 国家标准化管理委员会 | 全国危险化学品管理标准化技术委员会 | 上海化工院检测有限公司 | 与中文标准同步
+
+300 | W20222987 | 20204961-T-469 | 逆向物流服务评价指标 | Evaluation indicators for reverse logistics services | 英语 | 国家标准化管理委员会 | 全国物流标准化技术委员会 | 上海第二工业大学 | 与中文标准同步
+
+301 | W20222986 | GB/T 41834-2022 | 智慧物流服务指南 | Guidance on smart logistics services | 英语 | 国家标准化管理委员会 | 全国物流标准化技术委员会 | 日日顺供应链科技股份有限公司、天津大学 | 一年
+
+302 | W20222883 | GB/T 41831-2022 | 项目管理专业人员能力评价要求 | Common Competence Requirements for  Project Management Professional | 英语 | 国家标准化管理委员会 | 全国项目管理标准化技术委员会 | 微薄之力(北京)管理咨询有限公司、中国标准化协会、中国国际人才交流基金会、上海清晖管理咨询有限公司、山东省标准化研究院、华为技术有限公司 | 一年
+
+303 | W20222806 | GB/T 32910.3-2016 | 数据中心  资源利用  第3部分：电能能效要求和测量方法 | Data center - Resource utilization - Part 3:electric energy usage effectiveness requirements and measuring methods | 英语 | 国家标准化管理委员会 | 全国信息技术标准化技术委员会 | 中国电子技术标准化研究院、清华大学 | 一年
+
+304 | W20222976 | 20204925-T-469 | 信息技术 系统间远程通信和信息交换 实时以太网适配时间敏感网络技术要求 | nformation technology - Telecommunications and information exchange between systems - Technical requirements for real-time Ethernet adapt to time sensitive networking | 英语 | 国家标准化管理委员会 | 全国信息技术标准化技术委员会 | 重庆邮电大学、中国电子技术标准化研究院 | 与中文标准同步
+
+305 | W20222797 | GB/T 38441-2019 | 生铁及铸铁  铬、铜、镁、锰、钼、镍、磷、锡、钛、钒和硅的测定  电感耦合等离子体原子发射光谱法 | Pig iron and cast—Determination of chromium，copper，magnesium，manganese，molybdenum，nickel，phosphorus，tin，titanium，vanadium and silicon content—Inductively coupled plasma atomic emission spectrometric method | 英语 | 国家标准化管理委员会 | 全国铸造标准化技术委员会 | 共享装备股份有限公司、共享集团股份有限公司 | 一年
+
+306 | W20222702 | GB/T 37491-2019 | 低氧防治储粮害虫一般规则 | Guideline of low oxygen control grain storage insect | 英语 | 国家粮食和物资储备局 | 全国粮油标准化技术委员会 | 中储粮成都储藏研究院有限公司 | 一年
+
+307 | W20222876 | 20203796-T-432 | 小微湿地保护与管理规范 | Specifications on conservation and management of small wetlands | 英语 | 国家林业和草原局 | 全国湿地保护标准化技术委员会 | 南京大学常熟生态研究院、南大（常熟）研究院有限公司 | 与中文标准同步
+
+308 | W20222969 | GB/T 40833-2021 | 甘蔗皮渣中对香豆酸检测方法 高效液相色谱法 | Determination of p-coumaric acid in sugarcane rinds High performance liquid chromatography | 英语 | 国家市场监督管理总局 | 中国标准化研究院 | 北京化工大学、中国标准化研究院 | 一年
+
+309 | W20222991 | 20205078-T-424 | 供应链资产管理体系实施指南 | Implementation guidance for supply chain asset management system | 英语 | 国家市场监督管理总局 | 中国标准化研究院 | 中国标准化研究院、江苏省质量和标准化研究院 | 与中文标准同步
+
+310 | W20222994 | 20205079-T-424 | 合规管理体系有效性评价 | Effectiveness evaluation of compliance management system | 英语 | 国家市场监督管理总局 | 中国标准化研究院 | 中国标准化研究院 | 与中文标准同步
+
+311 | W20222995 | 20205074-T-424 | 农产品水溶性提取物中金属离子消除方法 离子交换法 | Metal ions removal in water soluble extracts of agricultural products – ion exchange method | 英语 | 国家市场监督管理总局 | 中国标准化研究院 | 中国标准化研究院、中科院兰州化学物理研究所、中科院过程工程研究所、北京市理化分析测试中心、北京林业大学、南京大学、南京师范大学 | 与中文标准同步
+
+312 | W20222992 | 20205075-T-424 | 植物提取物抗氧化活性评价 薄层色谱法 | Antioxidant capacity assessment of plant extract-Thin layer chromatography method | 英语 | 国家市场监督管理总局 | 中国标准化研究院 | 江南大学 | 与中文标准同步
+
+313 | W20222879 | GB/T 41645-2022 | 超高压食品质量控制通用技术规范 | General technical specification for quality control of food by ultra-high pressure processing | 英语 | 国家市场监督管理总局 | 全国食品质量控制与管理标准化技术委员会 | 中国农业大学 | 一年
+
+314 | W20222721 | GB/T 37850-2019 | 食品从业人员用工作服技术要求 | Technical requirements for work wear in food practitioner | 英语 | 国家市场监督管理总局 | 全国食品质量控制与管理标准化技术委员会 | 中国标准化研究院 | 一年
+
+315 | W20222752 | GB/T 40148-2021 | 科技评估基本术语 | Basic terminology of science and technology evaluation | 英语 | 科学技术部 | 全国科技评估标准化技术委员会 | 科技部科技评估中心、中国标准化研究院、国家科技基础条件平台中心 | 一年
+
+316 | W20222751 | GB/T 40147-2021 | 科技评估通则 | General rules for science and technology evaluation | 英语 | 科学技术部 | 全国科技评估标准化技术委员会 | 科技部科技评估中心、中国标准化研究院、国家科技基础条件平台中心 | 一年
+
+317 | W20222979 | 20205109-T-326 | 表土资源保护和再利用技术规范 | Technical specification for the protection and application of topsoil resources | 英语 | 农业农村部 | 全国土壤质量标准化技术委员会 | 上海辰山植物园 | 与中文标准同步
+
+318 | W20222980 | 20205107-T-326 | 土壤质量  盐碱地农业利用土壤分类分级 | Soil quality Classification and grade of saline-alkali soil for agricultural use | 英语 | 农业农村部 | 全国土壤质量标准化技术委员会 | 中国农业大学土地科学与技术学院、中国农业大学资源与环境学院、北京环境工程技术有限公司 | 与中文标准同步
+
+319 | W20222981 | 20205108-T-326 | 土壤质量 土壤中22种元素的测定 酸溶-电感耦合等离子体质谱法 | Soil quality — Determination of 22 elements - Dissolution with acids - by Inductively Coupled Plasma - Mass Spectrometry | 英语 | 农业农村部 | 全国土壤质量标准化技术委员会 | 中国科学院南京土壤研究所 | 与中文标准同步
+
+320 | W20223028 | 20204647-T-450 | 国家城镇救援队能力建设与分级测评标准 | Standard of National Urban Search and Rescue Capacity Buildings, Classification and Accreditation | 英语 | 应急管理部 | 应急管理部 | 中国地震应急搜救中心 | 与中文标准同步
+
+321 | W20223023 | 20214332-T-605 | 金属材料 超高周疲劳 超声疲劳试验方法 | Metallic materials—Very-high cycle fatigue—Ultrasonic fatigue test method | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 武钢有限技术中心、宝钢股份中央研究院、冶金工业信息标准研究院 | 与中文标准同步
+
+322 | W20222978 | 20204774-T-605 | 金属和合金的腐蚀 建筑用钢构件及连接件耐腐蚀性能测试方法 | Corrosion of metals and alloys — Test method for the corrosion of construction steel member and connections | 英语 | 中国钢铁工业协会 | 全国钢标准化技术委员会 | 中冶建筑研究总院有限公司、冶金工业信息标准研究院 | 与中文标准同步
+
+323 | W20222970 | 20204783-T-605 | 铁矿烧结系统静态漏风率检测方法 | Testing method for static air leakage rate of iron ore sintering system | 英语 | 中国钢铁工业协会 | 全国铁矿石与直接还原铁标准化技术委员会 | 中冶长天国际工程有限责任公司 | 与中文标准同步
+
+324 | W20222775 | GB/T 37703-2019 | 地面废墟搜救机器人通用技术条件 | General specifications of ground robots for search and rescue in ruins | 英语 | 中国机械工业联合会 | 全国机器人标准化技术委员会 | 香港中文大学、中机生产力促进中心、中国科学院沈阳自动化研究所、国家市场监管总局、福建省特种设备检验研究院、北京邮电大学、南京市特种设备安全监督检验研究院 | 一年
+
+325 | W20222776 | GB/T 36321-2018 | 特种机器人 分类、符号、标志 | Special robot — Classification, symbol, mark | 英语 | 中国机械工业联合会 | 全国机器人标准化技术委员会 | 福建省特种设备检验研究院、国家市场监管总局、香港中文大学、中机生产力促进中心、北京邮电大学、南京市特种设备安全监督检验研究院 | 一年
+
+326 | W20222779 | GB/T 36239-2018 | 特种机器人 术语 | Special Robot-Terms | 英语 | 中国机械工业联合会 | 全国机器人标准化技术委员会 | 香港中文大学、中机生产力促进中心、国家市场监管总局、北京邮电大学、福建省特种设备检验研究院、南京市特种设备安全监督检验研究院 | 一年
+
+327 | W20222774 | GB/T 37704-2019 | 运动康复训练机器人通用技术条件 | General specifications for motion rehabilitation training robot | 英语 | 中国机械工业联合会 | 全国机器人标准化技术委员会 | 东南大学、中机生产力促进中心、国家市场监管总局、福建省特种设备检验研究院、北京邮电大学、香港中文大学、南京市特种设备安全监督检验研究院、北京航空航天大学生物与医学工程学院 | 一年
+
+328 | W20223002 | 20204722-T-604 | 激光定向能量沉积机床  通用技术规范 | Selective laser sintering machines—General specification | 英语 | 中国机械工业联合会 | 全国特种加工机床标准化技术委员会 | 南京中科煜宸激光技术有限公司 | 与中文标准同步
+
+329 | W20223024 | 20214102-T-491 | 临界弯曲半径测量 液氮温区Bi-2223超导带材的临界弯曲半径测量 | Critical bending radius measurment - The critical bending radius of Bi-2223 superconducting wires in liquid nitrogen temperatures | 英语 | 中国科学院 | 全国超导标准化技术委员会 | 中国科学院电工研究所 | 与中文标准同步
+
+330 | W20222962 | 20204668-T-491 | 成像衍射光学元件衍射效率的测量方法 | Measurement of diffraction efficiency for imaging diffractive optical elements | 英语 | 中国科学院 | 全国光电测量标准化技术委员会 | 长春理工大学 | 与中文标准同步
+
+331 | W20222963 | 20204105-T-491 | 光电测量 智能驾驶汽车用激光雷达主要参数测试方法 | Opto-electronic Measurement—Measurement methods for main parameter of laser radar in intelligent driving system | 英语 | 中国科学院 | 全国光电测量标准化技术委员会 | 中国科学院空天信息创新研究院 | 与中文标准同步
+
+332 | W20222964 | 20204097-T-491 | 影像灰度标准显示函数标定方法 | The calibration method of grayscale standard display function(GSDF) for image | 英语 | 中国科学院 | 全国光电测量标准化技术委员会 | 中国计量科学研究院 | 与中文标准同步
+
+333 | W20222911 | 20202939-T-491 | 空间辐射生物学实验技术规范  第一部分 总则 | Requirement for Space Radiation Biology Experiment Technology   Part 1  General Principle | 英语 | 中国科学院 | 全国空间科学及其应用标准化技术委员会 | 大连海事大学 | 与中文标准同步
+
+334 | W20222910 | 20201395-T-491 | 空间有效载荷再飞要求 | Requirements of Re-flight Space payloads | 英语 | 中国科学院 | 全国空间科学及其应用标准化技术委员会 | 中国科学院空间应用工程与技术中心 | 与中文标准同步
+
+335 | W20222802 | GB/T 30112-2013 | 月球空间坐标系 | The lunar coordinate system | 英语 | 中国科学院 | 全国空间科学及其应用标准化技术委员会 | 中国科学院国家天文台 | 一年
+
+336 | W20222965 | GB/T 41539-2022 | 卫星遥感影像地表温度产品规范 | Specifications for surface temperature product from satellite remote sensing imagery | 英语 | 中国科学院 | 全国遥感技术标准化技术委员会 | 中国农业科学院农业资源与农业区划研究所、中国科学院地理科学与资源研究所 | 一年
+
+337 | W20222712 | GB/T 32320-2015 | 银行营业网点服务基本要求 | YÊU CẦU CƠ BẢN ĐỐI VỚI DỊCH VỤ CỦA CÁC CHI NHÁNH NGÂN HÀNG | 越南语 | 中国人民银行 | 全国金融标准化技术委员会 | 中国人民银行南宁中心支行、北京国家金融标准化研究院有限责任公司 | 一年
+
+338 | W20222715 | GB/T 32320-2015 | 银行营业网点服务基本要求 | Requisitos Básicos para os Serviços das Filiais Bancárias | 葡萄牙语 | 中国人民银行 | 全国金融标准化技术委员会 | 中国人民银行广州分行、北京国家金融标准化研究院有限责任公司  | 一年
+
+339 | W20222714 | GB/T 32320-2015 | 银行营业网点服务基本要求 | តប្រូវការជារូលដ្ឋា នននសេវាករមសាខាធនាគារ | 柬埔寨语 | 中国人民银行 | 全国金融标准化技术委员会 | 中国人民银行南宁中心支行、北京国家金融标准化研究院有限责任公司  | 一年
+
+340 | W20222713 | GB/T 32318-2015 | 银行营业网点服务评价准则 | Critérios de Avaliação dos Serviços das Filiais Bancárias | 葡萄牙语 | 中国人民银行 | 全国金融标准化技术委员会 | 中国人民银行广州分行、北京国家金融标准化研究院有限责任公司  | 一年
+
+341 | W20222763 | GB/T 39970-2021 | 汽车轮胎惯性滑行通过噪声限值和等级 | Thresholds and grading of coast-by noise for motor vehicle tyres | 英语 | 中国石油和化学工业联合会 | 全国轮胎轮辋标准化技术委员会 | 北京橡胶工业研究设计院有限公司 | 一年
+
+342 | W20222764 | GB/T 39971-2021 | 汽车轮胎湿路面相对抓着指数限值和等级 | Thresholds and grading of relative wet grip index for motor vehicle tyres | 英语 | 中国石油和化学工业联合会 | 全国轮胎轮辋标准化技术委员会 | 北京橡胶工业研究设计院有限公司 | 一年
+
+343 | W20222988 | 20205048-T-606 | 塑料 色母料 第1部分：命名系统和分类基础 | Plastics—Color masterbatch—Part 1: Designation system and basis for specifications | 英语 | 中国石油和化学工业联合会 | 全国塑料标准化技术委员会 | 金发科技股份有限公司 | 与中文标准同步
+
+344 | W20222882 | 20214354-T-610 | 钴酸锂电化学性能测试 首次放电比容量及首次充放电效率测试方法 | Electrochemical performance test of lithium cobalt oxide—Test method for the initial specific discharge capacity and the initial efficiency | 英语 | 中国有色金属工业协会 | 全国有色金属标准化技术委员会 | 天津国安盟固利新材料科技股份有限公司 | 与中文标准同步
+
+345 | W20222896 | 20211139-T-333 | 城市轨道交通安全防范系统技术要求 | Technical requirements of security system of urban rail transit | 英语 | 住房和城乡建设部 | 全国城市轨道交通标准化技术委员会 | 公安部第三研究所 | 与中文标准同步
+
+346 | W20222761 | GB/T 37532-2019 | 城市轨道交通市域快线120 km/h～160 km/h车辆通用技术条件 | General technical specification for 120 km/h～160 km/h commuter express of urban rail transit | 英语 | 住房和城乡建设部 | 全国城市轨道交通标准化技术委员会 | 中车青岛四方机车车辆股份有限公司 | 一年
+
+347 | W20222874 | 20220381-T-333 | 医疗废物焚烧厂环境监测技术要求 | Technical requirement for environmental monitory on medical waste incineration plants | 英语 | 住房和城乡建设部 | 全国城镇环境卫生标准化技术委员会 | 重庆三峰环境集团股份有限公司 | 与中文标准同步
+
+348 | W20222688 | GB/T 40768-2021 | 视频流与时空信息融合编码规范 | Specifications for video stream and spatial-temporal information fusion encoding | 英语 | 自然资源部(测绘地理) | 全国地理信息标准化技术委员会 | 中测新图（北京）遥感技术有限公司、浙江中测新图地理信息技术有限公司、自然资源部测绘标准化研究所 | 一年
+
+349 | W20222880 | GB/T 40991-2021 | 微量物证的提取、包装方法 | Collecting and packaging methods for trace evidence | 英语 | 公安部 | 全国刑事技术标准化技术委员会 | 公安部物证鉴定中心 | 一年
+
+350 | W20222696 | GB/T 14909-2021 | 能量系统㶲分析技术导则 | Technical guidelines for exergy analysis in energy systems | 英语 | 国家标准化管理委员会 | 全国能源基础与管理标准化技术委员会 | 清华大学 | 一年
+
+351 | W20223025 | GB/T 28951-2021 | 中国森林认证 森林经营 | Forest certification in China-Forest management | 英语 | 国家林业和草原局 | 全国森林可持续经营与森林认证标准化技术委员会 | 中国林业科学研究院林业科技信息研究所、广东省林业科学研究院、国家林业和草原局科技发展中心 | 一年
+
+352 | W20222902 | 20204830-T-609 | 绿色产品评价  石材 | specification for green product assessment of stone | 英语 | 中国建筑材料联合会 | 全国石材标准化技术委员会 | 中材人工晶体研究院有限公司 | 与中文标准同步
+
+353 | W20222907 | 20202644-T-607 | 绿色产品评价  日用陶瓷 | Evaluation of environmental products: domestic ceramic | 英语 | 中国轻工业联合会 | 全国日用陶瓷标准化技术委员会 | 中国轻工业陶瓷研究所 | 与中文标准同步
+
+354 | W20222887 | 20205029-T-607 | 绿色产品评价 鞋类产品 | Green product assessment -- Footwear products | 英语 | 中国轻工业联合会 | 全国制鞋标准化技术委员会 | 中国皮革制鞋研究院有限公司 | 与中文标准同步
+
+355 | W20222861 | GB/T 40983-2021 | 新型冠状病毒IgG抗体检测试剂盒质量评价要求 | Quality assessment requirements for anti- Novel Coronavirus SARS-CoV-2 IgG detection kit | 英语 | 国家药品监督管理局 | 全国医用临床检验实验室和体外诊断系统标准化技术委员会 | 中国食品药品检定研究院 | 一年
+
+356 | W20222858 | GB/T 40984-2021 | 新型冠状病毒IgM抗体检测试剂盒质量评价要求 | Quality assessment requirements for anti- Novel Coronavirus SARS-CoV-2 IgM detection kit | 英语 | 国家药品监督管理局 | 全国医用临床检验实验室和体外诊断系统标准化技术委员会 | 中国食品药品检定研究院 | 一年
+
+357 | W20222860 | GB/T 40982-2021 | 新型冠状病毒核酸检测试剂盒质量评价要求 | Quality assessment requirements for Novel Coronavirus SARS-CoV-2 nucleic acid detection kit | 英语 | 国家药品监督管理局 | 全国医用临床检验实验室和体外诊断系统标准化技术委员会 | 中国食品药品检定研究院 | 一年
+
+358 | W20222859 | GB/T 40999-2021 | 新型冠状病毒抗体检测试剂盒质量评价要求 | Quality assessment requirements for anti- Novel Coronavirus SARS-CoV-2 antibodies detection kit | 英语 | 国家药品监督管理局 | 全国医用临床检验实验室和体外诊断系统标准化技术委员会 | 中国食品药品检定研究院 | 一年
+
+359 | W20222857 | GB/T 40966-2021 | 新型冠状病毒抗原检测试剂盒质量评价要求 | Quality assessment requirements for Novel Coronavirus SARS-CoV-2 antigens detection kit | 英语 | 国家药品监督管理局 | 全国医用临床检验实验室和体外诊断系统标准化技术委员会 | 中国食品药品检定研究院 | 一年
+
+360 | W20222895 | GB/Z 12414-2021 | 药用玻璃管 | Pharmaceutical glass tubing | 英语 | 中国轻工业联合会 | 全国玻璃仪器标准化技术委员会 | 北京市药品包装材料检验所、山东力诺特种玻璃股份有限公司 | 一年
+
+国家标准化管理委员会秘书处               2022年12月30日印发
