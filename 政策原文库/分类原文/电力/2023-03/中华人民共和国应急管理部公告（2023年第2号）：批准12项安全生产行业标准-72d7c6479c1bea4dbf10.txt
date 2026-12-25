@@ -1,0 +1,5081 @@
+中华人民共和国应急管理部
+
+公告
+
+2023年 第2号
+
+中华人民共和国应急管理部批准以下12项安全生产行业标准，其中，AQ/T 2033—2023《金属非金属地下矿山紧急避险系统建设规范》替代原AQ 2033—2011，AQ/T 2034—2023《金属非金属地下矿山压风自救系统建设规范》替代原AQ 2034—2011，AQ/T 2035—2023《金属非金属地下矿山供水施救系统建设规范》替代原AQ 2035—2011，AQ/T 4105—2023《烟花爆竹 烟火药TNT当量测定方法》替代原AQ 4105—2008。现予公布（标准文本见附件），自2023年8月20日起施行。
+
+附件：
+
+1.AQ 1119—2023 煤矿井下人员定位系统通用技术条件.pdf
+
+2.AQ/T 1120—2023 煤层气地面开采建设项目安全验收评价实施细则.pdf
+
+3.AQ/T 1121—2023 煤矿安全现状评价实施细则.pdf
+
+4.AQ/T 1122—2023 煤层气地面开采企业安全现状评价实施细则.pdf
+
+5.AQ/T 1123—2023 矿山救援队风险预控管理体系要求.pdf
+
+6.AQ/T 2033—2023 金属非金属地下矿山紧急避险系统建设规范.pdf
+
+7.AQ/T 2034—2023 金属非金属地下矿山压风自救系统建设规范.pdf
+
+8.AQ/T 2035—2023 金属非金属地下矿山供水施救系统建设规范.pdf
+
+9.AQ/T 2080—2023 金属非金属地下矿山在用人员定位系统安全检测检验规范.pdf
+
+10.AQ/T 2081—2023 金属非金属矿山在用带式输送机安全检测检验规范.pdf
+
+11.AQ 4131—2023 烟花爆竹重大危险源辨识.pdf
+
+12.AQ/T 4105—2023 烟花爆竹 烟火药TNT当量测定方法.pdf
+
+应急管理部
+
+2023年2月21日
+
+正文下载：
+
+中华人民共和国应急管理部公告（2023年第2号）_批准12项安全生产行业标准.doc
+
+中华人民共和国应急管理部公告（2023年第2号）_批准12项安全生产行业标准.pdf
+
+ICS  13. 100
+CCS D 09              f Q
+
+中华人民共和国安全生产行业标准
+
+                                        AQ 1119一2023
+
+
+
+
+
+煤矿井下人员定位系统通用技术条件
+
+
+General technical conditions of the system for underground personnel positioning
+
+
+
+
+
+2023-02-21 发布                                              2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ 1119一2023
+
+
+
+                     目   次
+
+
+Bi  Gf   cee eee  ese eseceecoeceecee cesses sessesues eee eeeceeceecessaecesessessessssassiseetecsecsesscistiteeesessssreeee
+
+AQ 1119一2023
+
+
+
+              前   言
+
+
+  本文件按照GB/T  1.  1 一2020标准化工作导则  第1 部分:标准化文件的结构和起草规则》的规
+
+  请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会煤矿安全分技术委员会(SAC/VTC 288/SC 1)归口。
+  本文件起草单位:中国矿业大学(北京) 深圳市翌日科技有限公司.山东能源集团有限公司.煤炭科
+学技术研究院有限公司.北京永安信通科技 有限公司、华夏天信智能物联(大连)有限公司、国能神东煤
+痰集团 有限责任公司   ` 安标国家矿用产品安全标志中心 有限公司、.江苏三恒科技股份有限公司.中煤科
+工集团常州研究院有限公司.中煤科工集团重庆研究院有限公司。
+  本文件主要起草人: 孙继平、喻川, 刘 坤、密学丽、郭爱军.李长录、常琳、王晓东、蒋玉华.王海波、
+BEG  KUL.
+
+
+
+
+
+   Il
+
+AQ 1119一2023
+
+
+       煤矿井下人员定位系统通用技术条件
+
+
+
+1 范围
+
+
+  本文件规定了煤矿井下人员 乱俯系统的型号和分类.技术要束让验方法和检验规则。本文件适用
+于包括煤矿井下人员精确定人陵统的煤矿井上xs遇交位系统(以下简咎          ) 。
+
+2 规范性引用文件
+
+  下列文件中量内容通地区中的规范性引用而构成本文件必不可少的条款。其卉,注日期的引用文
+件, 仅该日期对永的版本适用于本文件:不注日期的引用文件,其最新版本( 包医所有了竟修改 单)适用于
+本文件。
+  GB/T    2887  计算 机场地通用规范
+    GB/T/8836.2 FE EE             2 部inhi Parl  ik
+
+  asGB/T  MAN  aaiasehAAA Neen iol   aici   GBR  17624317626,2  HhREARA  ae    lasek      if    Hi REIRN N     GB/T  176264  ”电磁电三其 1AAER YE THLE                        ee Ay oes人  honey                                                    tise    ik So
+     GB/T   1762615  MT           HARESE  2 iitUt  nNong                                          286   RP   fe22 Gp el EEAwie:—
+   MT/  量?2              一  天8 ea
+A               a Page ce.  her 全   MT/T i  |                                                                                                 — ma|        昌16   BR ee7  Wee aITNEE ——
+  MT/T           1180 ”矿周现场总线
+   MT/T  113k     #             ADK
+
+
+3 术语和定义
+
+  下列术语和定义 适用是本文件:
+
+3.1
+煤矿井下人员定位系统positioning system for underground    _personnel
+  监测井下人员位置的系统,具有携                 ie areal                                                                               PPA   FEY Za tA HE a  DX BE  Zl) St  / ABR
+制区域时刻.出/人准入区域时刻. 超层越界起/ 止时刻   a A  AE: Woo  DK a a  / EE 22d). TE Ea] / frie BAY EY Tia],
+井下和重点区域人员数量.井下人员活动路线等信息的监测、.显示打印、储存查询、报警.管理等功能。
+
+3.2
+  煤矿井下人员精确定位系统   accurate positioning system for underground personnel
+ 静态定位误差小于0.   3 m 的煤矿井下人员定位系统。
+
+
+                                                                                                                                                                                                    1
+
+AQ 1119一2023
+
+3.3
+  E(x   positioning card
+  由下井人员携带, 保存有定位算法和身份识别信息; 当进入定位分站定位范围时,将身份识别信息
+发送给定位分站,与定位分站共同测定定位卡位 置;具有发出事故报警,接收紧急撤人命令.声光和振动
+报警等功能。
+3.4
+   定位分站positioning substatio
+  通过无线方式读取定位卡风 用和份识别信息,与定位卡共同测定 惫位卡位置;接受定位卡发出的事故
+报警,向定位卡发送紧急撤人而令;通过网络诡换各全他芭问通信的讽备。
+
+3.5
+
+  主机   host
+ 通过网络交换机等与定  站双向通信;接收定位卡位 置.身份  识别枉故报警等信息;向定位分站
+下传紧急撤人命伪;具有 币休卡身份识别.位置计算、移动路径生成.报警判副.数据多计及处理、存储、
+显示\声光报警怕人机对语、控制打印输出、联网等功能。
+
+3.6
+  并发数     concurrent identificatio mu beri
+   HER ALE  VA tie HeiBETa EE  a  HE ih a  He             i  fV7 5)  HH AE TE 8 WY       ae  RE 1h Bi BYSie
+
+
+3.7
+   i /iRik        aisreading 了              ™;    Sf读 员以最大位移hy最    得K         并    通     ali)        cay WA i   ae E位卡位置(含漏
+3.8 和误调的  量与通过定亿鸭g定人和                 |
+   fee BL  GE At VB GAR  TIERRA  tneasec } ba
+       —3.9                        HE  is \Z 全全  定位    区域    identifiable area 全全=
+  end alp aa.   oe
+3. 10  ee
+   = AKM \key are
+   FAK REE    tit  aE  Te FT SEW SE KS,
+
+3.11
+   限制区域forbidden area
+  AE RAK EAR  A TP  any x bX  ,
+
+3.12
+     fe Ki Kis; = dangerous area
+  老空区IEG BCT BS tH  EE  Bose DX     SA             ian   Se FS $e  Bose DR BIG   he DK  SIRE          Sst Se MAB  AT I  9 BAB
+区域。
+3. 13准入区域access area
+  井下爆炸物品库、.变电所.水泵房等需持证或批准后方可进入的区域。
+
+3. 14
+
+ ALi    maximum velocity
+
+  2
+
+AQ 1119一2023
+
+  正确测定定位卡位置所允许的最大移动速度。
+
+3. 15
+   静态定位误差static positioning error
+
+
+
+
+                                                                                                                                                          。  定位卡处于静止状态时,系统测定的定位卡位置与定位卡实际位置的差值
+
+3. 16
+  动态定位误差” dynamic positioning error
+  定位卡处于运动状态时,系统测定的是从下位置 与定布   际位置的差值。
+
+3. 17
+   (EIEN  LLL    portablé    locator
+    SAA  Be  Ne.  ee AT Ab AS E10 SD FSSPHnH TEA,    EF) ESQI HE.
+
+4 型号和分类
+
+4.1 型号
+
+    品型易 应符合AMT 286 ee
+《2 3  hy
+4.2.1  按 宣位工作原理分类: fr\NMy,       TAUNTED)ahIC          NAANNA(
+
+
+  d  Fre|  ae |    Mt N   MWh                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    A  (?)           NIKO),  1 a
+
+     b)   ZigBee;            Why >  a= z=
+
+
+
+
+
+               oo  OS
+     e)  5G;
+     f) 其他。
+4.2.3 按定位工作频率分张:
+     a)  特高频, TE SR  800 MHz一3 GHz(  含3GHz);
+     b) 超高频,工作顺率为      3 Hz 一30GHz(含30 GHz);
+     c) 其他。
+4.2.4 按定位精度分类:
+     a) 煤矿井下人员定位系统   有
+     b) 煤矿井下人员精确定位系统。
+
+
+5 技术要求
+
+
+5.1 一般要求
+
+5.1.1 系统应符合本文件的规定,并按照经规定程序批准的图样及文件制造和成套。
+
+                                                                                                                                              3
+
+AQ 1119一2023
+
+5.1.2 中心站.入井电缆和含金属导体的光缆的入井口处应具有防雷措施。
+5.1.3 定位卡不应设置在矿工 帽、.头灯等靠近头部的位置。
+
+5.2 环境条件
+
+5.2.1  系统中用于机房. 调度室的设备,应能在下列条件下正常工作:
+     a) “环境温度:15 人一   30"C
+     b)  FAXTRERE40% ~70% ;
+     c) 温度变化率: 小于10 _29 三;
+     d) 大气压力:80 kPagt06 kPa;
+     e)  GB/T 2887 规定  的尘埃     HBT .噪声.电磁场干扰和接地有琐仁。
+5.2.2 ABP   FO IEPee  ie ZEB ARE PE a  AE
+     a)  环境温度  局°C ~407C;
+     b) 平均相对湿度: BAF   95% (+25 °C);
+     c)  KEI :80    kPa~106 kPa;
+     d)  RRR  SE    BL     Sor AEE Ae  (ELC KS  Sts AY JB  HE PS
+5.3 HAIR                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |                                           |
+     a)    a HR.  380 V,22 A   i  p° 上|     b)   者波:    F 5%  al  ,    i                                                                                                                                                                                                                                                                                          ( Nt |     )    h
+5.3.2    IPFRA i         ni BR,                                                                                                                 |  OOO,
+     a)  Wiis eeejsHAR  127 V\880 VE   1140— AND许偏差;
+     b)  iE:  ARF 10%;  i /全会全全     c)   ARK .50                        Mk.  REG2E+50  2=— 全人
+5.4  SZ   系统组                                                                      [
+
+ FB—  EAE  WL       EE  SE RE     BR EAM  2   30 HL CT 5  ae  PS.      A    fit FP 0 Se
+BL)电源箱(含 每用电源SS E11   TS)  BE CHT BE EP  — PS) HE                    EER     / OPRG&E
+fr oeIM
+
+5.5  主要功能
+
+
+5.5.1 监测
+
+5.5.1.1  系统应具有携卡人员位辕哎时刻监测功能。
+5.5.1.2 系统应具有携卡人员出/人井时刻写四                                                               PR         SHY       Zl) .出/人限制区域时刻.出/和人准入区域
+时刻等监测功能。
+5.5.1.3 系统应具有携卡人员超层越界起/ 止时刻,临近危险区域起/ 止时刻等监测功能。
+5.5.1.4 系统应能对乘坐胶轮车.电机车等各种运输工具的携卡人员进行位置监测。
+5.5.1.5 系统应能识别多个同时进入定位区域的定位卡。
+5.5.1.6 系统应具有定位卡工作是否正常和每位下井人员携带1 张本人定位卡的唯一性检测功能。
+
+  4
+
+AQ 1119一2023
+
+
+5.5.1.7     系统应具有使用便携式定位仪脱网定位功能。便携式定位仪应具有独立测量和显示定位卡
+距离,遇险遇难人员搜寻,             电量显示等功能。
+5.5.1.8 定位卡应具有向定位分站发出事故报警信息功能。
+5.5.1.9     定位卡应具有接收紧急撤人命令. 声光和振动报警等功能; 宜具有信息显示功能。
+5.5.1.10 系统宜具有定位卡移动速度监测与异常报警功能。
+5.5.1.11 系统宜具有定位卡长时间静止和姿态异常报警功能。
+5.5.1.12 定位卡宜具有低电量指示报先    鄙能-
+5.5.1.13 定位分站应具有供电%芝显示功能; 宜具有供电状态EP   Ae
+
+5.5.2 管理
+
+5.5.2.1 系统应具丰乌卡人员 月并总数及人员出/人井时刻下并二人作时间玛显示打印、查询等功
+能,并具有超时人员耻数及人人.超员人员总数及人员报警.显示、.打印、鳃绚等功能
+5.5.2.2 系统 应矢有           携-从员出/和重点区域总数及人员、出/人重点区域  时刻、.了难时间等显示、打
+印.查询等功能翼f具有 趋时人员总数及人员、超员人员总数及人员报和警GL aS OAT ED ASHAE
+5.5.2.3  系统 应具有斤卡人员出/入准入区域总数及人员、出/人准入区域时记,工作 柄间等显示、打
+5.5.2.4印.查询等功能,并有SALE A te JEU La       baa     a  as AT  ER  ACh GO A            ARID   BUM     JA  Hi UK  FABER  BABU CAN AB A  nt     8   EEEAT
+aoe  a,  |5.5.2.5  RAAMAABEA  fale  ike/ LEAS  Al)    Mes I 7  We CX Saab / EY a)  ie FPA SA
+ree ee ™
+5.5. 2. 6Dh   BRSERAHF RI    oA  EGET  AL ee ea sc   fe  ae gee 及和    WS    PIN    A  as PTL   ree Se5.5.2.7 |RAMA  等出和   /人重点区域时刻.工作时间显示、气印                     ` 查哆等功能。
+5.5.2.85.5.2.9 |aI   FQNmane 7  STEN A) SEESi
+效期.职务|ABNERA苞工种肝在区队班级\宝要工作地二每月下非次数、下非时疗.每天下才情况等恒示打印、mehe   as eae i 岗证及有
+在询等功人5.5.2.10  Fe SENT FT HERI,DX Jae I                                i 2iae eS AB Sei   AAi、显示AT EAR  Dh fe
+5.5.2.11  ARMAS     EL
+
+5.5.3 ”存储得询
+
+5.5.3.1  ABET                                                                                CEDURE. TERS                                 A Ld
+     a)  HEE ABA ARNE  Be  HC NPBA
+     b) 携卡人员出/ 观井时刻;
+     c)  携卡人员出/人一 丰区域时妈
+     d)  携卡人员出/人限制交战时刻;
+     e) 携卡人员出/入准入区域
+     f)  携卡人员出/人作业地点时刻;
+     g) ，携卡人员超层越界起/ 止时刻;
+       hh)                        止时刻;     携卡人员临近危险区域起/
+     i) 超员总数.起/ 止时刻及人员，
+           j            )  超时人员总数,起/ 止时刻及人员，
+     k)  进入限制区域人员总数,起/ 止时刻及人员;
+
+                                                                                                                                               5
+
+AQ 1119一2023
+
+     1)  进入准入区域人员总数,起/ 止时刻及人员;
+    m)    超层越界人员总数.起/ 止时刻及人员，
+     n) 临近危险区域人员总数.起/ 止时刻及人员;
+     o) 工作异常人员总数.起/ 止时刻及人员;
+     p) 卡号、姓名、身份证号.出生年月血型,电话、家属联系电话.上岗证及有效期.职务或工种.所
+    在区队班组.主要工作地点等。
+5.5.3.2  ARAMA  AIAN. Ai:
+     a)  按人员和人员总数查询
+     b) 按时间查询;
+
+     d) 按定位分站   查询;
+     e) 按超时报警查询;
+     f) 按超员报答查话
+     g) 按限制区域报警查询;
+     h) 按准民区域据符查询;
+     i) 按超
+            ) 控临近危聊区域报警查询   j     层越男骤警查询; a    Hi     kx      res cron           |
+    m)
+本     腕部门  泪询;   【WU|                SN es5.5.3.3 SMA  Bi UR  3   据    BR EAE   ACB ET
+统应具有区错误ma5.5.3.4                    Nak
+5.5.3.5 |RSE  IMI A8D  | OOOee    | pie(2S)iha      Wi AeHR|fi 2 \z’     i a= inn EE   APL2s
+                               | = 2 =
+5.5.4.1 系wer: =
+5.5.4.2 系统 必具有列表显示功能。显示内容包括:
+     a)  PSEA BORA  BR
+     b) HEARSRAFLOBA
+     c) 超时报警RA
+     d) REFA  BERR
+     e)      BER ih DX a  HR  Sigs iOR
+     £) MEABBRAB BR A
+     g) 超层越界人员总数及人员
+     h)  临近危险区域人员总数及人员，
+   i) 特种作业人员工作异常报警总数及人员等。
+5.5.4.3     系统应具有井埠系统图动态显示功能。显示内容包括巷道布置模拟图.下井人员总数、.重点
+区域人员总数.人员位置及姓名、超时报警.超员报警.进入限制区域报警.进入准入区域报警.超层越界
+报警.临近危险区域报警.特种作业人员工作异常报警.人员位置轨迹回放等;应具有漫游.总图加局部
+
+
+
+
+                                            。放大、分页显示等方式
+
+  6
+
+AQ 1119一2023
+
+5.5.4.4 系统应具有系统设备布置图显示功能。显示内容包括定位分站、电源箱、交换机、天线等
+设备的设备名称、相对位置和运行状态等。若系统庞大一屏容纳不了,可漫游分页或总图加局部
+放大。
+
+5.5.5 打印
+  系统应具有汉字报表.初始化参数召唤打印功能(定时打印功能可选)。打印内容包括，
+     a) 下并人员总数及人员，
+     b) 重点区域人员总数及人      抽
+     c) 超时报警人员总数王江员，
+     d)   RR SUH  AB OR
+
+     £) AADRae   BBR
+  Pee? SOR  Seer
+       hh)   Ui SEE feBR Sa AC RI BA
+     i)     RPRIOAE A
+   j        ) 领导干部  ATT ESA  BBA5.5.6       每朋下井总数及上  nH
+                                                  (     Asxié       cy  |5.5.6.1  慰统应aeammufe IM a5.5.6.29.0.  县统应具有操作权限管理  2 HU  i AHR ec a           FRB                      2 oN   KC A th hae           有         3K
+5.5.6.3AR ATE BSBCetiBEUTTARg aMEsty  .Sam   BE ee a         5:                   A
+      坦‘ LN  系统  应具有AS DBTBi  TTR  GPINi                AG :和天动能.OURSBP. NNAOD  ii  8   1  4 发生故障时,报警
+并记录故茧时间 租改障设备。  = 2S =
+       全   二二全” 一
+5.5.8 双         枫切换       机SSS  SA SF  ABELLA WL 8  Bh IB  8 AIEee5Te WLRMICH.4} EBL
+自动投入工作
+
+5.5.9 ABB
+    Aisin AAG  He FAW  FR                                 8 ob  PRE RTE TE.  ELAR Fa eH
+警功能。
+
+
+5.5.10 网络通信
+  系统应具有网络接口.符合           16 的要求,将有关信息玫有至各级主管部门等。
+
+5.5.11 其他
+5.5.11.1 系统应具有软件自监视功能。
+5.5.11.2， 系统应具有软件容错功能。
+5.5.11.3 系统应具有实时多任务功能,对数据传输.处理.存储和显示等能周期地循环运行而不中
+断。
+
+                                                                                                                                  7
+
+AQ 1119一2023
+
+
+
+5.6 主要技术指标
+
+
+5.6.1  最大静态定位误差
+
+  煤矿井下人员定位系统无遮挡最大静态定位误差应不大于3.0 m。煤矿井下人员精确定位系统无
+遮挡最大静态定位误差应不大于0. 3 m。
+
+5.6.2 最大动态定位误差
+
+  煤矿井下人员定位系统天站挡最大动态定位误   不大于10.0  煤矿井下人员精确定位系统
+无遮挡最大动态定位误差应不大于7           °
+
+5.6.3 最大位移速度
+
+
+
+5.6.4 并发识别数量
+ A  I BM       I5.6.5 漏/误读率                                                                                                                                                                                                                                                              |
+    Ie                  yo
+5.6.6 /DEE BA“|    最大传输距离        i                                             )   )
+  Pees ier 下要于        A  Mh.
+     a)b>  陡位卡与定位     emai 3    输距离应不小于400 m;
+5.6.7   Pas SOL        EX “Th ARONA    MAW  Ae       \,             Wh, = y i ==
+   FTWAPZEEE AL My  aS 2 全                                        Bi) BE 7  ES = 2S
+     0)   BE ACPA   15 (SP MEME Ba  BA 28256 iL      a AF 2
+
+     b)  ERE  BCEDAS )-F 8000+.
+
+5.6.8 最大这检周期
+
+
+
+
+5.6.9 误码率
+
+  误码率应不大于10 一。
+
+5.6.10 存储时间
+
+  存储时间应满足下列要求:
+     a) 携卡人员实时位置/时刻记录应保存3 个月以上; 携卡人员出/人井时刻、出/和人重点区域时
+    刻. 出/和人限制区域时刻.出/人准入区域时刻. 超层越界起/ 止时刻,临近危险区域起/ 止时刻、
+    超员 超时、工作异常,卡号、姓名、身份证号.出生年月.血型电话、家属联系电话、上岗证及
+   有效 期.职务或工种.所在区队班组.主要工作地点等记录应保存2 年以上;当主机发生故障
+
+  8
+
+AQ 1119一2023
+
+    时,丢失上述信息的时间长度应不大于60 s;
+     b) 定位分站存储数据时间应不小于2 h。
+5.6.11 画面响应时间
+  调出整幅画面    855 儿的响应时间应不大于2  s, 其余画面应不大于5 s。
+5.6.12”双机切换时间
+  从工作主机故障到备用  主机请车投入正常工作时间应不大于祥
+5.6.13 ”定位卡电池寿命
+  不可更换电池的定葡卡 的电汇性命应不小于2 年。可更换电池的冠巩卡的电清海命应不小于6 个月。
+5.6.14 定位卡电纯工作    蛤
+ 采用可充昌生池的二位卡,每次充电应能保证定位卡连续工作时间不小尖    5 d.
+ae Maly   Mier a)
+   4 4, YE ot,JpFW EF POESRE MRPSE  ANI  4h
+
+                                                    i
+AN a eae  se LAY   2 ler VOR    2        RM  IREHeR a
+                         (
+5.6.17         edest we Ar  4M  Fe He                      ER]                            h,
+5.7  SR  FRU  9  A  9 1 HBR  iz  次Asencio  rn  FB     bh.    A                  HPRERE                     | RH   AMS                         EE snnelt   /T SOQAMEEFT 1118MEP/T 1B0.MT/T 1131 BER. KE
+EFM RAW  AR,    —  aS ——
+
+5.8 电源:   SSS          波动适应全 ee
+       ASE ER ER Fe RF   BRE  LSS OY Fs   obs, FCW      BEL PD  « RE LC   AS a DRE Ja Al  AS Gz COLTRI,
+Petaae  Valu   Ue Ms Mee  a eee arts eee  Gall aa yee
+
+5.9 工作稳定性
+ 系统应进行工作各定性试验和通电试验时间不小于7 d, 系统的信堵监测、     计 用识别.最大传输距离、
+ears Meet.) Wna                                                                                                                 hae
+
+5.10  抗干扰性能
+5. 10.            1 用于地面的设备应能通过GB/T   ODOR     DMURERS i  25 ey  3 级的静电放电抗扰度试验, 试
+验中和试验后, 受试设备均能正常工作。
+5.10.2 系统应能通过GB/T 17626. 3规定的严酷等级为2 级的射频电磁场辐射抗扰度试验,试验中
+和试验后, 受试设备均能正常工作。
+5.10.3 系统应能通过GB/T 17626. 4规定的严酷等级为            2 级的电快速瞬变脉冲群抗扰度试验,试验
+中和试验后, 受试设备均能正常工作。
+
+                                                                                                                                  9
+
+AQ 1119一2023
+
+5.10.4 系统交流电源端口应能通过GB/T 17626.  5 规定的严酷等级为3 级的浪涌( 冲击) 抗扰度试
+验,在试验中, 受试设备功能或性能暂时降低或丧失;试验后, 受试设备能自行恢复并正常工作。系统直
+流电源端口和信号端口应能通过GB/T 17626. 5规定的严酷等级为2 级的浪涌( 冲击) 抗扰度试验,在
+试验中, 受试设备功能或性能暂时降低或形失;试验后, 受试设备能自行恢复并正常工作。
+
+5.11  防爆性能
+
+
+  设备的防爆性能应符合  GB 3836 DGB 3836.18 的规定。
+
+
+6 试验方法
+
+6.1 环境条件
+
+   按MT/T 7721998 "08.1 的有关规定进行。
+
+6.2 电源条件
+
+   按MT/T772—1998  中3.  2 WA KALE   EG
+6.3  ”测试                    fn"       便器和设备要求
+6.3.1    WG AEA  Be Me  pe  证所     准                                                                                      ok.  A Ef HE Wh REDE AS  BRIMBS
+1/3 fF AY RIT ie 2
+6.3.2 测试仪器Bk Di Br   Be               。
+6.3.4  要测试ua   FS PPE BE OI  Jy 外                           四       N                                CNC          age             \ ONO6.4.1  SU KEOR   Fe CRN REE  Ke, 全 人全
+6. 4.2 Hy RDO ANE  ot HeyBeh See        AL deSSIES; 全
+
+         设备        ，     |)SaaS     a) Tesi  —a.— eeeae 具体情况适当增加     b)  ae (MEDSB ee)   ae  ;若有多种型
+   式的定位分站或 具有定位分站功能的设备,每种至少1 A;
+     c) 定位    分 站电源(到与定位分站一体) :出厂检验时,为订货的全部定偿分站电采;型式检验时应
+    RDF 3 : 若有 狐种型式的定位分站电源,每种至少1 A
+     d) 每种本安 蝴源最大给 三负载的各种设备;
+     e)  最大并发数量    的 定位卡工地址编码在识别卡最大数量  范围 内任意   选择;
+     f) 便携式定位仪等人
+6.4.3 受试系统中的设备应是  检验和型         式 榨难侣格的产品。
+
+6.5 受试系统的连接
+
+  受试系统使用规定的传输介质连接。光缆使用规定长度和衰减量的光缆或光纤,或使用光衰减器
+模拟。电缆使用规定长度和分布参数的电缆或仿真线模拟。
+
+6.6 系统运行检查
+
+  按MT/T 772一1998 中第7 章的有关规定进行。
+
+  10
+
+AQ 1119一2023
+
+
+6.7 主要功能试验
+
+6.7.1 定位卡及定位分站天线高度
+
+  定位卡及定位分站天线按同一高度设置。定位卡与定位分站天线之间无遮挡。
+
+6.7.2 监测功能试验
+
+6.7.2.1  最大并发数量的定位卡 分关队左右不同方向进出定筑 给站定位区,系统及定位分站应能正
+确测定定位卡位置及时刻。
+6.7.2.2 在6.7.2.1试验拘基础上    ,名   最大并发数量 的币位卡同时傣碍、右不同方向进出定位分
+站定位区,系统及定位处站应能正确测定定位卡位置及时刻。
+6.7.2.3 模拟乘坐  屡轮车                   . 电柄车等各种运输工具对定位卡电磁屏蔽底果,系统 区定位分站应能正确
+测定定位卡位置砚  了时刻。
+6.7.2.4  A ba                        ASHER     ae AER BH a AE AS Ae DB. BL 人携带多张(含2  GE AEE   HK BENT AE HH AR
+警信和号。
+6.7.2.56.7.2.6 oaiEAe BRScina,   in)  alll     I),6.7.2.7                      te 1  YS =E    KN te                                             报警           BL Be HHP eA       4   位  ae =从声光和振动
+6.7.2.8      许位卡磺设定的速记    EE MGMEa a  Eh 8% see-R   Byi
+mat         a6.7.2.9                  | fee   Fi Ee   统        We THU                                                                                          SFR  A  as AEDSFRE LE AP Tad          400 EARLE  Hot Dad RS akeFE
+He (ALP6.7.2.10                                                                                                                                                                                                                                                                                                                                                                                                                                        |                 :      KK 由|     iN
+6.7.2.11  7  fe  abFBTA, a       iE    | ed       fg  We  UN  ibas   =.   定位肯处于低   状态，   卡   a7CY报警                                  \6.7.2.  12)    see firPp UhFe1      ts Leta  23aE wt
+显示。            )aS > 全
+6.7.3 管理功能试验      h  aS  EE  OEE
+6.7.3.1                        iefhe      te ih bgt fiabooz fr Vesa oe   打印人eae y
+6.7.3.2  ieBAR  BA  SCARE AL me SARS  BGS  Hill Xe HARE YHA  Dx So HR Re Je RPA Nt              es BKSR
+
+6.7.3.3 WEPABE NT AE  .显示.打印.存储和查询。
+6.7.3.4 按部门        、    兢 域.时间昌定位分站、人员报警查询,系统应能正确哆咏。
+
+6.7.4 FFMF0 si  Dh weit oe
+
+   按MT/T 772—1998 "P87 的规定过
+
+6.7.5  显示功能试验
+
+   按MT/T 772一1998 中8. 8 的规定进行。
+
+6.7.6 打印功能试验
+
+   按MT/T 772—1998 中8. 8 的规定进行。
+
+
+
+
+
+                                                                                                                                 11
+
+AQ 1119一2023
+
+
+6.7.7， 人机对话功能试验
+
+  按MT/T 772—1998 中8. 9 的规定进行。
+
+
+6.7.8 自诊断功能试验
+
+
+  按MT/T 772—1998 中8. 10 的规定进行。
+
+6.7.9 双机切换功能试验
+
+   按MTVT 772—1998 中 到13 Hy AL eR
+
+6.7.10  备用电源试验
+
+
+   按MT/T 7721998    "B®. 15 的规定进行。
+
+
+    KAR BARA  aaa’  nT TTT
+6.7.12 系软件 者ss视功能试验|   |
+
+   按MTD/T 7721998中8.    定进
+6.7.13    软件容错功能试验|
+
+
+
+
+
+        一  按   /T7     1998 人 .   规BL      可 。  |人由Mh.
+6.7.14     AY & ESBE       \     se  Mr     A908 Ny  co                               Me
+6.8 ERA   = = s=
+            ir 全= 全=
+  HAS  HatBSE 100 5 Eg 8 AEESaaSea   AS FE OE 00      IEP STAE2 -E
+HEE5 SE        PL.   RR AE (IRKAI
+
+6.8.2 最大动态定位误鸭测试
+
+  最大并发数量的定位卡,盎最大位移速度,同时通过定位分站定位葬8分别测量定位卡位于距定位
+分站   1 m 处.定位分站富位区两通田.定位分站与定位区两边界中间  畦的位置                 4 计算所有定位卡测量
+位置与实际位置差值,其最汰差值为最其动态误差。
+
+6.8.3 最大位移速度测试
+
+  最大并发数量的定位卡同时通过定位  节省司本出是其满足定位误差和漏/ 误读率的最大位移
+速度。
+
+6.8.4 最大并发识别数量测试
+
+  以最大位移速度通过定位分站定位区,测量其在满足漏/误读率的情况下,定位卡同时通过定位分
+站定位区的最大数量。
+
+  12
+
+AQ 1119一2023
+
+
+
+6.8.5，  漏/ 误读率测试
+
+最大并发数M 的定位卡以最大位移速度通过定位分站定位区,共通过不低于10!7/M 次共工个定
+位卡, 将每次漏读和定位误差大于规定值的个数相加得N  , 漏/误读率为N/EL。上述试验次数可以在1、
+3.5 中选择。
+6.8.6 系统传输距离测试
+  传输距离按下列方法测试
+     a) 定位分站至主机距贰测试:按         tring         4 的有关观定进行;
+     b) 定位卡与定位伺中之间 无线 履葵距离测试:定位卡从攻记区外接通 定位分站,直到定位分站
+    正确测定定个卡位 置电六止,测量定位卡距定位分站的     距离 呈即为定视站与定位分站间的无
+    线传输                                  距离.
+
+6.8.7 巡检周期测试
+
+  在组成测扶系统的3 个独立定位区域, 同时通过1/3 最大并发数的定位卡卫f 开始车时,直到主机
+显示全部相资信息停 时计时
+
+          系统  误码率测试                                                                                         |6.8.8              edog BE   Nt
+  按    /T 772-1998 中j   1 AYA     SR A ee DE AT6.8.9                                                          FAs       RH  TaLSRast  y|         lng  Lan eB IM 有                      i‘
+     a)  RA RA AA Nada TM   He    T 772—1998中8.7 的有关规定进和
+  b  Be Cc eice sk sil 列ee
+      irs AI AptUS
+
+                                 Shoe  Gl Cie aoe—————3  一一     玫一一一一-4
+6.8. 10  _   SSS    画面响应时间测试      十  一生=
+
+   按MT/T  %472—1998   中9.  9 的有关规定进行。
+
+6.8.11 双机切换时间测
+
+  按MT/T 772-2998 中8 有3 的有关规定进行。
+
+6.8.12 定位卡电池寿  偷测试
+  通过下式计算定位卡电     江海命工:
+            T=CX(T, 十     2     了    (T,  X11, +T, XI,           3) re(  1  )
+
+    stip,
+   T 一一定位卡电池寿 命,单位为小时(h);
+   C 一一电池容量,单位为安时(Ah);
+  太一一定位卡接收时间,单位为小时(h);
+       T, 一定位卡接收状态工作电流,单位为安培(A)，
+  一一一定位卡发送时间,单位为小时Ch)
+
+                                                                                                                        13
+
+AQ 1119一2023
+
+
+      1,    一一定位卡发送状态工作电流,单位为安培(A);
+  厂一一定位卡待机时间,单位为小时(h)，
+  五一一定位卡待机状态工作电流,单位为安培(A) 。
+
+6.8.13 定位卡电池工作时间测试
+
+  使可充电电池处于充满状态的定位卡处于正常工作状态,并开始计时;直到可充电电池低于最小放
+电电压或不能保证定位卡正常工作时,;停                                哄 评时。定位   卡审   作时间为上述时间的80%。
+
+6.8.14 SABLEAm
+
+      Ake 45 FN  Sl FE BRP  AS 109  ROPE TR  NG HE WEL   4  Be PL FE  CN    ADL Bt FE  A UT WT 38 HE HL DER  IP
+THESETTI     5 ECB  Ae FRE DRCNa  FE ETE EEE RS 4  FED He  bs  “oe tT]         Aig    TT]BY 80%。
+
+6.8.15 远程本安供电距离测试
+
+ 远程本安供电电源  通过2 km 仿真线与最大负载组合相连,系统应能正常王作。
+6.8. Ake16 YeFYA便携式定位raFARfF BY    iy  mn  mM                                                        7)  be                    ASBE 112 sir came  ii FE  Wea Te  ANE   5 EL 3) 9,  es PYBae
+6.9eday aaa fe ee ee  传输性能             试                  |  1      |                 |6. AAA
+   10 。昌源波动适应能力   人
+
+
+            =6.11 BE          MIP/T 771998 aeEe = A)
+   工作稳定性试验    je  a=  全   按MBYT 77251998第10    SeAEA   + «ak RAPA ARETE]BA AS 1h AB 24h
+6 12 we Rabeete 全大
+   按GB/T      17626.    B/T 17626. 3,GB/T  17626, 4,GB/T 17626.   5 的有关EVENT.
+
+6.13 防爆性能试验
+
+  按GB 3836.1,\GB  3836.2,GB 3836.4,GB 3836. 18 的有关规定进行有
+
+7 ”检验规则
+
+7.1 检验分类
+
+  检验一般分出厂检验与型式检验两类。
+
+7.2 出厂检验
+
+7.2.1  每套系统均需进行出厂检验,合格产品应给予合格证。
+7.2.2 出厂检验一般由制造三质检部门负责进行。
+7.2.3 检验项目应符合表1 中出厂检验项目的规定。
+
+  14
+
+AQ 1119一2023
+
+                    表1 检验项目
+ame ss fw opsear [se
+ [eeewaite      eeee | Ba  5  | oo和-oo[=
+||  mimesrt和laLMsso DSSQoNA
+ 注:O〇表示需要齐行检验的项目。
+    一RN           AN EA  A.
+
+
+
+7.2.4 HT fey
+7.3     4tea a   ing  le 78      He
+7.3.1 BsteueR  SIRS   — ot        wea    Kee              |    i
+
+       或老产品     a) 新产品     转厂定型四
+
+
+     c)  HEE         时每五人一况|MQ                                                                                                |                  ii,     d) 共产
+     厂检验结果与   ai sh  pa nk FR     e)     一Leta |                |   he   1   Nace    Metta if SCH  eA RU
+7.3.2      MOLINA7.3.3       ae1中iwe 2wy aee = | =Cee  ne  ee            fal GB/ 则iol11
+量  应满足请验要求4  ir— i
+7.3.4 Wilkes
+Bie sb BE    A0 — attIAS 2a tnAMO  PE eeOBEPAG ABLE ERI20 DRAi ARHMa
+
+
+
+
+
+                                                                                                                        15
+
+AQ 1119一2023
+
+
+
+
+
+                         附 录  A
+                          (规范性)
+                测试仪器和设备的特性要求
+
+A.1 WAGRM  Bt AL
+
+     Wi ie Bz 1 Laz FL 9 SMO eS: A OE EA TR  8 28  La i BE ET    HH
+要求。
+
+
+A.2 示波器
+
+  示波器的万dB 带寞让应低于被测速率的10 倍,且能自动或利用游标测量脉冲频绚和周期。
+oa  和|WOTHT   人   (CLAN A)
+     Oe   ia, Gah, os
+    b) am aA oa   aaa  nS     <) 人        为每公
+    BE iis    miteNei, (\)\ Wy   lL eeelelebieliniaicinid,    Le  _     2           in
+             NM  NemaOO
+
+  标引序号说明， 1
+ 一一每     向里           环路蝴阻的1/4;     SES eee Sees
+ L—45.20 ESitRE AY 1/4;
+  C— 4528 Ge As Hs                                                    2M
+                          图A.1 仿真线
+
+
+A.4 定位分站模拟负载
+
+  定位分站模拟负载的电气等因应与实际分站一致,每一定位 分站尾折负载只能等效一台定位分站。
+系统试验中所带试验定位分站的数量与客仙分站模拟负载的数时县新应等于系统所带定位分站的最大容量。
+
+
+A.5 ”秒表      或毫秒计
+
+  量程应槛盖所测最大时间范围,特性应符合相应系统的测试要求。
+
+
+
+
+
+  16
+
+ICS  13. 100
+CCS D 09              f Q
+
+中华人民共和国安全生产行业标准
+
+                                        AQ/T 1120一2023
+
+
+
+
+
+煤层气地面开采建设项目安全验收评价
+       实施细则
+
+
+
+    Rules for the implementation of the coalbed methane surface exploitation
+
+             construction project safety assessment upon completion
+
+
+
+
+
+2023-02-21 发布                                              2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ/T 1120一2023
+
+
+
+                     A   次
+
+
+前言                                                            ESSECESSOSOESOOOOOSOOOOOSOOOOOSOOSOOOOOOOOSOOOOOSOOOOOSOOSOOSOON      ||
+
+
+
+3 术语和定义      cee  eee tee cee  eee tee cee  eee  eee cee eee  eee aaa eee eee ntnene eee neeaae eee neeaaa eee eee teceeeeeteraaaeeeerseaeeeeere     J
+
+4 工作程序与工作内容  cece eee cee  eee ee  eee ee  eee cee  eee cee eters  tee eee  tte eeeteeeee tenses tenses nesses nteeeeeteeeeteeee      J]
+
+
+附录B (资料性) 煤层气地面开采建设项目安全验收评价参考资料目录ee  6
+
+附录D (规范性) 煤层气地面开采建设项目安全验收评价报告编制提纲pe  18
+
+                                                        2附录下(规范性) 煤层气地面开采建设项目安全验收评价报告书封面格式pp
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     I
+
+AQ/T 1120一2023
+
+
+
+              前   言
+
+
+  本文件按照GB/T  1.  1 一2020标准化工作导则 第一部分:标准化文件的结构和起草规则》的规
+则起草。
+ 请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会煤矿安全分技术委员会(SAC/VTC 288/SC 1)归口。
+  本文件起草单位:应急管理部研究中心.中国煤痰工业协会生产力促进中心.中煤科工集团重庆研
+究院有限公司.华新燃气集团有限公司.中国矿业大学。
+  本文件主要起草人: 李大生、杨国栋. 王震、赵浩.任志成、歼稳 成,张兆庚、.郑厚 发.许鹏 飞.周少统、
+孙海涛、刘刚` 程远平.杨扬、张明。
+
+
+
+
+
+   Il
+
+AQ/T 1120一2023
+
+
+      煤层气地面开采建设项目安全验收评价
+             实施细则
+
+
+
+
+ 1 范围
+
+
+     AS SCE ML RETSSA HAI   HR EZ TL Bae                                     ff   TSFRPAS 方法.评价报告编制等的
+基本要求。
+  本文件适用于新 盐改建.扩建  煤层气地面开采建设项目的安全验收评价          。
+
+2 规范性引用
+
+  下列文件利的内容通过文中的规范性引用而构成本文件必不可少的条款. 吕中:清日期的引用文
+件,仅该日期时应的版林aT OR   5 HicWAS C0  FG            PA  WB PD a
+本文件。   GB 18218         危险  化学品重                                          人 VER出
+  GB   50058  烛    Fe it SE    7)    BIT AB
+   GB 50183   AihKAA   | Noe    Ly
+      AQIT   8003 量安全验收   评价号内                         hi
+
+
+
+          全
+          See                    ;  >”  全>3.1  BASE   AILS 鸡舌用于本文件hdSEeet
+    GRAMHARBZixzMW  ABLEW   safety assessment upon completion   of the    ¢oalbed methane
+
+surface exploitation construction project
+    WE JeeHTT RAR EZOS  BB A ik es FG TE AS   TE RB Pe aT «HS  ie AE   ET                                  A     its   ES
+体系运行落实情况  SHEA        PPE     LY)  FG: Bo AF EA ZR  PE  CE A EA      or fa EB  BEE
+SAL  AY AT AY Be eS  RS  FG  ETSETS MAE AAS De  oP Ee SL EL    EE  eS TAI   A  ES  AS NS,,作出安全验
+收评价结论的活动。
+
+
+4 工作程序与工作内容
+
+4.1 前期准备
+
+4.1.1 按照AQ   /TS8003,   结合煤层气地面开采的实际情况,制定煤层气地面开采建设项目安全验收
+评价工作方案。明确建设项目安全验收评价对象.范围和内容, 组建评价项目工作组,确定安全验收评
+价程序(按照附录A),制定工作进度计划,明确评价报告编制提纲和编写内容要求。
+4.1.2 组成评价项目工作组的安全验收评价工程技术人员应履盖煤层气地面开采所涉及的地质、钻井
+
+                                                                                                                                                                                                    1
+
+AQ/T 1120一2023
+
+完井(石油工程) 排采、储运、供电,总图安全等专业,上且应具有中级以上专业技术职称或者相当于中级
+职称的职业资格证书。煤层气地面开采建设项目安全验收评价工作由企业自身或委托有安全评价资质
+且业务范围涵盖煤炭开采或石油天然气开采的安全评价机构承担。
+4.1.3 收集国内与煤层气地面开采相关的法律法规.标准、规章.规范等。
+4.1.4 根据煤层气地面开采建设项目的实际情况,收集、分析相关基础资料。安全验收评价应收集的
+参考资料目录参见附录B。
+4.2 现场勘查,记录勘查结果
+评价人员应当对建设项睛现场进行 勘查本阿榨且               9i  上加边朋然天 六和地理环境特点,明确周边
+居民、企事业单位.重要旭&攀)筑物和枉丈环境敏感目标等分布短况.明确领 近的铁路公路、高压输电
+线路和其他管道等分可情况;检查建设项目及安全设施的建设施工情记\联合试送转运行状况和安全管
+理情况。记录反映驹设项目壮刘特征的背景图像及其他可追溯资料和现 态勘查                   资料
+4.3 ”危险有害因素辨设重分析
+4.3.1 根据烯层   气地 而开采工艺流程.建设项目自然环境和周边社会环境特点  虹少合项 自地质报告. 安
+BLAH BEHAILSag    FL BE IB A   nil  器例资料,  LIF; Wh  Ae HE OD,辨识条分析建设项
+4.3.2FaeAete AEATAR i    NK                 SSBF   BE FO WAY fe 和国耻素，   pA  peek  FE Hg Se AE DAE HE EB Jt.作用和途
+aANC NC  A  i  i
+4.3.3  f€GB18  18 等国家书   PEF iid RAee Dose    ho WEee      WED  ,明确是否存 得重大危险
+5 时ee4.3.4  UB   8  Fic     CEL      EL   Be          Wy FLN   RE-HEREMS     E yeBEHG
+匹配
+ca 分析           \   1   |  wend      h    | OOO
+4.4.1 Hey? SH  TF RT BA  a   DSI    45  HY  (iE.  LEAS  oo WSC PF hCG BE RRR BEpa
+STEAL            ih  NA      GE FS)GE    Hi  it    JS ERE OrHSER}。
+4.4.2 EREHh RR ALTEA 2 pe eee Dee BEIHE
+AyRAGTYARESATBAMERDE Oy    Fl IC Dae LEMbHR15 DMS GS DSI  A Pa  2c OE HEB HT    PY  Or M7   Sal
+
+4.5 选择评价7
+
+4.5.1 根据评价的 入的、要3葬各评价对象的特点,以便于开展针对性 的胺作验    收  请价为基本原则,选择
+科学.合理.适用的评价六法。选 博的评价方法应定性定量相结合。
+4.5.2 煤层气地面开采人发爹验收评训     疙采用  安全检查表法dB 天奋分析法区生大危险源辨识法、类比
+分析法.事故后果模拟法等评     葵 方法,也可远解  病陵敌作 法、事故树细症 法及其他的定性、定量评价
+方法。
+
+4.6 定性定量评价
+
+4.6.1 根据初步设计、安全设施设计和建设项目联合试运转情况,采用安全检查表法(按照附录C)或
+调查分析法.重大危险源评价法.类比分析法.事故后果模拟法等评价方法对各评价单元进行评价,明确
+评价单元的安全.可靠性。
+4.6.2 ”周边环境及总平面布置,煤层气井系统、排采系统、集输系统、储饶系统、处理系统的符合性评
+
+  2
+
+AQ/T 1120一2023
+
+
+                                                                     置.价:根据联合试运转过程中对危险有害因素的控制情况,从区域位  周边环境,总平面布置.工艺流程
+和布置.工艺参数.控制方式.操作条件.危险源种类与特性等方面进行分析,评价安全技术措施的符合
+性,有效性和充分性,并提出对策措施。宜包括以下评价内容，
+     a) 建设         项目所在的区域位置. 总平面布置,与周边居民、企事业单位.重要建(构筑物.敏感区域
+    和环境保护敏感目标等的安全间距的符合性,预防自然灾害.工程地质灾害和社会危害安全
+ 措施         的有效性，
+
+
+
+                                                                                                            ,     b) 开采工艺流程.工艺参数                            Se   UEyee Raa  Ir at.操作条件，
+安全设施设备,特种设多有全间, 压力表,传感器,监测讼膏       丰 稀和有毒有害气体报警仪, 防
+   POLLEY cee. aL   ok
+
+ reer fort cee
+
+ Rr re see ae
+ DENT Lo eee aT  eee Ce ia)Due ends
+  PCL) Le (Pereccc ea  Te
+MEMS St SeeaE Pi  pees CCN  Tae ae
+cea a Pee aee4.6.4  2 ARE IM AEA HEEHp                            OF i Ufaee  acre              J  i JAS IE, 2                                                      LA EA ee ee  nat 好Rafe                   eeten ree eesVaan  AB  asHe   ed sew  walle  ia       1 My PEC  ee  C2¢
+和建设项目虱特点 和aee ee, en eee4.6.5             f   NN25ALTAR建设项目主体工GT  9 2 2  否HL  的设计gealse Pe   te IE  OE IACis AiSETAC  hyeTPS LMP.局时施工、MEMOA AE
+FaANB: 5° A OF Er  De Be  Di  Pe eeie              ioc  BLE   74  PRG HE
+Ta) Sa  ce      \    pl  cl
+4.7.1   ARR   eT Le i  AN  Wb  BBE   to AOE  ERY  ER 满足安全生
+7 eRBL AEOL BU1   a   ET
+4.7.2 AS Rg  i SOME BER wk AAG AAs ALLE  EL   De AE LARtLHe
+eT aa eesee
+MELT, Cee. Cette CLLR ELLE  ie) cere
+
+与建议。
+4.7.4 提出的对策岳返及建议入盟休明确, 具有可操作性。
+
+4.8 评价结论
+4.8.1 说明煤层气地面开采建目存在的主要危险有害因素香雪及其危险危害程度,应重点防范
+的重大危险.有害因素。
+4.8.2 ”明确评价对象是否存在重大危险源, 若存在则说明其危害程度和危险等级。
+4.8.3 说明评价对象的主要安全问题和隐患,提出安全对策措施及建议。
+                                                       与初步设计、4.8.4 明确指出建设项目在评价条件下是否符合相关法律法规.标准.规章、规范的要求,
+安全设施设计是否一致,各评价单元是否安全可靠的安全验收评价结论。给出建设项目是否具备安全
+验收条件的明确意见,对暂达不到安全验收要求的建设项目,提出具体理由和整改措施建议。
+
+                                                                                                                                  3
+
+AQ/T 1120一2023
+
+
+
+5 安全验收评价报告
+
+5.1 安全验收评价报告编制的基本要求和主要内容
+
+5.1.1 评价报告应按照工作程序和内容, 条理清晰,文字简洁、准确, 全面.系统地反映安全验收评价的
+全部工作,提出安全对策措施及建议,给出  安全验恬  诸价结论 ,并附必要的反映建设项目建设情况的图
+表或照片。
+5.1.2 评价报告应附实施安全 验收评价人员名单和 其他必要的附件
+5.1.3 安全验收评价的数据资料.现场副音记录ti  AE OR  ae FIBSL  ST Bi AA  SR
+5.1.4 安全验收评价 援告编制提纲 驼照附录D 进行编写。
+
+5.2 安全验收评价报告格式和载体
+
+5.2.1  格式内容包括:封面(按照附录ED .著录项(按照附录FD .前言.目录王文、.附必、附录。
+5.2.2 安全验收评价握告一般采用纸质载体。为适应信息处理需要,安全验避评价报千可辅助采用电
+子载体形式。                                                  TYDTILYYICYYPIYNCLLAYYVCPLCNYVUCL   YF
+
+
+
+
+
+  4
+
+AQ/T 1120一2023
+
+
+
+
+
+                                             Mt 录  A
+                       (规范性)
+          煤层气地面开采建设项目安全验收评价程序框图
+
+煤层气地面开采建设项目安全验收评价程序框图见图A. 1 。
+
+  a
+            a                      前期准备、             |
+
+
+
+                  现场勘查、记录勘查结果
+
+
+
+      HRSAek. AAR
+
+
+                                                         HTANRLAYITANNTEDDIKCCODINCANYDIICONG
+                                         A     HSPIKCO ICAP MIRED CEPLTCO)
+                                    VN     17SACCS(CZ)))GALLIVICWNUCECR
+                  ONO,  JN  JOM                                                 vy     UMN,  COI    OASIS,
+
+                           aes)(7)   NW      BD) VECCAINGA(DECYECOYDYNI ECCIDUGSNGLDOOCYA
+
+                       Qh 人           NYQNDZEDDSCCOIATEZOPEZCGSIENDICONSCCODIICCCSDD
+               《人     )N)     WN)
+
+                    WC)      Tait      BST )YYVCCCDNNITCCDIVCLYTAYLC   CATT CNDICNDDCPYVCD)VGCE
+
+                           MA)  A 一      一-一一  一
+                        Mah    一一   一一一   一一一   一一一
+
+
+
+
+
+                     作出评价结论
+
+
+                              i“ 编制安全验收评价报告    —
+
+   图A. 1 VRS REEMA LEMKE EF EA
+
+
+
+
+
+                                                                                                                            5
+
+AQ/T 1120一2023
+
+
+
+
+
+                         附 录  B
+                          (资料性)
+           煤层气地面开采建设项目安全验收评价参考资料目录
+
+
+B.1 建设项目概况资料
+
+B.1.1 建设项目基本情况狗括地理位置 夺、隶属天系$ 欧动定员配置建设单位简介等资料。
+B. 1.2 EVEFl  YO  Ce             HUM  se FE  Sth Spe Se  rk SS SE  J  is  Yi aE
+HE CRED)SLDIE  ES AE ERAE BUS A bn Od Ais. BC  GB  zs HAT AR  A     UD las BEFRERY。
+B. 1.3 BELT       Ay em    A  ie iE) tL  Ld A  EU ARR RT IE, PREEABe AE
+Pee BLA   AY ELEAE  A 4 LA  TK AB EE
+
+
+B.2  #ikMBikit hE
+B.2.1   立项  批准答案文件。                                                                                                               | SN
+B.2.2 设计依据的地质勘探    评审                              i
+B. 2.3        iit KPA LhA     KIRA   开采     础
+B.3   BRAKE     1a                    |    i         \B.3.1                                  |               NB.3.2  AVEBIH BeayeLHTEDveiPateD BeA    OU \NAAR}
+
+B.4 项目建设
+
+                   BES BE  BEE            情      \   )\= a BFB.4.1 i TL                                                          VE. leB.4.2 YI    BE RT BES BPSEGEVER  。
+B.4.3 安全贤控系统  等重要安全系统验收资料。
+B.4.4 联合试通转报告和
+
+B.5 主要生产系统 家辅助生 视系统说明
+
+B.5.1 建设项目场址及佛寺场ieMOE PELE  ae BR  AN  ORE IO TEA rt.
+B.5.2 建设项目规模、开采   集输方式和 主要设备设施,公用工程及辅助生产设施,主要建(构)
+筑物情况等说明。
+B.5.3 主要生产系统和辅助生产系统联合     试   运   区友情况说 明。改建或扩建项目建设前后生产及
+安全情况说明。
+
+B.5.4 安全设施.设备.装置运行情况。
+B.5.5 生产使用、储存.运输等过程中所接触到的危险有害物质的种类、组分.数量及其最终去向。
+B.5.6  建设项目其他特殊危险.有害因素的说明。
+B. 5.7 ”主要生产系统及辅助生产系统的工艺流程。
+
+  6
+
+AQ/T 1120一2023
+
+B.5.8 主要生产系统及辅助生产系统的主要设备清单及最新的设备操作规程。
+B.5.9 反映煤层气地面开采建设 项目实际情况的图纸,包括且不限于总平面布置图(包含井位分 布情
+况)、集输管网分布图.自动化控制及安全监测报警系统布置图.爆炸区域划分图.工艺流程图.压缩站平
+面布置图等。
+
+B.6 安全技术与安全管理措施资料
+
+B.6.1 主要装置.设备.压力容器莱直力管道等的防护及安全运行而   障措施。
+B.6.2 供电系统安全保障措吨.
+B.6.3 自动化控制及 安你监测报警  系绒资料。
+B. 6.4 安全生产责 僵制,安全奥到管理规章制度,安全操作规程。
+B.6.5 项目建设期间安全检贰纪录。
+B.6.6 职业健女于生与 东动安全防护用品.安全标志的配置.使用和管理情况。职业危害申报备案情
+Ut  UPL tt BE  APYSS             .
+B. 6.7 消防缉织机 构区管理制度,消防系统流程.消防装备设施布置,消防器材种驳.数量及分布
+B.6.8or ‘RETWHO ARESR a
+B.6.9 项目建设和联合试运转   类事      录。
+B.6. 10        fil, Ze SEAS BE AN  AC     YN
+         A
+B.7.1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |                |            NB72Try安全管理机构设WAU  tit es 22-4By PaisRINBe                  员   it \ SaOU
+                 ——B. 7.3      Mb A  bu de4B     况。          |  y——>全全全 一一    _—~~7全全了
+B.7.4      PEREM OA StEAE   aM EM aMFEET       全                                         UL   。             AR  —T二二全” ——一
+
+ey
+
+B. 8.1  FRA Aes 、压用花道.锅炉等特种设备检验检测报告。
+B. 8.2 安全闽 枉力表,咏雷、防静电设备等检验检测报告。
+B. 8.3 可燃. 有毒洽害   气 催俭测报警仪等检验检测报告。
+B. 8.4 职业健康T奸与劳动密全防护用品检验检测报告。
+B. 8.5 其他安全检验 哈测技术交料。
+
+B.9 其他资料和数据
+
+  安全验收评价所需的其他资料和数据-
+
+
+
+
+
+                                                                                                                                  7
+
+AQ/T 1120一2023
+
+
+
+
+
+                     HOR    OC
+                          (规范性)
+           煤层气地面开采建设项目安全验收评价安全检查表
+
+  煤层气地面开采建设 项目安全验收评价安全检查表见表C。
+
+           表C 煤层   面开采建设项目安全  验收庚价安全检查表
+
+
+
+ 在含硫化氢茶信区,场地 引设备的布置考虑             \
+   ZA  14  1 AOE ma AA |(煤层气地面开采
+ Wer?  (aca? ceses 2 eeste eee)
+     标志,便用防爆泛风设备,并设置逃生通道| 第25
+     及安友区         EAT SONOS
+                       ae:             IN | iP CONDI              |     2          _ StAa   et CePaid    Hi   RCGRMMD),    CONN
+  oon;      p                                                                       |  Be  ge BL BSCRAT )))
+           JeeSEB   Jl FAL HB  ii,   符 a                                |]
+     ei  seen              a 0                                                                           |  请
+  小BRAN于LS  FPF20FFmsBy    B35kFON)a 上独Vara                                                                                                                                                                                                                                                                                                                                                                                                                            |
+     3  “|  Wee  ee ah        eee mn TT COARGUS
+  小      于20mBETab 4  ee  eS  SS | OLS
+                                 FS A RRNT 20m. RLSBRE  全> 全一
+ | Ar|oe= 人       .4
+          PEAR                    N20m            ) 全        1
+
+      JAC  (ti
+   ey        HRA  Eh St a AEA  A   —
+
+       EEG             4G:    ee.200m SeWeb  ee ee we-_     01s      /
+
+     _  | fesse                                     Bh       fe 0 A A ee
+     以看到的位置         ——
+
+            DU Ap — TanA  BLD BBA} RH VS er
+            fe LS EESLE SHE YH  OR         7
+               大于  85";
+     |   场边坡坡度不大于60°.挡土博开场过起坡度不     HEL当地层松软时,并vibeIIS   | 第55 条，
+
+
+  8
+
+AQ/T 1120一2023
+
+     表C (续)
+
+    站场的选址远离地质灾害易发务年限内避免受采空区       , 采动区的影响区,在站场服二《煤层气oe  ee
+        |  =a      __|
+ Lh
+             SK HE SD eeeAE  Bik ly Leiat      Rg) RUDae ges
+  EEEi  55 JL ALE 19 Ze aR       FF
+   FABER5 BOKSYAREHBBi kc
+ 及  间距不小于30 m;5 HAT  矿企     业.35 kV tan
+   路的间距竹小以上变虽也的防火于10局; 别环不小于30与铁路线的间距不小m: 与公| 第156条
+       于20 别与架空对这线.轩空电力线的间距
+          ASAE     1.  5 倍 栓谭;与采石场等爆炸作业场
+     a He     日 i~ A         yl Os|                               |
+    A |                                   \
+                                                                                                                                                                                                                                                                                                                                                                             DREafl).air A A(HDLyAck  eldiandl din)      He  ey  FE Wi    |                                                                                                                                                                                                                                                                                                                                                       |    10                           re  HH 2 fr.    Mi  ry BE  \\ W Oy  加站           |   于      ii  2 i He mm A idl   in  Fj           |
+      者小于晶o 000   1  hy Ht 2PRE          if                                                                |    的
+        PANTO m     \,
+ee ee  ee SD— ora          | fy
+
+            oo  1        fees  Wit  1k  3 compara   Ny, 22 2% 一一=ey ®
+     | 是ass人        1 |serhe                             第23全”>  <                  |
+
+    12    | SPB Heme Peae aw EE et                                                                      | 安全规程(试行)》
+     的安全救术措施    第39 条
+
+ 固井作业 鸣计保证属 驼增产作业施工的安|《煤层气地面开采
+    13 “| 全。套管柱 吕行强度询 让,综合考虑内应| 安全规程(试行)》
+    HAR  ALES) ,满足居壮作业的需要  | 第41 条
+
+    14  “| 防护作出特别规定对放射源等危险物品的入渔运输、使用和| 第43ee BB条  GR A)*
+                  三、排采系统单元
+    井口设置排采沉淀池,煤层气井排出的水经CIR             HK
+    pg    | 过沉演后,满足有关规定要求后方可进行拓hiner
+ BAR
+     保证水流畅通 —  se 3 AR HEA   | 第48 “条
+
+
+
+                                                                                                                                  9
+
+AQ/T 1120一2023
+
+                      表C  ( 续)
+
+
+     排采井场平整.清洁、无杂草; 井场周围设围|《煤层气地面开采
+    16 “| 栏,围栏高度不低于1.7 m, 并有明确的警示| 安全规程(试行)》
+     标识                       第  118 条
+                                                                              Gg            =   He  Tt 到可
+                                 淖    用 后伤或者人  ，。“| 其他伤害的危险物体涂并场内所有可能对人体产生号                  芭警告标记      >.
+       ERIE HAT wea   We  EL st            ze    me aee  Se  一
+     AS EAN OF TG PE  sith”                      SEZe     Ze    AB hs GK. | AQ 1081—2010中
+    1s
+          Df ARTEE [EG FE  iy HE FAS FE Bor DX Ja AGW            |   8.1.5
+
+     警示标志
+
+
+
+
+
+                                                                                                                                                                                                       -
+  7                                  id    AE Hy PLA  Ss AE HE hives
+       PSALMgEae  a
+     EH         (a Y) \  iN l Hla I     CHE ne       | 的Lip                                                                                      eons               \
+
+    20                                        RE IEAQP   BS AR DN     10m.  小                             ik ik  SE ERE        | ue   地‘) iii    |
+ ee于3                     im. weeATB he    inhmmfe              CGN |      |                                                                            |
+
+    21  | Bp DLRR          A   eg EO  m...    安全规程(试行))
+       wba ce                  tre  cee hy RARER    eS            i      i)
+         Reilk4        OMES L  Roaao  wy IAQ 11152058中
+    09                                 LAY    By ar  a               ite                 i      ‘135s
+
+
+
+        SSS
+
+
+
+   EA      Bia PR          ERE PERE
+             28  BA  GL EE  VA.  SB WhDS  YR ALAT0FOS BER                               y
+           FdEL$eHeJRETT CyTR EeTe iFDRRN   5 HRaE ITBHHR
+  LCE.   wea   Ieee
+
+  eae Mee  td Ce
+                                                                                                                                                               me tt
+    yy    | 意,在上述区域内通过时,必须禄息有关部门同安全规程(试行留出足够的安全距离,并采取和有的安全
+     保护措施;严禁管线通过铁路或者公路的说
+     道,桥梁(管线专用公路的隧道,桥梁除外) 以
+     及铁路编组站,大型客运站和变电所; 避开地
+     下杂散电流干扰大的区域;当避开确有困难
+     时,采取符合标准、规范的排流措施; 避开不良
+     工程地质地段:选择合适的位置和方式穿越
+
+  10
+
+AQ/T 1120一2023
+
+
+
+                     表C  ( 续)
+
+
+
+   管线及管线组件的材质选择符合下列规定:
+   管线及管线组件的材料强度.寿命符合AQ  AQ 111525                                                       一2018 中       1082 的规定;穿越环境及地质条件复杂区域                      |
+   时,采用钢管或采用钢护套保护   线材所
+   满足当地的抗震要求                 |
+   SR  BE Hi  EF Be RA     Ss Fv RR|CEEAe Sb    a
+26  BetteOY VA A ABE  Sb TE A TrSC. | 安全规程(试行)》
+       4G Ae AS  TR] REAL  HE BER                             第148条  SS
+   管线沿线设置里程以、转角桩.标志柱和警|《煤层气地面开采
+27  示牌等娩久性  标点。里程柱沿气流前进方| 安全规程(试行)》
+              Via]  WA PR kh   EC BE 500 m 连续设置     第152 条
+    D    WII28     ieee dsa          \
+    | BAe  fue  SY/TA SD                         ,             \(\
+
+                                                                                                                                              |                                   i
+    man eich  el Mabae  2) |
+29   HAE保温层be     措施外线定人由He  Mit    |                AK . ipik ie  HK  if KS 人        六爹规程7 试行                                 7     |   让
+                             5 场的进   3h a»        He Oe eee 432      第154 条
+  EPAe BAR              RAPBY “te           |                              |                                                                                                                                                                              |                   -   \)     站   W 一  oes    由
+30     AiER BAKA RE AW y=  i y  “SEAQ 111520184}
+                                   Fe eM   BEAGE  i  =
+                 @ 二                   [==
+
+
+       fesk                                   MANO         OI AUS HE GAA  AE
+       nk 2                 AA HEB   AT. Sf  a) SEA  ark SY Sb OE
+  KA                   VEE  SEEES      SF    《煤层气地面开采
+32  站场设置于嗜或者围 榴设置高度.材质符合| 安全规程(试行)》
+   要求FFIA Bae a hd              第162 条
+   站场内大于 或者等于35 k   交配电站设
+    置不低于1.5 m 的二                               “|
+33  “| ck和人SN。脱水器前及压缩机的出口管线上前台邮il四  boeken安全规程   a
+   前分别设置安全奖                   第168 条
+
+   进脱硫装置的原料气总管线和再生塔设安         7                             。
+a4    APT)  TRE Ae HA ne A A  Rk RK wibtate
+ 墙管。储饶四周设置闭合的不燃烧材料防护第173 条    ,墙高为         1  m, 四周设置相应的消防设施
+
+
+                                                                                                                             11
+
+AQ/T 1120一2023
+
+
+
+                      表C  ( 续)
+
+
+                  五.处理系统单元
+    在煤层气处理及输送过程中使用化学药剂  GER                              .
+    vg   | BSE  CUED  RR EMU  lg
+         OR SHES  Bi UE Bi. Bi  HE ANB              i    eink
+     措施                                                                           .  >
+             vf ot  deb 3 PSL PgFR,                                   BMD   HE tt      =
+    36     FA  WR) fe FE BEHEHsHE     of  aE HET  | AQ 1115—2018中
+        BEM TEE  a   A   7  He A EE A. BE. | 5.6.2.3
+    STCi
+   Tw  ceay  (8 seees2a
+        识 RR RR  2 AK
+    ,|  ees                        A HEAL | AQ 1115一2018中   Lg
+     xppxcgeen  I)
+ TI              1 WA                                              7
+    38  “| ACHE
+                                                                                                   |      BR                                       |      we   RE HR iAE ) ka |»     it\ \  \  AYO | |    ||    m                                                                                                        |
+  A Te                                           |                                        |         |   ni,
+     BF  pt    ) ae   KN) 处  |     AQ 1115一2018 中
+ TO ITTO        HCASMw He        i   s     Bes | SS
+     Tie Vette Te
+
+   eae                  iE  iti LL BER                                                    |                        |
+  Re eeRTS
+    建筑 面积大于                     100 m: 的厂房至少设置两个| AQ 1115—2018中
+   40
+      玻散门虽# 保持通道畅 通;采用封闭式厂房| 5.6.3.1.4.7.1
+      时,有煤局  所报警 独置.良好的机械通风设
+ 施和足够证进压面积天缩机房设置防爆应
+ 急照明系统; 嫩缩机房宙 咀目的安全警示
+  标识压缩机符合下列安全二站«FE    停车和安全保护联锁装BREA LEELTPRE     yr
+     设置压力、温度显示与保护联恒     和   全   ,正信
+     机前设置缓冲饶; 压缩机单排布置; 在高要
+                    加                   AQ 1115一2018 中
+    41   | 其他地区采用敞开式或半敞开式厂房;压缩|地区或风沙地区压缩机组采用封闭式厂房,| ““，，，
+     机或其厂房与站内(明火或散发火花的设备
+      或场所、仪表控制间、10 kV 及以下的变配电
+      室、化验室、办公室) 的防火间距不小于15 m
+
+
+  12
+
+AQ/T 1120一2023
+
+          #C(续)
+
+
+     压缩煤层气储气设备符合下列安全要求: 储
+   气 瓶(储气井) 的设计符合国家有关安全规
+      定和标准;               储气并) 与站内汽车通    42         储气瓶组(                                                            visth              | GEAR — (iW BLE Ze 4 Bi HE    he         PME
+           Wi PACE 5 fle ULE  Ai                                    Seg  AAEE
+       pean Meese etee           ee
+ EyfeiHETCAEUE  Tr    Ng  OERAEFIL AOE)BEReoHie 0|   \
+   JR   FU HELP                                           |  第lo0条           UFaie BE (REF 0. 5.4 3 AED                  \
+
+  pepe Oa              人         Wut    7
+      形,,部件齐紧因,无松鹏无   FEL           |                                                            |
+           GB 场有et50058 的要求bg也 iAa beebe   aa可| CAO Fe    Higya Ee|
+    45   aS ASHES  FL at peei     股备    4ak}   fi)    | Wh,
+          LAYBaee BR Zi.SeriaCR Bah lbé              Sth,iONSSi)                                                        |
+                                                                                                                                                                                                       AG         te  Gs BES     \)     Za = |=
+    PRESBAOCHL ‘i KM 人
+
+     全警尔标识。     SSS
+        FRR URPSMAE 24 AS St |
+   PaMAESAR RE EA  BL A LH
+          FRFRAPSLBTL  RA,EALryel  ARa, HELE
+    16  feOHAChi      Od  2 A  le 25 22 eI E  | AQ 1115—2018中
+ 设施
+        fit 及压力液全最示仪表。                   5.6.3        PEO ABATEPER BEE SC)GT  is He.EhkeSA
+    阀的位置便于发生事故时由切断气源。
+     储气瓶组( 储气井) 与加气枪 之问证入
+       组( 储气并)截断闻、主截断闻、紧急截断闻
+     和加气截断闻。加气机、储气瓶组( 储气井)
+ 设置防撞柱(栏)
+
+
+
+     规定                                       4.7.7po [actnennerarecrmneyer
+                                                                                                                        13
+
+AQ/T 1120一2023
+
+     表C (续)
+
+
+                            检查依据     检查情况
+                   六、公用工程及辅助生产设施单元
+
+     建立相应的消防机构, 配备专职或者兼职消|《煤层气地面开采
+
+                                                妊   48   | 防人员和必要的装备器材,或者与所       贴程5试行)》
+
+                                                                                               | 本
+    对可能产生静电危险忆慰列设备和管     置防静电装置: 进  肛歌置或  者迎 喇还;爆炸参  SS
+    危险场所的边史煤层气储馈及过滤器、脱水
+    装置.缓冲出竹及其连播妊分;管道分支处
+      WB ZR Be FS Bi 2006300 m 处;压缩机的
+           NCL ASE  Be AY Ze 5ILHE HE CUE sb IER     mA oA  一   合身       &  一
+   49   4d AOA 要的操作场所,安装    i BRECON)
+       mw See100  0  pierre                    i,   tl  el wi
+
+      BerksMe ob). ak ASUL ee)                                                          |
+   HbRPTAa   a    l                  |                                                            |
+   a    ARRAS                                      |
+      - 程和设0   ao  ai ee           Nt   UU,
+     ik                  a           A AB jer. Se
+   ee2tsSL   和RU
+        1      fo PHB SETB  By wel 大于   Be | BS    50       0; Bi  接地装置音ia a Wey 2  em =        |    LAR AC1 8AE  5B  2EGR7) 4
+                      EMMA (FH 直击雷引下线和2ses:
+    2 WE  A   HE OO—<$=$<=$———
+    修设 费管线可能导致防静电接地系统断路  |
+     时,预 区设置临于性接地,检修完毕后及时
+     恢复
+
+       建(构) 筑4 艺设AE  2s HE SE
+     体、.电气设备守设置防雷锋地装置;进入变
+                  ( 配) 电室的高 压番路安装   与讽 雪二压水平
+     相适应的过电压( 电 油保护辑; 信生绩闹配
+     电线路的首.未端与电子  赌作连接时, 装设             |
+    gy    |       涌)与电子器件耐压水平相适应前保护器; 防雷接地电阻不大                                  ts 上电———
+      线地面以下0.3 m 至地面以上1.7于10 0.5m 无破  第52 条
+     坏,接地测试断接点接触良好,埋设周围情
+      况良好; 防雷装置保护范围不缩小; 防雷击
+     接地措施不影响输气管线阴级保护效果; 接
+     地装置定期由具备资质的单位进行测试
+
+
+  14
+
+AQ/T 1120一2023
+
+          #C(续)
+
+
+    在井场配备足够数量的消防器材。消防器         _       _
+    sy   | 消防器材摆放处保持通道畅通,确保取用村由专人管理,定期维护保养,不挪作他用。beaten
+     ve      Ss  || ™
+
+  LIES
+      5  2S HEMSEBX AEHORBE ThBBO BLA.C1Az      BiHAL|SerCE a AhTT                         FR
+ PTT Sey  eE?   pe 消防器材| 安全规程(试行)》
+  PLO ae oteesae第59 条
+
+
+
+
+       Poe? ee aoe aac ea
+ MY foe” (Ue ae 二
+            OE ae) ly sah,  Di   NG                    A  AS                                                                                   |
+                                                                                                            Hy      HE  HEL           AD  EEL EEEE PS     D Nt    |
+                                                                                            Bs     aLgp3-5 gi                                                                                        |
+    FIELDHE   ies Wee Aww  wa  SILT   35   |  ERE SCRyeacn aan sé UD
+    路 使用eo A                                                             é   a                                                               :
+          bite5eeeMLATErNB AP oN NTN
+
+    Ye  a    FIFEAQ 11152018 中   56
+                            FED iy a  HE, AB,  SH: ae AY, 2c Oe AH) QZ RST]    4. 6.2G   =
+
+                 wRe       ooMes wie 人二全全二全
+ek Wk We       上页
+     Pot  VeTeaaaeeeSenscameSs           y
+    57     | deesMRAtSILA ABT   ba Gee ee | 安全生产许可证
+   pee                  AE Ail SRE A              实施办法) 第6 条      A
+                                              Ay  LE
+
+
+
+
+
+                                                                                                                                                                                     bi   ag   | PAMELAat Shee      tw gt weer
+
+   Sm| eg果
+    59  “| 安全生产规章制度和操作规程目录清单   | 安全生产许可证
+       实施办法;第8条
+
+
+                                                                                                                                                                                                                                                                                      |      AS
+   设置安全生产管理机构或者配备专职安全|CR安全生产许可证eae|     生产管理人员的文件   实施办法;第8条
+
+
+                                                                                                                        15
+
+AQ/T 1120一2023
+
+          #C(续)
+
+
+                            检查依据     检查情况
+
+   61  主要负责人和安全生产管理人员的安全生|CIPROle|          AS
+    产知识和管理能力色考核合格的证明材料|，,第、                                                                             、     安全生产许可证8条
+  ||
+  《非煤矿矿山企业
+   62  特种作业人员操作资格征十        Saya:FT 证
+
+    ASAGET 5  CR EN IELESAL)        机    \
+    ag |RARDee gE 8-1FHSLs hewitt
+     证明   2a)  Lea  ee aia ao  实施办法) 第8条        人
+
+     ei             HATING,
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |          mn
+        PnAS mlfeI AA                   Me eeHa2S eT)Me
+    65      SEaE FF RA  EM,   Fl SL EB  A  PCO OUD
+    5SAECE和      AAAON    N
+      si   Pie   4  网 OO                                |
+      Sgt See                                                             a                            a               Ae                                        UN, a)                  |全会=                                 Wi)             —Zeer                                                                                                                        * * =                                      Zeer                            Mi                |Bee
+       Be Wee Seeeo ee  iS
+    67  “| Ai  HUEeeVEAL六宁和从信开不由生二全二和有有程资料,确保煤层气地面|第9条
+       FER2 aap tw”FRR  22
+
+     Peedvs Uae) Cate             Be BM tyBee PMA)A    QB IYRte ae] vibes7      _ y,
+ GL          Lees                 WA            ie.  tee i             7
+     方案限期处理    第15 条 一
+
+ 定期校验检定。煤层气企业的特种设守           = 全现根基行))
+     照有关规定定期检测                第16 条
+
+    建立劳动防护用品配备\ 使用和管理制度，|《煤层气地面开采
+    70 “| 为从业人员提供符合国家标准或者行业标| 安全规程(试行))
+     准的劳动防护用品                 第18 条
+
+
+  16
+
+AQ/T 1120一2023
+
+
+     表C (续)
+
+
+                              ct      ate
+
+   建立设备管理专人负责制度,且符合下列要
+     求: 安全标志正确.齐全清晰,设置位置合
+     理; 定期进行巡检、维护和保养,确保设备始| 《烧  地面开采
+71    A Mb F SEGARA    5 DL  AG AB 1B   会防| Hea     EC
+   护栏或者防护置;按照有关者定对设备进行| 第20 条
+     PREAEP RFE. Bi  Lk Beer 5 DARBS   5
+
+
+     TET BL   ADK  BE AT it,  业和煤层72                     气生|《煤层气地面开采    \     PBT EAC AS  be Xt PAT ZEAEA  BA A    | 安全规程(试行)》
+   场监督    DEATRAGA BiPHYSF Ul       第22 条                    N
+
+                           《煤层气             aK
+
+                                                          PMA ca
+                                                                       \\)   OIG    ANUS?                                                                                                                                                                             |
+
+
+
+
+
+                                                                          (()                  (\\)/      NNO COI    IN)                                                             |
+75 | 时监测 和IN      安全规程(试行))
+    职业健康监护档案 册少Mt,        (\中               | atdol                                                                                            '
+
+
+                                                                                                                                                                                                                                               (           ————  —
+                                                  i")  v=    ===
+     由过 = 2                                       Wi Bee  eee
+
+
+
+
+
+                                                                                                                    17
+
+AQ/T 1120一2023
+
+
+
+
+
+                         附 录  D
+                          (规范性)
+           煤层气地面开采建设项目安全验收评价报告编制提纲
+
+
+
+D.1 概述
+
+D.1.1  安全验收评价对象静江围。
+D. 1.2 ARIE                           BE AM EX,
+D.1.3  ATLA Attia. eeu     OF EE ae OE LT eS
+D.1.4 AIRE     i   ee Hh
+
+
+D.2 HW  AKER
+D.2.1     ¥           ees                                                  ec ipIANA a                        m    Weer
+a   UBT FRAO. Eatay i  FeRELA TR EB      A     HED.2.2                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   A               ea    HRSA SIE. ei  si See  FPR  RE  2
+HULSE                                                和其他dadeAGEHt a as)  Nal 地过各类管道D. 2.3    ileTOL,           ys        )  由me  DY         煤层气田        征Figg  as FF IE VE  i iain BL  iy
+D.2.5  ie  pre A     \
+D.2.6  Bw iG     ALA      ti  | ESTO
+
+D.2.9 ERAGE    Y     。     a
+p.2.10D.2.11 项ere.怖建设和联合试运转情况全二二全三|)oe
+D.  2. 12 ”联合 黄运转期间安全生产情况。
+
+
+D.3 RSE
+
+
+D.  3.                       1  KABA RET   Mae
+
+D.3.2 AGH             ae Raeea  ee
+D.  3.     3     SWE FL ASL DS I AE
+
+D.4  危险.有害因素识别与分析
+
+D.  4.                                 1  危险有害因素识别的方法和过程。
+D. 4.2 ”危险       物料辩识与分析。
+D.4.3  危险.有害因素的危险性分析。
+D. 4.4    危险有害因素可能导致的灾害事故类型.可能的激发条件和作用规律.主要存在场所分析。
+
+  18
+
+AQ/T 1120一2023
+D.4.5D. 4.6 危险有害因素的重大危险源辨识。 危险度排序。
+
+D.5 划分评价单元和选择评价方法
+
+
+D.5.1    划分评价单元。
+D.5.2     选择评价方法。
+
+
+D.6 定性      、定量评价
+
+D.6.1 周边环境及总评面布转第元。
+D. 6.2 KAURe HTC
+D.6.3 HR ABH.
+D.6.4  Sit ABE  Be HeOE.
+D.6.5 处理系统单元
+D.6.6  ey Mate Main mSD.6.7   KA HAI.       人  ih 和    ) Mh
+D.7   oo AH              ay  an)(7)                                                              |             Ni
+   安全措施及建议      |   i  中            (\ Mt
+D.7.2D.7.1     RATE                                   ARH iti AB    。                 iniM   iNonyi Wh
+D.7.3   RAGE ris                。                                       !   Ms) WN            \ i    i.      thATS   ED      Nnee          Mh,                                                                          My,
+        |  入y                                                |   全三
+D.8.2      TARE    MERE OTR.)See
+D.8.3    Si, TUE AY 2e ARS  SR A
+D.8.4      PEt ZAiCs . AIT ELIE AF ee A  i Ae OG  5 Ps AS Se  BE ORBET
+目提出具体理由 和整改措施建议。
+
+
+D.9 附录
+
+D.9.1 委托书。
+D.9.2  企业营业执照,采矿课二让 、改扩建项证厌季 量安全生产许芭诊"主要负责人和安全生产管理
+人员的安全生产知识和管理能力考芒痊属证等。
+D.9.3 ”地质储量报告评审意见书及备案证天
+D.9.4    建设项目立项审批备案文件,安全设施设计批复文件。
+D.9.5 工伤保险缴纳凭证。
+D.9.6    主要安全管理人员的任职文件;设置安全生产管理机构,配备专职安全生产管理人员的文件
+成立相关安全管理机构的文件。
+D.9.7    安全管理制度和各工种操作规程目录。
+                                                                                                                        19
+
+AQ/T 1120一2023
+
+D.9.8 安全管理人员,特种作业人员及特种设备作业人员和名单。
+D.9.9 事故应急救援预案及其备案证明,应急演练工作方案及演习总结报告,灾害预防与处理计划。
+D.9.10 主要设备.设施检测检验报告。
+D.9.11 反映实际情况的图纸, 包含且不限于总平面布置图( 含井位分布情况)、集输管网分布图.自动
+化控制及安全监测报警系统布置图.爆炸区域划分图.工艺流程图.压缩站平面布置图等。
+D.9.12 消防救援合同。
+
+
+
+
+
+  20
+
+AQ/T 1120一2023
+
+
+
+
+
+                        附   OR  E
+                          (规范性)
+          煤层气地面开采建设项目安全验收评价报告书封面格式
+
+
+E.1  封面布局上部
+
+  第一 行:煤层气地面开采建设项目历看苯区、委托音    位   顷 利(一号      宋体   案加粗, 可换行)。第二行:评
+THBR AS RAR  SEL  SET :安全验收评价报告(一扣巩体字加粒
+
+E.2 封面布局下    让
+
+  第一行  :安全评价复位  名称( 二号宋体字加粗)。第二行:评价报告完成 日期(三号案体字加粗) 。
+
+
+
+
+
+                                                                                                                        21
+
+AQ/T 1120一2023
+
+
+
+
+
+                                                  Mt 录  了
+                          (规范性)
+                著录项格式
+
+  著录项一般分两张布置。第一张分上下两 部分,上部分为 项目名称、项目规模,下部分署名安全评
+价报告编制单位的法定代表人(以营业握照为准).技术  负 贡RS亚目负责人、报告编制完成的日期及公
+章用印区。第二张为评价人员名比`. 并手写签名。
+
+
+
+
+
+  22
+
+AQ/T 1120一2023
+
+
+
+
+                                       ES 4    文 献
+
+[1 《特种设备作业人员监督管理办法兴国家质量监督检验检疫总局令第140 号)
+[2] 《中华人民共和国对外合作开采陆上石油资源条例兴中华人民共和国国务院令第606 号)
+[3] 《煤层气地面开采安全规程(试行)》   全生产监督管理总局令第46 号)
+
+
+
+
+
+                                                                                                             23
+
+ICS  13. 100
+CCS D 09      人Q
+
+中华人民共和国安全生产行业标准
+
+                                        AQ/T 1122一2023
+
+
+
+
+
+ 煤层气地面开采企业安全现状评价
+       实施细则
+
+
+
+Rules for the implementation of coalbed methane surface exploitation enterprises
+
+                            safety assessment in operation
+
+
+
+
+
+2023-02-21 发布                                             2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ/T 1122一2023
+
+
+
+                     A   次
+
+
+前诗                                                SETS SEESEESSESSOSORSORSOOSOSSOSSSSSOSOCSSOOSSOSOOSONSOOSOOSOOOOSOOSOOOOOOSOOSOOSON      ||
+
+
+
+3 术语和定义EEOCS  ESSESSSOOESSSSOOSSEOOOSOOOOOSOOSOOSON     |
+
+4 工作程序与工作内容  cree   cee ee cence  cee cee  eee cee cee  ce   cee cee ee eee eee cee  nee eee cesses eneeeeaeenteeesseeeeereeeeeee      J]
+
+
+
+
+
+附录(规范性) 煤层气地面开采企业安全现状评价报告书封面格式 ee  20
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     I
+
+AQ/T 1122一2023
+
+
+
+              前   言
+
+
+  本文件按照GB/T  1.  1 一2020标准化工作导则 第一部分:标准化文件的结构和起草规则》的规
+则起草。
+ 请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会煤矿安全分技术委员会(SAC/VTC 288/SC 1)归口。
+  本文件起草单位:应急管理部研究中心.中国煤痰工业协会生产力促进中心.中煤科工集团重庆研
+究院有限公司.华新燃气集团有限公司.中国矿业大学。
+  本文件主要起草人: 李大生、杨国栋、王震、.许鹏飞、任志成.殖稳 成,张兆庚、郑厚 发.赵 浩.周少统、
+孙海涛、刘刚` 程远平.杨扬、张明。
+
+
+
+
+
+   Il
+
+AQ/T 1122一2023
+
+
+       煤层气地面开采企业安全现状评价
+             实施细则
+
+
+
+
+1 范围
+
+
+  本文件规定了煤层  气地 面升采企业安仿现             于    企程序,内容 测法.评价报告编制等的基本
+要求。
+ 本文件适用于煤属气地 面形条企业安全现状评价工作。
+
+2 规范性引用
+
+  下列文件后的内容通过文中的规范性引用而构成本文件必不可少的条款。 续中:清昌期的引用文
+件,仅该日期 对应的斋elie Mk)  \\\\)   ;   ,其最新版本(包括而有的修改单)适用于
+本文件。    GB 18218         危险  化学品重                                          人 WBE区
+  GB   50058          —BEKE      $6 Br He EF 7  Bit  Me
+  GB   50350          YH   FH ihSe fare iT
+      AQ/T    8001)  #417      中   AQ   Host           ARR ACU FF Bi  Ak BiI eeBLE        I
+   CI              6B  FE Cpa    TEE          |
+  ”术语和3  LL.         \                 | RRR      定义              |    | a  aS 人   PS)    = = =                    Bz
+   全       AG  Al aE a   | 全人>3.1  到和
+  煤层气 地面开采岂coalbed methane-surface exploitation ————
+  在未受煤绽采动映 响的煤田区域地面抽采煤层气的作业活动。
+
+3.2
+
+ ahh    AK   全现状评价   safety assessment in operatio      coalbéd methane surface
+
+exploitation enterprises
+       Hee  She ER  St Td           RS  a ab Ar ak A     ES AE A 2                   eS RA    OO. BE ODTE
+在的危险.有害因素EE it Ac Ae Pg  st: ae fe Bor Fs EY)                   TE     BG AE,    HE  BEE A
+FS Ze Ae eh RE TP ites EDS. YEH EWA  OEaH       B
+
+4 工作程序与工作内容
+
+4.1  前期准备
+
+4.1.1  按照AQ/LT 8001, 结合煤层气地面开采企业的实际情况,制定煤层气地面开采企业安全现状评
+价项目工作方案。明确煤层气地面开采企业安全现状评价对象. 范围和内容,组建评价项目工作组, 确
+定安全现状评价程序(按照附录A) ,制定工作进度计划,明确评价报告编制提纲和编写内容要求。
+
+                                                                                                                                                                                                    1
+
+AQ/T 1122一2023
+
+4.1.2 组成评价项目工作组的安全评价工程技术人员应履盖煤层气地面开采所涉及的地质、钻井完并
+(石油工程)、排采、储运、供电、\总图.安全等专业,上且应具有中级以上专业技术职称或者相当于中级职称
+的职业资格证书。安全现状评价工作由企业自身或委托有安全评价资质上且业务范围涵盖煤炭开采或石
+油天然气开采的安全评价机构承担,每年宜进行一次,企业可根据安全生产条件变化情况适时增加安全
+现状评价。
+
+
+
+
+
+                                                                                                                                                                  。4.1.3 收集国内与煤层气地面开采相关的法律法规.标准、规章.规范等
+4.1.4 根据煤层气地面开采企业安全现           忠 绎八项目的垃保和   情况, 收集、分析相关基础资料。安全现状
+评价应收集的参考资料目录参                山  附录B。
+4.2 ”现场勘查,记录勘查绣曙
+ 评价人员应对评信顶目现场行勘查。调查 项目周 边自然环境币好理环境等点,明确周边居民、企
+事业单位.重要建(梅)筑物和 驮珠环境敏感目标等分 布情况,明确邻近的 钠路.公路N高压输电线路和其
+他管道等分布情部;调查项目的  生产运行状况和安全管理情况;记录反映  煤扁气地面诗采企业主要特征
+的背景图像及其他可追湖资料和现场勘查资料。
+4.34.3.1 危险.有害因素 辩识与分析fy  册                   别和分析   RPE Sith inFER                   aE 然环境和 过上人  eats 村结果量具
+ARIE          SM ME eiAe   fa  i eg rae wr  WBS    ALA SKBE      BE BRT  CH     a EI  8) Ay BESH 7pSS4.3.2 析主要危险(ER       源的危   =  ie ote -iRt                              ce                         aoh  BR rE  FY            FS BO.  aa BALE4.3.3                                                     f€  GBok ARee  gE i  ansOSana
+在重大角险源。妖重大危险源要18218等 Patteea eb   ie  Ik 4 EK   fia;   [oar  Dia       WEVLSS    Br  . 明确是否存4.                进克i  SA  Be 22  3.4                                                   ARIE SG  45 Ae  ME} Wr Se  8fA  IES  OTE SR.                                                                  hab  2 EA
+匹配分析           ae ee =
+
+4.4 划分评价单 i
+
+4.4.1 根据煤层气籽面开采的工                           Ks HAE  eae Aa SePSEIE AMI ZZ FeLIARDEB  AY                        TBE ,按照评价
+PTEAPL eb HL    4   iE ARES)t-PA PD Ep PEL 7G 4
+4.4.2  WESSOQ  Tm  FF  gis Me 2 SeBE  tb — A      He Jd PE BRO  TH  Ai EA      SIGE AEHRHR
+统、集输系统APE  FR GE. MDE AIS VTE BARA      AEs PDE BE EP BPFTGAPYtTSa  4
+HE DEVE  Ot ALATA SE Doan Teg  aE  47 Ad        。
+
+4.5 选择评价方法
+
+4.5.1 根据评价的目的客求和评价痘史的特点,以便于开展鱼央性的安信有状评价为基本原则,选择
+科学.合理.适用的评价方法.       EH AEOt 7     EEE  LA
+4.5.2  ESE ACS   TB FPR dis   26 4 SORE  Bt 0 KF  2 eR ee a        Ae  TR: TER fe ELE  2K LL
+分析法.事故后果模拟法等评价方法,也五   ORT.     HE ic MEA} WT Ds BeIE Aw AY ae HE ERE Ot
+方法。
+
+4.6 定性.定量评价
+
+4.6.1 根据煤层气地面开采企业安全现状评价项目的特点和煤层气地面生产运行情况,采用安全检查
+表法(按照附录C) 或调查分析法.重大危险源评价法、类比分析法.事故后果模拟法等评价方法对各评
+
+  2
+
+AQ/T 1122一2023
+
+价单元进行评价,明确评价单元的安全可靠性。
+                                                                              统.4.6.2 ”周边环境及总平面布置.煤层气井系统、排采系统、集输系统、储饶系  处理系统的安全、可靠
+性评价:根据生产过程中对危险有害因素的控制情况,从区域位置.周边环境,总平面布置.工艺流程和
+布置.工艺参数.控制方式.操作条件,危险源种类与特性等方面进行分析;评价安全技术措施的安全、可
+靠性,分析采取进一步措施的必要性和可行性。宜包括以下评价内容;
+     a) 评价煤层气地面开采企业所在的区域位 置.总平面布置,与周边居民、企事业单位、重要建
+                 ( 构)       筑物、敏感区域和环境保 搞颖晤下你至的这 和间曰的安全.可靠 性,预防自然灾害.工程
+    地质灾害和社会危害安台署施的有效性;
+     b)  FRU  RE. LBB, een   行控制方式操作条件;
+     c) KALI                        BL A A RHELA ,安夺网,压力表,传感回    ,监测顷备,可人燃 往脸毒有害气体报警仪,防
+    雷、防静电条卫他危险  懈鸭大的设备的检测、检验;
+     d) 设备       .设央的接地 、瞩缘保护系统,电气设备防爆;
+     e) 防机械  侮害、防高 区坠落及其他伤害措施;
+     f)    井场 鼎场、集短管线的火灾、爆炸预防措施,火灾爆炸事故后果的模攻计算和 归析评价。
+     g) BRLA 上得氧化硫及其他有害气体中 毒、室息的措施。
+4.6.3 公用 是程及 辅助配套设施的安坚intial EL BUAGE  Hal Bee We HLEY HE
+
+                                                 是否建4.6.4    Aah Re             1 NAWie 产责性制
+立AHSBEPiEM A  Bh  He 车证上出ilPE RE ii  BetBeeia.inOOTABS  多Lh   alienAG 是否配备齐全,BRREBLE ik特
+Eee ae  Saw   ees ‘  pe  Pe si   AFD SO        ‘ies  ike   Wael \  ern
+4.7.1  HERE AL I IER    7 SE                          ti  GEIB: 4 NBD  SEE hE aT BEL  2   Cp ak
+SER BE                      AE LESeh ET  Ei LA   1 AD A     i  HP i  ee BHTE
+ne     we Ow |
+4.7.2 Ae eae  fa a             AE NW = RIE    SIE  ADI HT  FT  iL HEP  ek BE AY Se BE
+资料ETE SDL A  Me 20> AP ECE  AS  ae se AE HS hl    AM
+
+4.8  安全对策 措施建议
+
+4.8.1  根据煤层生地面开  拧企业安全现状评价企业的生产运行情况、现场赂查和半价的结果,对不满
+足安全生产法律法筒 \标准、规章.规范的问题应明确指出,提出改进意同对 存在儒陷和不适合煤层气
+地面开采的生产工艺.者全设施讽  狼和安全技术措施等提出改进意J
+
+
+
+
+                                                         巧4. 8.2 ”对不符合有关规 要求或不通知机煤层气地面开采企 吕点的安人壬理制 度.机构设置及人员
+Wie BE. TELE 9 FE BIR   PLAS 2cFB
+4.8.3  RFT GE  CHE A EC Be He CA  SB IE  RHE HY: BOA   PLE HY EL  HE AY  Be  ORG
+理措施。
+4.8.4 提出的对策措施及建议应具体明确,具有可操作性。
+
+4.9 评价结论
+
+
+4.9.1    说明煤层气地面开采企业存在的主要危险有害因素种类及其危险危害程度,应重点防范的重
+大危险.有害因素。
+
+                                                                                                                                  3
+
+AQ/T 1122一2023
+
+4.9.2 明确煤层气地面开采企业生产过程中是否存在重大危险源, 若存在, 则说明其危害程度和危险
+等级。
+4.9.3 明确煤层气地面开采企业的主要安全问题和隐患,提出安全对策措施及建议。
+4.9.4 明确指出煤层气地面开采企业的安全现状是否符合相关法律法规、标准、规章规范的要求,各
+评价单元是否安全可靠,企业当前状态能否满足安全生产的要求。
+
+
+5 安全现状评价报告
+
+5.1 安全现状评价报告编制的基本要求 和专要几获
+
+5.1.1  评价报告应按旺世作程序称内  容, 条理清晰,文字简洁、准1 全面. 系  纺地反映安全现状评价的
+全部工作,提出安全对策措施玉建议,给出安全现状评价结论,并附必要 的反映煤层气地面开采企业生
+产情况等有关图表臣照片。
+5.1.2 评价报信入附实央 这全现状评价人员名单和其他必要的附件等。
+5.1.3 安全 现伏评价 的数据.资料.现场勘查记录、检查结果记录和影像资料 等可编入附录。
+5.1.4 安全纲状                                                                          评价 月告编制提纲按照附录  D 进行编写   ，
+
+5.2  ”安全现状评价名告格式       和载供a! CN
+5.2.1        Has  are 5              \ iAC  DIN\ wk(人 eee 作、附最.
+5.2.2   Zee BLA aC a |            fhWY  FAL HL
+_      Ny UN     hhCN    XM 中A(    »))
+              \ 0h,M\   Mh.,   nNOOM<=|  =neni =>KO
+
+
+                                                      Wi    二一     < 一   =
+
+  a an
+
+
+
+
+
+  4
+
+AQ/T 1122一2023
+
+
+
+
+
+                                             Mt   se  A
+                       (规范性)
+           煤层气地面开采企业安全现状评价程序框图
+
+煤层气地面开采企业安全现状评价程序框图见图A. 1 。
+                      La _前期准备-                           |
+
+
+
+                  现场勘查、记录勘查结果
+
+
+
+     辨识与分析危险、有害因素
+
+
+
+
+
+                                               Nt     Vt     TCO MOLT   OYA,
+
+
+
+
+
+                                           WR),
+
+
+
+
+
+                     作出评价结论
+
+
+                             i“ 编制安全现状评价报告    —
+
+             BAD   RR Ah AR Ee eS KIhe EB
+
+
+
+
+
+                                                                                                                            5
+
+AQ/T 1122一2023
+
+
+
+
+
+                         附 录  B
+                (资料性)
+            煤层气地面开采企业安全现状评价参考资料目录
+
+
+
+B.1  概况资料
+
+B.1.1 煤层气地面开采企yd下木情况,名 才天站全  pas厂届关系中动定员配置,企业生产情况
+
+
+
+
+              。等资料
+B. 1.2  JESU  TE  HOR  OMe  Se  TEE SE   KCC HE. TR  SR ,周边居民、企事业
+单位.重要建(构)铺网.各类管道和特殊环境敏感目标分布,交通运输状况壮其他入验环境条件等资料。
+B.1.3 煤层气才而开采何雍生产经营活动合法证明材料,包括企业营业捧    证                      . 采研许可证、安全生产
+许可证.主要负 尾人和安给生产管理人员的安全生产知识和管理能力考核合构           证  等。
+B.2B.2.1“安全 现钛评价编制基础资料a  nt
+B.2.2 评价企业相关设计itiMAP  i HS   PlaA  aE bt
+B.2.3 ei— VOR  iP tikes
+B.2.4  bit — Wee  SHE    athe ME     eae  tee  ed
+eee ae  ee “Cy                   NB.3  $Be" RRR BH net 和B.3.1 MUU MERAe ub3% LY     2    2  ee 置
+B. 3.2    SLE UE PERT.  eG PD  SBE   fe SM  ZS A i, SE   OH) SC
+情况等说明                                           |) SaaS
+B.3.3  EEA   AGORA W/ERA
+B.3.4 42VoiI   VE ISTM
+B.3.5 生产、傅关486 CE  Wiz a 2  Sek EH POT  fl (1   BOAT EC  BS   201 Pt BH 2 J
+B.3.6  HEE ACIF  RAY HE MURR SBAED EC BB,
+B.3.7 ES-ES  RLSBh Ree RSE TLE.
+B.3.8B. 3.9 BEASIBIE IE A.HE Th MABFRR  A:4  UlRR“i: Ra EDSEDSUR  4  FEI AR    5 Gam LeBRL RhVe HL aa  Aha PE PC Ae SE 7   A
+Pe CALCCMLELA. ULES TILk  ECR  ACR  Care CONC .工艺流程图.压缩站平
+面布置图等。
+
+B.4 安全技术措施与安全管理资料
+
+B.4.1 煤层气地面开采企业生产经营所需的主要装置.设备.压力容器、压力管道等的防护及安全运
+行保障措施。
+B.4.2    供电系统安全保障措施。
+
+  6
+
+AQ/T 1122一2023
+
+B.4.3 自动化控制及安全监测报警系统资料。
+B.B. 4.44.5 “最近一次安全评价至今的企业安全生产检查记录。安全生产责任制,安全生产管理规章制度,安全操作规程。
+BB, 4.6 ”职业健康与安全防护用品、安全标志的配置使用和管理情况。职业危害申报备案情况、职业
+健康
+B. 4.7 监护档案资料消防组织机构及管理制度,。        消防系统流程.消防装备设施布置, 消防器材种类、数量及分布
+情况
+B. 4.8。B. 4.9 ”安全生产事故应急救援预去<B. 4. 10”安全费用提取及其俩表情况。”煤层气地面开彩丛业投产吕号各类事故及收集类似企哺惠故情况记录
+B.4.11   其他安全技落和安全管生措施.。
+
+
+              号置B.5 ”安全机构设填及人
+
+
+B.5.1                                                                 。    安全黎理机构 角冒及人员配置
+B.B.5.35. 2 ”职业委康与客全防护,应急AHN AB.5.4 MARE ARMM.   ANA   Wi Hh   eRe ASK sisBet' wa)(                                                                                                                                          )  NK)) A(  NAVYWN
+ns afer fences WU
+B.6.1 oes  A
+B.6.2  4 1-H  PH  Hm
+B.6.3  Hp  0 “co  a
+B.6.5   Heh  264 Rae Ke  dk           )                         Re.)Soy aw
+       人    ae
+
+  安全评价硕需的其他资料和数据。
+
+
+
+
+
+                                                                                                                                  7
+
+AQ/T 1122一2023
+
+
+
+
+
+                     Bog  C
+                          (规范性)
+            煤层气地面开采企业安全现状评价安全检查表
+
+  煤层气地面开采企业安全现状评价安全检查  表     C。
+
+            表C 煤层握地面开采企业安全现状    总   全检查表
+
+    在含硫化氨的硬区,场地到县备的布置考虑Bi lin.  APA  wT fe  TO   wie A  Ue |(煤层气地面开采  \
+     1    | wena se  Ae EM   A OEBe  | 安全规程(试行)》
+      fads及安全  AD  BrHBGAL     4%  OF EE Mw  OUDYITINNYTANYalate |LAAN第25CCAD YY    用     \
+         eee wine
+
+   |      MRP     OE A Af   te Ee 3ECf  yee| 8 ii     Nt)       |
+           (a)    [OS RMI
+  cope      第   ; Fe  FL 8 CH )SM) iE   ld a     32I
+   4  |   since      "      1  Wie                                    fh, “Uh,
+    iA,  IT A RIa = =                    Mh ie一— 全
+     rae  ee  pin  a2  ae     FEIIW HEAND   85°   24 th RE                              ¢
+   SDE AAPG”.  BE    CAP  oe. BA)
+    挡土墙                                                                                ，
+ 。|S务年限内避免强轨空fe a   RR 必区,在站场服二(REE       采               区.采吐区的影响      第155 条
+   站场布置在人员集RR火花地点全年最小频率痪血的上风侧,BEA i  PG   AG Ka  TR  BB i村 ||  Gz
+    下列要求:与居民区LBL  ZS SE        本 ad
+                                   kV  间距不小于30 m3 与相邻厂矿企业、35
+  路的间距及以上变电所的防火间距不小于30不小于10  ms; 与铁路线的间距不小mt 与公wok安   “ (试行)wD)
+     于20 m; 与架空通信线、架空电力线的间距
+     不小于1.5 倍杆 高与采石场等爆炸作业场
+  地的间距不小于300 m
+
+  8
+
+AQ/T 1122一2023
+
+          #C(续)
+
+
+   放空管位于站场生产区最小频率风向的上
+     风侧, 上且处于站场外地势较高 处,其高度比
+     附近建(构) 筑物高出2 m  以上, 且总高度不|《煤层气地面开采
+
+ 小        于10 m。放空管 距站场的距离               一    安全规程             (时
+     于10  mi; 当放空量大于12 00g     h HEF | 第159条
+    或者小于40 000 m'*/h gies FFFEA   BAT Om  |Hh AGE   ASNA |
+ey =         ee,        |
+   在含硫化氢于中进行人产作业,配备固定          \
+   CALE                  AE       RE  He LG AN   he AGA|(煤层气地面开采
+   10   | 48H4a XG   ae WE Ge I eeAE aE.                                                                         | 安全规程(试行)》
+                                                                  23 条    Pam tee rH os. 第
+   《和 区sx 和sw                                                                                                                                                  |
+   在含左化所的研区进行煤层气ak      |                                                                                                                                                                      |
+         Ram ee i  at ae a SN aE 几风Ra 珊|
+ 1  | PS   BI I ee,9                               38  pt   AR
+            3 I RE  MG                                                                                                                                                                                 |                                                           |              Mh.
+              Ht    We pH  Lote  Bf 2s ni             |
+    测星作业时国民到有效FR2      ON)         WN
+      FCARIESUb & MEAO ee   ==>            Pea   ot               OG a   i   5 HIN Fe sc | =
+     KeSFETEs 4 Ba AE HBER ims 二
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                             二  有   12 | 他处理错施; 进 观盛放修井液的密闭铸二或二三安全光合       3 二
+    者限制哆风区域蕙[能产生硫化氢气体时,| 第29 条     |
+    采取相让     护措施;进行          的人身安难访        对射孔
+  作业      、压裂 获业等特 殉作业时,采取硫化氢
+    防护措施                    多
+
+ 钻井      作业时,生油区RCE  MSE IEE OT.  |           _    下
+
+
+    距不小于10m.           FeRas 5     at
+
+     iJ TEAL ACATATRIA TERIASt SE
+   14  |  fo iit ma  Nor cee  at                                                                   | 安全规程(试行)》
+    的安全技术措施    第39 条
+   建立测井安全操作管理和事故处理措施。|《煤层气地面开采
+   15  | 对放射源等危险物品的储存.运输、使用和| 安全规程(试行)》
+    防护作出特别规定                 第43 条
+
+
+
+                                                                                                                                  9
+
+AQ/T 1122一2023
+
+     表C (4)
+
+
+    钻台地板铺设平整.紧密.牢固。井架2 层
+   以上平台安装可靠防护栏杆,防护栏高度大|《煤层气地面开采
+      于1.2 m, 采用防滑钢板。活动工作台安装| 安全规程(试行)》
+  制 动.防坠、防窜、行程限制、安全挂的大有|    63 条
+    定位器等安全装置           >.
+                                                                           YQ  =                                            fi=,|    N
+ HIE        Bk a                             ae Halle  4  tt   17                                              ae  gpa my  | RORHU             7                   _                                                                                                                                                                             ; 电动               安全规程(试行)》
+                    65&       机配备短路4 用我保护        ™~ \
+  Let see ceeaeed 《煤层气地面开采      N   18                       er   —
+    paseany 4g              安全规程(试行)》
+                                  第67 条        \
+       se  gg     ge  02 RN
+    As RBI      ARP  25: mneS3h                               | CE
+         48 Bens A  Jes wesee   er Wie  |)    )B6  4 .第74)                |   sx和oaxsngs     UN
+RON  ae i ae,            从
+          CE          i  20  | ABER.   IEEE enEBSt  tis  lle ANNE  at   4 FC   I  19 1)esea                                                |                 1
+人nu
+
+                                                                                                                                                                                                                                                                                                                                              .                      ——全 源WA)                        <全”|
+ |   Heat    Rts eae. bilge Ol
+      住                               — feEN  sat he fm
+
+
+                                                                                                                                                                            \4
+  vo |SS                  《煤层气    FF
+
+                             第  105 条   PATELENWgIeee. 37eeRe    nitttneswy,‘
+   压裂设备,并口装轩ie工工艺和压力要求。      AZ     y
+    压裂施工所用高压泵安全请和壮 的剪断压力
+    不超过高压系额定最高工作压jsiaa 用|   ，，，
+   专用支架或者其他方式固定。高压管线
+   2 ”  | 度 每间隔8 m 时有固定高压管线的措施. nae安     (试行)》ae
+     以井口10 m 为半径,沿泵车出口至井口地
+    面流程两侧10 m 为边界, 设定为高压危险
+    区,并使用专用安全带设置封闭的安全警
+    戒线
+
+
+  10
+
+AQ/T 1122一2023
+
+
+
+     表                                            C (续)
+
+
+                 三、排采系统单元
+
+                                               水经   井口设置排采沉淀池,煤层气井排出的
+,，| Hie过沉淀后,满足有关规定要求后方可进行iene                                         s  7K PEAR VA —  wae OY SE 0                            FREE  Pa             |
+   保证水流畅通                     *  >.
+  HERIESE                               >»        |              FS BeEME TES
+    HS  JA LBL LS ABTSBs BE AME     1.    7 m,并|(煤层气地面开采
+25  | 有明确的警示梅识;井场则所有可能对人体| 安全规程(试行)》
+ 产生     碰伤、接疾或者其 依熏害的危险物体均| 第118条
+ 涂以红色杨i Wat                                           R
+7    uy ee  ancl.
+   Soe eed      ae sky H "      HE                  Ak,  —                                                                   i                            \        FAL  He i       Bie 7       | nn sbaM            |
+,，|  a) Geese 水局内全enn ~ i)       cD TI He  gap           1      ha  is ONE                          |      oe,"    hi
+                                                                Wate =《地面开采;
+28                                                             PAR   i 4   Hit a A               Ha  AS   | 召层     显标记      RAN)
+
+                           \((\WEA  =
+   Mn tri Chur. 1  人     |                       有
+  线路 顺丰、平组 晶成少与天然和人时横生先导二二二二二二二和
+   的交叉          es
+
+  BEE                 Hi SHY7DRM    5h HR HR PE, a 3
+   BA SCN RH HP RX Sah  GRE TE i BH
+   区A A  SA  6LIDlg 4  A TD HE  YR
+  CRAP                 EK AF KIBO         3S  Ae PRB Hl.  OE 2 AE BE HE
+  上述区域内通了Us Zi  fi    ; 关部门站《煤层气地面开采
+    意, 留出足够的安全距离,并
+29   全保护措施。      采SD AY Ze 安全规程(试行
+  严禁管线通过铁路或者公     咕 的只道.桥梁
+                                                                                                                                            有 区铁路   (管线专用公路的障 道.桥梁除外
+   编组站大型客运站和变电所。
+   避开地下杂散电流干扰大的区域;当避开确
+   有困难时, 需采取符合标准、规范的排流措
+    施。
+   避开不良工程地质地段;需选择合适的位置
+   和方式穿越
+
+
+                                                                                                                               11
+
+AQ/T 1122一2023
+
+     表C (续)
+
+
+   煤层气管线及管线组件的材质选择符合下
+   列要求:采用材料的强度寿命满足安全要
+   求,煤层气集输钢质管道的设计符合GR
+        50350 (WA EBLE WEE OR  IR    OE
+     的设计符合CJJ 63 048 EUROPE    BL He 7  te
+     UH  RCH RE   7                  «Sa = ge
+  30  | ese NIG AFR   PEMA te 4                    pag  DiC | 安全规程(试行
+ EOL        1 22  bt SO24su aE REBOR| 第147条
+   Tue’ ee ee ee
+
+   WEIL     A a(FEE2  BAL  HE
+  ae Lae) fe eeone
+  Te  Aes Comey Ces       \  一  en
+
+
+
+二   31 |aprSR as on A           | ha                               \))     h,   ili   »)   i     Coa  ee          be is
+    句岂管线起三至终点(Nail) Na   收第152 条
+         mp   eck Ads ot. NNNND
+        iy ha I Fe8 i: Wie aa ume| 全                                                                                                          )     |=  we—Gea) | —<<
+         3 Pa  PF Re IME 28HS«GRE   2 ARE 154=   |  33  | SOAK  «Bir ABE 8cH ae Nee
+  a   yet                    )
+
+
+ 3                3          PRE     3aATO:e282PR1SDRE 1 EA2e eR yO  Bh          /
+    oy, | SLARGeR人员告知2 a     PIAS Ge35BERRE   | web aten    安全警示标志。 内          kV  第16y条                大于或者等于35
+    的变配电站设置不   芍正1.       5 m 请旺栏|                          "|
+
+  35   | BPRS  AL AY  HS  1 AER Eo                         a             Be   | 安全规程(试行)
+    meee    —_ |
+   进脱硫装置的原料气总管线和再生塔设安
+    ag.  | 全站RAL  Cie BEBE  A EH tein
+ 墙OI    A RARE EB                                                                         |  第1v3条     ,墙高为           1 m, 四周设置相应的消防设施
+
+
+
+  12
+
+AQ/T 1122一2023
+
+     表C (续)
+
+
+                       五.处理系统单元
+     ILA压缩机房符合下列要求:压缩机房设置IRON es SR   AL 8 7 防爆
+37   HEIR UF ME AE BLU  OY OL                                    baie a |
+    | peeswg aa PaneBR  Heat BL asLe eeow de4. |BEER
+
+
+
+
+
+                                   G                    Ba  eats) eae ae  ece     \sg     | PME ile  i re a   kites
+  ARA措施    ABT  Hi 5 «OP ae AB  1   AF Ba    第171 条       \
+  ey oc Cee.                                    | 网
+   气瓶符合国家HEHEibs        AA  AUPE i               iniead Meadehensak)                                  |    )) a                        |
+go   | STPaOFRR PE  A A  RARE CT  )))
+      oR  ieee —  aaaa: OT                            |        aH  Ron3    wr i eg a be |                                                            |   A Aa fl i                                                                                                                               |
+  ape fannina                                                                                                                                                                                                                                                                                    1 UN
+10   | AREERite Be I  Ue  HEN  aan eS  全会会
+    CHER IE 3h Bee 下国38  HM)a   ,§—<— |=
+a |MRR it    A   ae  etic, SOON
+
+42  压缩煤层气                                                       Pass       oy imcomin  |        q IRR怪所 MEDS                                    |,                                       ‘                安全规程(试行)》
+    BEE   HERE                        第193 条
+
+      FR  SH AH, CR PR          iii           列防爆村mi      |   cael     SIE BBE«JEae WEOK TEIL. JG ODHS Aol Sh ba Ri5 JE BLI
+    4 GB 50058 Aly BER   5 He 2  UE Se  ME st a EP       owt   x
+43  | 靠, 空余接线孔封闭符合要 求;设备保护\联| 安全规程(试行)》
+   锁、检测、报          警、接地等装置齐全完整;防爆| 第199条
+   灯具的防爆结构、保护单保持完整;接地端
+   子接触良好,无松动.无折断、无腐蚀; 应急
+   照明设施符合防爆要求
+
+
+                                                                                                                     13
+
+AQ/T 1122一2023
+
+     表C (续)
+                           检查依据           存在问题“| 整改措施
+                  六公用工程及辅助生产设施单元
+    建立相应的消防机构, 配备专职或者兼职消|《煤层气地面开采
+  44 | 防人员和必要的装备.器材,或者与      所  在地囊     有        inst 47) )
+
+       SE对可能产生静电危险的By AR reyBEE   月而设备和管线设   |  |  fi:3BFAOADE ye  ae   UeEEEBSpa    BE         ME BE SE uh  RE SR I  He MAD ;管道分支处IB 7k
+ 以及直线段每隔200  B00 m 处;压缩机的
+                         AMC  BA a HE SIM OL IEE   | e ge    mA 口  mn    HK        as  BLE
+ 和 | 4aessSF  。REE «iyeanvbai feteAsb HE EE 9          Sah  og |EEEni     OkeCHT?
+       K¥F/100 a,              人                                                       |
+     Ce    RE YESTAD  Heeg    i  5                              |                                                                                                    |
+    (绝缘法 兰除外)。当法   兰用   HED ie 螺栓                                                                                                         |
+         ie Bet ,法| 了以不用金有       bye   vhs i   Bl ys Zi                                                                                                                |                                |   pee                      oa                                      风
+   re enre ee
+             SPH 2     BI  tse Agi Heat ON RAR
+         Sa  Verse dobre
+         10                            a  eee ne  hy SE  SS aS
+  46       A  Brel ek«2a MAHER  | A    | LAF   100)   385 THOSBi AEF 2EGR)) |全
+            Pie SW ASBar    iti GNF 2 AF ASK50 ASS  |
+     28,WUWEAe ELS1 ARHe96, S|           voy  PHU  PRETT HEPot MBMBe  Wirsth,HP  Roeots EH9 HJFR  FE WBBat   |
+    恢复
+
+                                                                                                                                    列
+           set HE) SyTE BeBsER
+     A HL CBR A   OF                  BRE     ay GT BE UE  Es EAs
+      Ce)  bs, 25  (1  HO      ey Ae 4  5 LR      EE 7k OE
+     AAV   OY ek HL FR Cre SH  Rae  BS  5 APP
+    电线路的首.末端与电子咒     过时, 装设            可
+  cy  | HH与电子器件耐压水平相RP  BE BHAIBA适应的有100.3  LE   OR  3    线地面以下0.3 m 至地面以上1.7 m 无破 FE条
+    坏,接地测试断接点接触良好,埋设周围情
+    况良好; 防雷装置保护范围不缩小;防雷击
+                             接    接地措施不影响输气管线阴级保护效果;
+    地装置定期由具备资质的单位进行测试
+
+
+  14
+
+AQ/T 1122一2023
+
+
+
+                      表C  ( 续)
+
+
+   在井场配备足够数量的消防器材。消防器
+                                  作他用。  ag  | 材由专人管理,定期维护保养,不挪
+    消防器材摆放处保持通道畅通,确保取用   有 有
+    me    x |OU“.
+        HE IE IH 3 BE RB OA. ah i A  |   |
+ PPLLee sea? ttanesoe8 bie
+  49    | FiFHdeEA Mb  DL Bea   AKi ite4 waAEABEA  i nywaBe REEew  || 第59安全规程(试行条            )》
+
+            Fie ots 5 lo, 2    BUG co ET  Sh TE               qQ 层气                  wy.         \
+  go |ABAD   Se      ReMi. a aBt wane
+        va tei a
+                                                                                                                                                                                               | |                                                                                                                                            |
+        FRA BERIT AF ad             BBR  wna 1   3       |                                                            |
+   基帘满足设置载荷A        要求; re  等                                                                 |
+   51     tas  ane   RG. | ONTO     |  Tap        BL BET iFa                   , 建   RL NUNN                K\,
+                   BF  100fm’ J  plRE 43        BEY    p38 18                                                                        ;
+         eM3Lk4 baHD          Bi |UNM NOR
+ sg PAR)
+            HORA    a 2 0  i 8
+        a RO RO AT <
+    Vea aOR CcES
+  52 I   | BEALEGR AT DD |
+         2G A   fideFRFFFEUIELAOR  eta  UE CREEPYMe BE WL Hi  Bip HR ez                   :
+  HEHl  5 AURA SATWTIR, 防鼠措施,安装挡鼠
+eei. 22 A AENHSee,aa ee  ee A‘A Ae
+  53 ERGAR       Ei   Per人《非煤矿矿山企业LW      四      | 安全生产管理人员、职能部          Fae            交  4    mY                il
+    产责任制目录清单           SHIDO   6 条
+
+      EeYe a i 7 anil 训,并考试
+      实施办法)第6条
+                  《非煤矿矿山企业
+  55 | 安全生产规章制度和操作规程目录清单   安全生产许可证
+      实施办法)第8条
+
+
+                                                                                                                        15
+
+AQ/T 1122一2023
+
+     表C (4)
+
+  sg  | 生产管理人员的文件设置安全生产管理机构或者配备专职安全二人ES 第8企】条
+
+
+
+
+                                                          4
+  wy  | SERED]     AteA 2  BRAOR 证  9HA 32A 4 seni-     NN    产知识和管理能力经   格的证  Pe,       P|      >        局
+                        《非煤矿矿山企业
+  58  | BERE  A AE  Ye Ye         alt        安全生产许可证
+      实施办法;第8条
+                                                                                                                                                                                                                             IN
+ 为从业AMGRoe 9 EY BRL  BA        机
+ 5   | SRNR ng 1 pea ee  5                                                    oe   at Ae       rp                          Ul  7A2 WT il il i NON
+                              ol       Mh,   ON,
+      设备作          inserAleteM32)WX)
+                                                                                                           |  SAUl)        \ ON)NR
+    AieaA scoMg ce We ce  heaton
+ esIA          s SFigyt   LI         Mg  NvYe:  o     PA AiS | Saeed                     133 系S|tial NID全    “ve SA Pe  ee Ml
+                                                                                                                                                                                  ( ,  == ==  | ==SR
+  A                 |
+    CA NE  Be) eg) ee
+
+         产许可证实施办
+     法}第6条
+  sarangi                                    不                                           列  63       gia                                                                             | RARER       Vy,
+ |ESA和中方公司证明文件Oke  AE TERM WeMR SeA   翅汕次源条全
+
+           《煤层                    Sa      ~~                                                                              eo   气地面开3                             ~      ”
+  64 | 依法取得安全生产许可证       4     RR)»
+        第3条
+    aq,  | 练,并根据安全生产条件的变化及时修订。|制定生产安全事故应急顶案,组织定期演eee第8 条      7
+
+
+
+  16
+
+AQ/T 1122一2023
+
+     表C (续)
+
+
+   煤层气地面开采区域存在煤矿矿井的,煤层
+  气企业与煤矿企业进行沟通,统筹考虑煤层|《煤层气地面开采
+   气地面开采项目方案和煤矿开采计划,共享                             [|                                                                                                sheish       43 ))
+       Ai eS VOMALTOwi CAC   int  |  第        9 条
+   开采安全和煤矿井下安全  BE                      | ><       :
+
+ TELL Leet sie             _
+gg  | ae.Pestee    gh te gi.BO Ra niin       Lea  face   ese we 第   方案限期四用                                            15 条
+                                                                                                                                                                      [
+   Nees Me?  ft      a  be be epee oe ie              |
+
+
+   we          Seesss  .               人  TeHin Yui i  N                                    \
+      ie |     oh
+  为赂业9i meg  YAR tt"人员乒供符合国家惧准或必得My标nen  1
+ Ae  人一   人             NO                            AU         ON
+      OR AHR FAY i         i                          |                   \
+Te    ee aee ee            上和| 全
+    ree eeee  20 条人 |全      Tes eT. ‘a£7 ES
+ iUe5I i BSESS
+       16 2  Wi                           A  TK RMS i THeUEAs |(煤层71                          气地面开采        y,
+    | SyMeNBADRPaERlbWi PAHe Ab AFeA1     A    | 第22安全规程(试行条             )》      J
+
+                                                                                                                                                                                                                                                 q  ake                       D
+ny  | ePriceA    Rae a 7       As Ib i   Bi Be yA     BER PRM,煤层气ceca 了                                                                        |   ff  p
+vg  | SAMERes   teSS  | 2                  |_ BP
+       第44 条  销毁,废旧爆炸物品安全销毁的管理制度“|
+  定期对从事放射性工作的人员进行个人剂 |《煤层气地面开采
+74  | 量监测和职业健康检查,建立个人剂量档案| 安全规程(试行)》
+   和职业健康监护档案                第95 条
+
+
+
+                                                                                                                     17
+
+AQ/T 1122一2023
+
+
+
+
+
+                                                  Bt   ge  D
+                (规范性)
+            煤层气地面开采企业安全现状评价报告编制提细
+
+
+
+D.1 概述
+
+
+D.1.1 安全评价对象                      . 范国&
+D.1.2 BiHAW    MEM.
+D.1.3 前期准备情况。
+D.1.4 安全评价揭依据。与嵌层气地面开采有关的国家法律 法规.标准规章.规范,技术文件和资
+料等。
+vv   bon                                                   f                                                 eanen   fe
+D. 2.2 上汰环境社会环境。at  sii 在地Ny ime aynsiane \、工程地质等自名 时境务件,周边居
+
+an                                                                                                                                                                             )                A  ee                    Nee 中i | Tp
+
+D.2.5   JAR   MOI    IF HK TS)D.2.4       #ilbsHt  PLS   Tae  .  \y  nn           :  “oswom  ber sin   \ LUOD.2.8D.2.9 主要建(构咒克物。Abi  FE            ih WZSE 2aS 2Be
+D.2.10       eats,                   |) oe
+
+D.3 危险有害因素识史与分析
+
+D.3.1 危险.有雷因素识别的方法和过程。
+D.3.2 febryBL PE VAS OP BT
+D.3.3 危险有害因素的危险性分想。
+D.3.4 危险有害因素可能导致的灾震载故类  型BY BE SL         RR HEAE UE,.主要存在场所分析。
+D.3.5 faleAARfe br        EY
+D.3.6  重大危险源辨识。
+
+
+D.4 划分评价单元和选择评价方法
+
+
+D.4.1  划分评价单元。
+
+D.4.2 选择评价方法。
+
+
+
+  18
+
+AQ/T 1122一2023
+
+
+
+D.5 定性.定量评价
+
+D.5.1 周边环境及总平面布置单元。
+D.5.2 煤层气井系统单元。
+D.5.3  排采系统单元。
+
+D.5.4 集输系统及储饶单元。
+D.5.5 处理系统单元。
+D.5.6 公用工程及辅助生启设施单元。
+D.5.7 安全管理单元。
+
+
+D.6 事故统计分板
+
+D.6.1 评价对象(或类食符层气地面开采企业) 生产事故统计分析。
+D.6.2 评价   圣象(或 将似煤层气地面开采企业) 生产事故的经过、致因因素.影响因素.防范措施。
+
+
+                                                    9
+D.7.1D7 BEBHREYBAER         »     (珊 a  i          施及建议.人
+D.7.2  BaF    HH pana
+D.7.3    FEAL A          Xp     ls Be a pe                    HHD.8 安插评价                                             i)lh
+D 8   1      pudedahy名             |     \       人上        2:80  ig jw
+D. 8.2   TEASED Hr  = 全=
+
+D. 8.4 评 答对象 债千安全
+   as       可靠运vA
+
+
+
+D.9.1  BeBe
+D.9.2  4. EF       Re         MAE YUE, Be Se AE APT GE, SE BE EAE ee EP,          BZ FeAEP
+识和管理能力考核售 烙证等。
+D.9.3 工伤保险缴纳 例证.安全对里提取及使 用情况材料。
+D.9.4 主要安全管理人现的任职 文伴员投置安全生产        管理 机梅5配备专了密全生产管理人员的文件;
+成立相关安全管理机构的文            作
+D.9.5 安全管理制度和各工种操作 对程目录。
+D.9.6 安全管理人员及特种作业人员名单:
+D.9.7 事故应急救援预案及其备案证明,应急演练工作方案及演习总结报告,灾害预防与处理计划。
+D.9.8 主要设备.设施检测检验报告。
+D.9.9 反映实际情况的图纸。包括且不限于总平面布置图( 含井位分布情况)、集输管网分布图.自动
+化控制及安全监测报警系统布置图.爆炸区域划分图.工艺流程图.压缩站平面布置图等。
+D.9.10 消防救援合同。
+
+                                                                                                                        19
+
+AQ/T 1122一2023
+
+
+
+
+
+                                                  Mt 录  E
+                          (规范性)
+           煤层气地面开采企业安全现状评价报告书封面格式
+
+
+E.1  封面布局上部
+
+ 第一行:煤层气地面开膝企业所在地 改革委托 单位名和                     AAS DIbs 可换行)。第二行:评价项
+FA PRS RARITY. 第三行有要全现状评价报告(一号 黑体急如粗) 。
+
+E.2 封面布局下       让
+
+  第一行 :安全评价单位名称( 二号宋体字加粗)。第二行:评价报告完成日期(三号 案体字加粗) 。
+
+
+
+
+
+  20
+
+AQ/T 1122一2023
+
+
+
+
+
+                                                Mt   se  F
+                          (规范性)
+                著录项格式
+
+  著录项一般分两张布置。第一张分上下两 部分,上部分为 项目名称、项目规模,下部分署名安全评
+价报告编制单位的法定代表人(以营业  执照为准).技术   负 贡RS天目负责人、报告编制完成 的日期及公
+章用印区。第二张为评价人员名符, 并手写签名。
+
+
+
+
+
+                                                                                                                        21
+
+AQ/T 1122一2023
+
+
+
+
+             参考 文 献
+
+     [1] 《特种设备作业人员监督管理办法》国家质量监督检验检疫总局令第140 号)
+     [2] 《中华人民共和国对外合作开采陆上石油资源条例》( 中华人民共和国国务院令第606 号)
+     [3] 《煤层气地面开采安全  规程(试行)》(国  全生产监督管理总局令第46 号)
+
+
+
+
+
+  22
+
+ICS 73.010
+CCS D 09      人Q
+
+中华人民共和国安全生产行业标准
+
+                                        AQ/T 2033一2023
+                                        代替AQ 2033一2011
+
+
+
+
+金属非金属地下 下山紧急避险系统
+        = 1XWS
+
+
+
+      Regulations for construction of emergency refuge system in metal and
+
+                        nonmetal underground mine
+
+
+
+
+
+2023-02-21 发布                                              2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ/T 2033一2023
+
+
+
+                     目   次
+
+
+
+
+
+3 术语和定义                                          SEE  SE SSEE OOSEOSOOSOSOOSSOOOOSSSSSOOOOOOOSOOOOOOOOOOOOOOOOONS    |
+4 建设要求                                                                        EOE  TEES ESOS   ESSES  OOOO                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           STOOOSOEOSOOSOS|
+
+
+
+
+8 维护与管理   neces ceecce cre sesceerensevenscerern sce cnscseuas sanses suesen cesses cee rarsscanesossosacsees cassssoessessrsese   A
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     I
+
+AQ/T 2033一2023
+
+
+
+              前   言
+
+
+
+  本文件按照GB/T  1.  1 一2020% 标准化工作导则  第1 部分:标准化文件的结构和起草规则》的规定
+起曹。
+  本文件代替AQ 2033 一2011( 金属非金属地下矿山紧急避险系统建设规范》,与AQ 2033一2011 相
+比, 除结构性调整和编辑性改动外,主要技术变化如下:
+     a)  增加了普通型紧急避险设施和防水紧急避险设施的概念(见3.2、3. 3);
+     b) 更 改了紧急避险系统建设内容的顺序(见4.1,2011 版的4.1)，
+     c)  增加了井下避灾路线的标识建设的相关要求(见4.4);
+     d)  删除了2011 版的4.6.4.7 和4.8;
+     e) 增加了应急预案和应急处置的相关要 求(见4.7);
+     f)  增加了矿山事故风险辨识评估内容(见5.2);
+     g) 更改了紧急避险设施的设置要 求(见5.3,2011 版的5.3);
+     h) 增加了紧急避险设施标识牌的设置要 求(见5.6);
+     i) 更改了避灾确室的技术要 求(见6,2011 WRAY 6)
+          j            )  更改了救生舱的技术要求(见7,2011 版的7);
+     k) 增加了紧急避险系统维护和管理的相关内容( 见8.1.8.2.8.3.8.5)。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会非煤矿山安全分技术委员会(SACVTC 288/SC 2)归口。
+  本文件起草单位:中煤科工集团重庆研究院有限公司.中国安全生产科学研究院.中国恩菲工程技
+术有限公司、矿治科技集团 有限公司.山东科技大学.华北科技学院、山西新思备科技股份有限公司。
+  本文件主要起草人: 朱耕凯、刘育明、.谢旭阳、付士根、司荣军.件声远、梅国栋`.史先锋、魏杰、
+褚衍玉、王者鹏、马斌、曹恒将、赵井清.赵志刚、.胡家国。
+  本文件及其所代蔡文件的历次版本发布情况为;
+ 一一2011 年首次发布为AQ 2033—2011;
+  一一本次为第一次修订。
+
+
+
+
+
+   Il
+
+AQ/T 2033一2023
+
+
+       金属非金属地下矿山紧急避险系统
+             建设规范
+
+
+
+
+ 1 范围
+
+
+ 本标准规定了金属 非金属地下矿山紧侣  De                SCY  VE tb 、安效人维护和管理要求。
+ 本文件适用于不含燃系的金属砷花必地下矿山紧急避险系统 的建设。
+
+2 规范性引用文{
+
+  下列文件 唱的内容通过文中的规范性引用而构成本文件的应用是必不可登的条铀。其中,该日期
+对应的版本通 玫于本次件。凡是不注明日期的引用文件,其最新版本(包括所约的修晚单) 适用于本
+文件。GB 14161—2008 Wil)42 ayak   网
+   GB 16423 金属非金属矿程
+
+ AEA 和二      zane A  \                    hsRn
+Hite 在矿业井下次生事故时,为和ALR AMAT BLE            刘灾人 =FRESE (“ERE2S   (1)=SRDSRG AR «A  SEGRE i BR  BL A
+3.2           人” 全> 全=
+   普通型紧急避险设施ordinar  erBEEY:Eedging:EacHEIae  在矿山列下发生典灾«PG  SOS  AITO SEDI BA CE i   EY 8 2
+FLAGEE 4E Be Pafe.HE  SE AS Dy AG. EE ea Pa  a  De le] SFP FG  AE
+
+3.3
+
+  防水紧急避险设施     ~=waterproof emergency shelter facilities
+  在矿山井下发条 示灾事故 畦,为避灾人员安全避险提供生命保障的窜闭空间多具有  安全防护、氧气
+供给,有毒有害气体 处融通信、照明等基本功能,主要包括防水避，        25 Fil (Si ACB AE AE.
+
+3.4
+    自救器”self-rescuer
+  由和人井人员随身携带.防止有毒    AAS HE aR  NG te  AS EE NGRAP HL
+
+
+4 建设要求
+
+4.1 金属非金属地下矿山应建设完善紧急避险系统,并随井下生产系统的变化及时调整。紧急避险系
+统建设的内容包括合理设置避灾路线、建设紧急避险设施.为人井人员提供自救器.科学制定应急预
+案等。
+
+                                                                                                                                                                                                    1
+
+AQ/T 2033一2023
+
+
+                         的原则。4.2 ”紧急避险应遵循“撤离优先, 避险就近*
+4.3 ”紧急避险系统应进行设计,并按照设计要求进行建设。
+4.4 金属非金属地下矿山企业应按照GB 14161—2008 的规定,做好并下避灾路线的标识,并随间下
+生产系统进行及时调整,定期检查维护避灾路线,保持其通畅。
+4.5 人金属非金属地下矿山应为人间人员配备额定防护时间不少于30 min 的自救器,并按入井总人数
+的10% 配备备用自救加。
+4.6   所有入并人员必须随身携带自救
+4.7 ”企业应根据并下生产作业密龙:做好应急预案的培训和演练续伦,确保并下作业人员熟练掌握紧
+急避险原则路线和现场应入感置措施。
+4.8 ”紧急避险系统建设竹成,经验收区艇后方可投入使用。
+
+5 ”紧急避险系统设复
+
+5.1  每个矿井保少要和 岳个独立的直达地面的安全出口,安全出口间距不小旦30 m 刻个生产水平或
+中段至少应有 顾个 便湖对入的安全出口, 并和通往地面的安全出口相通;每个采诡至 少局有两个便于行
+GB人的安全出后FOE16423 的要       F att5  Hi  sh.  Be  HN  Be RY  HE AN OR  A5.2  JAM    a iF求。 9                                                                                            |     i‖      i
+KBE               i     aii  sic) Aaa,  Yell  Fe  8
+iy  BAIEFFE        9 seBShE  AlPir te HeTel Deeos ie 9 ceRar A  2A  Pt gEpakDCB. IE AaBPR 1PR
+Eck
+FREDPEs  seas ee   ies A   Wee A   UL   5 PL CSE  AN RW A  2  LEE BE PED  I EZ       SL la)紧急导险设施宜 ia
+5.4  SAR RE Bb no BE ES a) &  i  fee ie 数不大于100 A.     = = =
+ee上,前后20 asee|   ee a .sm
+5.6  SEARO   AT AP AEDIT  Be 4% 28   Mi AA   EPR   BER  cL    of     i    a  SRE se a 3
+oaaS,he
+5.7   (ESE Fah PRS GB RABE HUA A. Ch EAE  BH” YO a
+5.8  WU IER  FE PRAY Be, UE AK HE FE  SU ATI  GEE  EA AEE  Ae     A   ee  es  HE
+fy OLAS1 RA  Re He                                 a  yA RAPER TEBE A GRBAC Hd O12 UO    8 AP
+
+
+6 MRMRRRER
+
+6.1   Fi  RIC  EAR BER
+ 85  ASAE   2.0 ms ELAS                     AONE     JH TT
+ ni A  AR PE OB  EB AE
+  一进出口应至少有一道防火门,防火门应向外开启，
+  一应有与矿调度室直通的电话;
+                                                       8 h  一“应有持续时间不少于   的应急照明;
+  一应有上额定人数生存不低于8  h 所需要的应急食品和饮用水;
+
+  2
+
+AQ/T 2033一2023
+
+
+                     箱. 工具  一一应有急救     箱.人体排涝物收集处理装置等设施设备，
+  一一应有使用操作说明。
+6.2  Bi AK HEC  fied 8 BEAN BER
+  一一净高应不低于2.                                        0 m, 每人应有不低于1.     0 m? 的有效使用面积;
+                                        2  一一具备  个安全出口，
+  一一应有不少于额定人数休息的坐到
+  一一进出口应至少有一道防水门,护        下   阿的设态水  天主夯应在矿山设计中总体考虑，;
+  一一应具备对有毒有害 气做旺挝理能力,室内环境参数应满足多员生存要求;
+  一一应有可供括定人郑癸用时间不全    条天有唤志的瓶装氧针和满足额定人数使用的呼吸
+    单及将氧气    瓶            与际吸单相饮重沿墙歼设的供氧管道
+  一一应有CO.CG 伟0O,.温庆生度和空气压力的监测仪器,相关栓 册数据能守地面监控室显示;
+一    一应有控制靖室内空任太力、温度的措施;
+一    一应有与萌凋度室牙巴的电话;
+                                                                                               肝              h  一一应有勿定使用 间不少于72  的备用电源;
+ ni EDIE   18AMER 72.  h 所需要的食品和人饮用水;
+
+
+ nil           2 i  Bed aR el
+“TT AN Qa7.1  eI                                 ae    ,   N   HN,                                                                                                                                                                                                            i eH WE2  AE Serre 应不处于每人
+      Le, ee)   Ne) a                                    a   a   See 8   "  mum A EAS bathe Zs 全
+ ee  eee WO  ua a ce
+
+7.2  BRAKBCE AG HY Bs  a AP
+  jiEL Sse WE NDRAARINF 1. 2mPERSSEF CD HEC
+     AF NORE PELY ARE 8 28 TAIL AR INE AGA, 8m    5
+3  RE BT RaA                                                  I
+  JAF CO, Oe.»          RE   SHE IE 125 CE 7 1 HEBEL  I AT BMPR
+ JA              ELIE  TAD  >  >                                                          72g eS
+ Ni         LE       AIRE:   72 hPL   FHTKs
+Fi        TB EA SE       SRT]     AS (EG                        7  FH 2        sk J]FF
+             Fal BAG UL SP  SEAT a a I A  PLL
+                                                          和     PETE:  一一应有压缩空气,并保证压气管中最
+ V8  IAAT TAIT   SE ER BE
+ 1A ABD PHBE OB   EE
+               LIFE CI  一一应有不少于2
+  一一在高温矿井,救生舱内应有降温措施;
+  一一能内具有动力供应系统。
+                                                                                                                                  3
+
+AQ/T 2033一2023
+
+
+8 维护与管理
+
+8.1  井下避灾路线图应结合事故类型根据矿井生产情况的变化及时进行修订。
+8.2 人金属非金属地下矿山应定期对紧急避险系统进行巡视和检查,发 现问题及时处理, 并将结果记录
+存档。
+8.3 自救器应定期检查和维护,确保能王绢使用。
+8.4 避灾硒室和救生舱配备 的会喇和急救药品,应保证在保存期或有效期内。
+8.5 避灾硒室应保持常 开状态,确保灾变虹                                   MT PLRRA
+8.6   ee aA    ie  Jem HF Way ie Rb A    Hg      HE FT A a  Bor TC it (HEF   aTO Pail A: SE DCH  PE UI       aR
+位入井人员均能正确  使用紧急避险设施和选择正确的避灾线路逃生。
+8.7 图纸.技术资料应归档   保存。
+
+
+
+
+
+  4
+
+ICS 73.010
+CCS D 09      人Q
+
+中华人民共和国安全生产行业标准
+
+                                        AQ/T 2034一2023
+                                        代替AQ 2034—2011
+
+
+
+
+金属非金属地下丰山压风自救系统
+        = 1XWS
+
+
+
+      Regulations for the construction of compressed-air self-help system in
+
+                     metal and nonmetal underground mine
+
+
+
+
+
+2023-02-21 发布                                              2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ/T 2034一2023
+
+
+
+=   次
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                       |
+
+AQ/T 2034一2023
+
+
+
+              前   言
+
+
+
+  本文件按照GB/T  1.  1 一2020标准化工作导则  第1 部分:标准化文件的结构和起草规则》的规定
+起曹。
+  本文件代替AQ 2034 一2011《金属非金属地下矿山压风自救系统建设规范》,与AQ 2034一2011 相
+比, 除结构调整和编辑性改动外,主要技术变化如下:
+     a)  更改了相关描述,将“三通及阀门?统一修改 为“供气阀门“ 见38. 14. 8.4. 9.4. 10,4. 11,4. 12,
+        5.2,2011 年版的3.1.4.6.4.7、4.8、4.10.5.2);
+     b)  增加了空气压缩机站设备的相关要求(见4.4)，
+     c) 增加了空气压缩机站储气饶的相关要 求(见4.5)，
+     d) 增加了对管材的防腐蚀要 求(见4.6)，
+     e)  更改了生产中段和分段压风管道上供气阀门的间距(见4.8,2011 年版  的4.6);
+     f) 更改了独头掘进埠道压风管道上供气 阀门的间距( 见4.9,2011  年版的4.7) ,增加了独头掘进
+     埠道压风管道上布置的压风自救装置的相关技术要求(见4.9);
+     g)  删除了压风自救系统的配套设备相关要求(见2011 年版的4.12);
+     h)  增加了压风自救系统管道颜色的要求(见4.  14)  。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会非煤矿山安全分技术委员会(SACVTC 288/SC 2) 归口。
+  本文件起草单位:中煤科工集团重庆研究院有限公司.中国安全生产科学研究院.山东科技大学     . 华
+北科技学院.山西 新思备科技股份 有限公司。
+  本文件主要起草人  BP  ARE RAL   EAR ECE 、赵井清、王者鹏、草恒将、马斌.赵志刚、
+FA Ta) SE HE
+  本文件及其所代替文件的历次版本发 布情况为:
+ 一一2011 年首次发布为AQ 2034—2011;
+  一一本次为第一次修订。
+
+
+
+
+
+   Il
+
+AQ/T 2034一2023
+
+
+       金属非金属地下矿山压风自救系统
+             建设规范
+
+
+
+ 1 范围
+
+  本文件规定了金属非金属 地下矿山  压忆   系统建9    设计  、安装、纺 和护和管理的技术要求。
+ 本文件适用于不含燃系的金属非共属地下矿山压风自救系统 的建设。
+
+2 规范性引用文1
+
+  下列文件 嘲的内容通过文中的规范性引用而构成本文件必不可少的条款蚂其中,稚日期的引用文
+件, 仅该日期对应的版永适用于本文件;不注日期的引用文件,其最新版本 (包括研有的站改单)适用于
+Ct                                  yf
+                                                                                                                        ce                      ff
+   GB  7231     TAP   IES EAS osAll C8 .识别符号和安使慰                                                                                   |
+ere   Vie
+  压 风自救系统com      ed-ai      -hel    em
+    EWU      Be He  EAE ES ,为    供    流        Vel ea     Ma INR ae  et 8  WRI at  7k  3  BS
+3.2     = = =
+   EER A #38A \compressed-a      f-h    pment— 4—
+    2286(EB APA,  ,通过防护   ooodeee  ee ae oo
+过滤FPEY AE
+
+3.3
+ 油水分离器oil  water    separator
+
+
+
+4 建设要求
+
+4.1  金属非金属地下矿山应和禄据 安全避险的 实际需要”建设完善压风 竹救系统,压风自救系统可以与
+
+
+
+
+
+                                                       于4.2 压风自救系统应进行设计,并按照设计要3二                                                        得建?入<
+4.3 压风自救系统的空气压缩机应安装在地面,并能在10 min 内启动。空气压缩机安装在地面难以
+保证对井下作业地点有效供风时,安装在井下。安全设施设计中应明确井下安装空气压缩机厅室位置，
+并与矿井通风系统和安全出口统筹规划设计。
+4.4  空气压缩机站设备应符合下列规定，
+  一一应设有压力表和安全了阀;
+
+                                                                                                                                                                                                    1
+
+AQ/T 2034一2023
+
+  一一压力表和安全间应定期校准;
+  一一安全交和压力调节器应动作可靠, 安全闪动作压力应不超过额定压力的1. 1 Ps
+  一一应使用闪点不低于215 °C RPL
+  一一使用油润滑的空气压缩机应装设断油保护装置或断油信号显示装置;
+
+
+
+
+                                                                                                                                         。  一一水冷式空气压缩机应装设断水保护装置或断水信号显示装置
+4.5 空气压缩机站的储气负应符合下列规定，
+  一一储气锥上应装有动作可    靠  的安舍     阿  刹避丰   出:                            填   逢   答查孔，
+  一一应定期清除风包内的油  大有
+  一一新安装或检修ee fet SCA 1  PG后的锯气饶,应用iA FE 1 ESPbk EEEERIESEH       BORDERS;    J I  2S EL
+        fics CPF PRATAY  1. 25      1.4  Fs
+ 3s  LS 1  HE eB I
+4.6 FESPA AQF  9  OR A  SA  LAr Td  9 BELIOR  S  R  R
+4.7    FR SAVES EME 1, ESP      AEL  « H  E A FS RA RE I  LPR HSA
+等主要地点。
+
+4.9 独头据进埠道SALE Tat  Ap 于0                               Ive Be se — 2  ABE   CB).                 TSS    0G A EEA
+eeecoop.Cat eeeeen  er erasers  Can  perines4.10                                                                                                     A
+4.11 iFRPRUPEELMEBE AeA   ae       SAMin   apa,UPieA eb       、消音蚌过滤装置
+FALLll BS) AAU  Bl A  7 DQ. 1  SY 应不小于0. 3m? /min, 4 2EMRFA                                                                                    ASK      70 dB(A).
+4.12FRU ELBCRBE AE Re 2H     1   GE RTARRSP  ic A  EF BATT1h  FF 3K
+灵活。      = BZ BZ
+4.13    EARLiap iesexeLR Raa \= Zs Ee
+4.14    FED RR         SerieAGB BE Me—— ——
+4.15   FEUER RICE TEE
+
+5 维护与管理
+
+
+5.1 人金属     非金属好下矿山姜指定人员负责压风自救系统的日常检查与维拉江作。
+5.2 人金属     非金属地富矿山应给制压风自救系统布置图,并根据井下实卫生况的慌屁及时更新。布置图
+
+
+
+
+                                                                   .应标明压风自救装置  枢气阀门交 昱置,以及压风管道的走向等。
+5.3  人金属非金属地下矿因应定期对7有 网自救系统进行巡视各悔荐,发现故际及时处理。
+5.4   人金属非金属地下矿山应大闪足够的备件*短柠居风四救系统正党作用.
+5.5                                                                             印             碍   金属非金属地下矿山应根据做站惠故灾害特点,将压风  芋统的使用纳入相应事故应急预案
+中,并对入井人员进行压风自救系统使用的       和柠 旦区关并人员都能正确使用。
+5.6，   相关图纸.技术资料应归档保存。
+
+
+
+
+
+  2
+
+ICS 73.010
+CCS D 09              f Q
+
+中华人民共和国安全生产行业标准
+
+                                        AQ/T 2035一2023
+
+                                        代替AQ 2035—2011
+
+
+
+
+金属非金属地下丰山供水施救系统
+        i 12 ASE
+
+
+
+ Regulations for the construction of water supply and rescue system in metal and
+
+                        nonmetal underground mine
+
+
+
+
+
+2023-02-21 发布                                             2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ/T 2035一2023
+
+
+
+=   次
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                       |
+
+AQ/T 2035一2023
+
+
+
+              前   言
+
+
+
+  本文件按照GB/T  1.  1 一2020% 标准化工作导则  第1 部分:标准化文件的结构和起草规则》的规定
+起曹。
+  本文件代替AQ 2035 一2011《金属非金属地下矿山供水施救系统建设规范》,与AQ 2035一2011 相
+比, 除结构调整和编辑性改动外,主要技术变化如下:
+     a)  更改了相关描述,将三通及阀门统一修改为供水阀门(见3.1.3. 2.4. 8.4.9.4. 10,4. 12、5. 2，
+         2011 版的3.1.3.2.4.7、4.8、4.9、4.11.5.2);
+     b)  增加了用水地点管道出水压力的要求(见4. 3)   ;
+     c)  增加了对施救水源的具体卫生要求(见4. 4)
+     d) 增加了辅助水池的相关要 求(见4.5);
+     e)  增加了对管材的防腐蚀要求(见4.6);
+     f) 更改了生产中段和分段供水管道上供水阀门的间距( 见4.8,2011 版的4.7);
+     g) 更改 了独头掘进埠道向外供水管道上安设供水阀门 的间距( 见4.9,2011 版的4.8);
+     h)  删除了矿用产品安全标志的相关内容(见2011 版的4.12);
+     i) 增加了供水管道颜色的要 求(见4.13)。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会非煤矿山安全分技术委员会(SACVTC 288 SC 2) 归口。
+  本文件起草单位:中煤科工集团重庆研究院有限公司.中国安全生产科学研究院.山东科技大学     . 华
+北科技学院.山西 新思备科技股份 有限公司。
+  本文件主要起草人BORE ARAL                 . 件声远、付士 根.史先锋、草恒将. 赵井清、王者鹏 a
+庆国礼、李振涛。
+  本文件及其所代替文件的历次版本发 布情况为:
+ 一一2011 年首次发布为AQ 2035—2011;
+  一一本次为第一次修订。
+
+
+
+
+
+   Il
+
+AQ/T 2035一2023
+
+
+       金属非金属地下矿山供水施救系统
+             建设规范
+
+
+
+ 1 范围
+
+
+  本文件规定了金属非金 属地下矿山供汐施  歌系统|的于役 设计、安装 人维护和管理要求。
+ 本文件适用于不含烯系的金属非众属地下矿山供水施救系统 的建设。
+
+2 规范性引用文1
+
+  下列文件 嘲的内容通过文中的规范性引用而构成本文件必不可少的条款蝇其中,稚日期的引用文
+件, 仅该日期对应的版永适用于本文件;不注日期的引用文件,其最新版本 (包括研有的站改单)适用于
+本文件。GB 5749—2022)  生活饮用水笠生标A  网
+   GB 7231 工ial a   \识      全
+  FAIA hh
+3.1     zane A \                  hs    Hkihe M HE    suppling-water         resene      system)))|/))\))))\|)))!))!)))))!)
+  CE Uy BeHE TRAaS RRR SE  AE TF IEA       « CATR LBP: PE 7k “OE   EIT
+3.2      = 2S =
+   生产供水系统电suppling-wat     tem for produce! <
+3.3 在矿山是常生 观时,为井下作，pp一a  a Bek TT
+
+  生活饮用          drinking  water
+    AEA ATI                      AR 7K                   FAB   HE FL 2K
+
+3.4
+   静压供水hydrostatic           pressure suppling-water
+     AN FA  7k Ua At5   FF         kc os PAN A SAS 22 Ta SEB BE  EZ
+
+3.5
+
+ 动压供水”suppling-wate    tem by pump
+  利用水泵向井下用水点供水。
+
+4  建设要求
+
+4.1  金属非金属地下矿山应根据安全避险的实际需要,建设完善供水施救系统。
+4.2 供水施救系统应进行设计,并按照设计要求进行建设。
+4.3 供水施救系统应优先采用静压供水                , 当不具备条件时,采用动压供水,用水地点管道出口水压应不
+
+                                                                                                                                                                                                    1
+
+AQ/T 2035一2023
+
+
+小于0.1 MPa。
+4.4 供水施救系统可以与生产供水系统共用, 施救时水源应满足GB 5749一2022 中4. 2 的要求(放射
+性指标除外) 。
+4.5                                                                     容   生产用水不符合生活饮用水要求时,供水施救系统中还应建设辅助水池用于储备生活饮用水,
+量  应不小于20 ms。辅助水池应采取封闭保护措施,防止异物污染,每年应对辅助水池进行一次全面清
+BE .消毒,并对水质进行检验。
+4.6 供水施救系统管道应采用钢管材料碱绽 苍同罕  有肖儿     的       p 众材料,并采取防腐蚀措施。
+4.7 ”供水     管道敷设应牢固平直,饼疆伸到井下采掘作业场所、紧筷荔险设施.爆破时撤离人员集中地点
+等主要地点。
+4.8 各主要生产中段舟分段进            BL ng ae ok ae  be eB  Blak WT.博肌和分段间隔应不大于
+
+200 m。
+
+4.9                                   m   独头掘进埠 道不掘进其面不大于100  处的供水管道上应安设 全组供水圈门,相邻两组供水
+阀门  安设间距应共大于         200m.
+4.10 “爆破时搬离人员需中地点的供水管道上应安设一组供水阀门。
+4.11   供水管第应接J 和急避险设施内,并安设癌门及过滤装置, 水基和水压应 FEBULABA REI
+4.12ad i rf
+4.13  AMRIT(ERI 2EE    2  IEAA  A  0 11JF4.14   BeRB AELBs81 |)
+ 供“Tet  an ia 使cote    VY
+
+5.   1  VAL     Nh         He TY
+5.21cATBIM ae Fe MBB  Aa A  SRA IAS SUSE 9    Ae BatSE. 布置图5.3      非金属    OLBe iA) FT
+5.4 ”人金属 ]FPR 7SeA
+5.5  Jal人金属 MS看金属    1  HA  SO A SEE
+HE EEASEA BAEK地6AGR  ZR  296FE1 PE eoPE BIEAED   Ob FETE0H RJD IE [Se0ecee
+5.6  HSE PARE AR BERL NZIS BYE AE
+
+
+
+
+
+  2
+
+ICS  73. 100. 99
+CCS D 09              f Q
+
+中华人民共和国安全生产行业标准
+
+
+                                        AQ/T 2080—2023
+
+
+
+
+
+金属非金属地下矿山在用人员定位系统
+            Ze > fey Hl fe Sr  AW Se
+
+
+  Safety inspection-testing specification of the system for the positioning of the
+
+               personnel in metal and nonmetal underground mine
+
+
+
+
+
+2023-02-21 发布                                              2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ/T 2080一2023
+
+
+
+                     目   次
+
+
+前言                                                OEE ESO OSSESSSSSSOOSOOSOOOSOOOOOOOOOOOOOSSSSOOSOOSOOOOOOOOOOOOOOOOOOOO||
+1  薄半         EESESSESSESSESSECOST OOOO SSSSSSSSSOSSONSSOSOOTOOT SOOO  SOSOSSSOOSSOSSONSSNNS
+2 规范性引用文件ESEESEESEOSOEOSES OOO OOSTSSOOSSOSOSOOOOOOOOOOOOOOOSOOSOOS
+3 术语和定义  ceecee eee cee cece  eee cee cee cee eee ceecee eee eee ceeene cesses eas eeseeeaseenseeessecsseeseeessseeseesseeeseeeseee]
+4 检验基本条件        SESESEESSOSSE SESSESS ES TOSS SSSSOSSOSSOOSOOOOOTOOTOOSOO
+
+
+
+6 检验方法
+7 “检验规则6
+
+8 判定规则6
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     I
+
+AQ/T 2080一2023
+
+
+
+              前   言
+
+
+
+  本文件按照GB/T  1. 1 一2020% 标准化工作导则  第1 部分:标准化文件的结构和起草规则》的规定
+
+  请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会非煤矿山安全分技术委员会(SACVTC 288/SC 2) 归口。
+  本文件起草单位:中检集团公信安全科技有限公司.中国安全生产科学研究院、.中国矿业大学.齐鲁
+工业大学.招金矿业股份有限公司.中矿检测(辽宁) 有限公司.江西省应急管理科学研究院。
+  本文件主要起草人:张盛 敏.宋宪旺、付海军. 田军. 陈玉东、\ 高金成.张明. 于东升.李替、李国、
+
+
+
+
+
+   Il
+
+AQ/T 2080一2023
+
+
+      金属非金属地下矿山在用人员定位系统
+           安全检测检验规范
+
+
+
+
+ 1 范围
+
+  本文件规定了金属非金属型下矿山在用  本是人条 闹安全检测检欢的基本条件、检验项目及技术
+要求.检验方法、检验规则 曲判定规见
+ 本文件适用于金属非金属地兵人矿山在用人员定位系统(以下简称 条统) 的安会检测检验。
+
+
+2 MISES  see
+
+     TB BAN SC RARE9s  TL  ek  UC HY LE  FD TT At AS SC  ST > By                                   RU PN  A  | FH 3c
+(PF    5 ASL     FL SO 9BAS  FP AS              A  hia SIRGAS C00,   PURGE  19 Ae 3 FL本文人 人
+   AQ 2082—2041    4:JAF  ‘    iii aii
+©“BALA    A  \                                          | Ay |hey|;        i asSFa  AS     i                 i‘    识别话identification  AN和
+  由下四人员随身携带、保售 有约定       的卡  =
+
+            aS OE OE3.2 [KW LAQ 2082—2011.3.  |  —ae   aa   Tite+%ABAe AEF  Ui)    OS iheHGabsenteesie Hk REvfAEA
+     [KE Was      AQY2032—2011,3.6]
+
+3.3
+
+  BAK  keparea
+    4 HF  HY BE AL RIB  HE HE ERE   DG SE BE Sp  AEE EF RRS PE               EGE SEME  DX SR,
+ [来源:AQ 2032—2011.3.8
+3.4
+   限制区域forbidden area
+   FUE RAS KERB IE A AE A  aa,
+
+
+4 检验基本条件
+
+4.1 受检的系统应有产品合格证、.矿用产品安全标志证书。
+4.2 受检的系统及组成设备应与矿用产品安全标志证书相符。
+4.3 检验用仪器仪表应经检定或校准,准确度应符合第6 章的规定。
+
+                                                                                                                                                                                                    1
+
+AQ/T 2080一2023
+
+
+5 检验项目及技术要求
+
+5.1 环境条件
+
+5.1.1 地面机房及值班室照度应不低于200 Ix,
+5.1.2 井下设备安装环境应不存在爆炸危险
+
+5.2 主要功能
+
+5.2.1 系统应具有下列监  能,并能   所             作    :
+     a) HBRA BL  / ARAL Al,      HE ATX ay Al     / A BRS il]          Paley   Al
+     b) HEABhan HagTALE   SA  ET HE ds
+     c) WAZe AYP  rr aE Ail] BX  Sak A ERIS
+     d) 识别    TEIKA
+5.2.2 ABAPF Fa   He . IF EE HY TF   :
+     a)  BSP    REA   A BO HY A
+     b)    PBA  ACR      A Be   2X Sa
+     c)        BRE AY   /A Bi be re      所
+     d)    TESTA BE ela
+5.2.3a) 系统应存/AFF                      p ZlPUA eo  fe ae fF:                                s   ol)    i                                    )    )
+     c)      HB/ABR     1  BRI         |   \            NCO,     d)   GEA} 识别区|e i    \,                                       , ooo Alec Nor A
+     g)f)   RMRTres SOEs8 ASRMAE &, ==                                   IR eT ab rE
+5.2.4   3                                                 ae       )(\/"      Ss  a=     RAPEVERT FH  A i)      TPREGEHS   a=  Fs
+
+     b) HERAify FI
+     c)  Fes Sher ify  ;
+     d) 按识别区查询;
+     e) 按超时报警查询;
+     f) 按限制区域报警查放
+     g) 按工作异 常报警查询;
+
+     h)  按人员分类查询有
+     i) 按部门查询;
+         j        ) 按工种查询等。
+5.2.5 系统应能显示下列内容, 并能正常工作:
+     a)  汉字显示;
+     b) 列表显示,显示下井人员总数及人员信息.重点区域人员总数及人员信息、超时报警人员总数
+    及人员信息、限制区域报警人员总数及人员信息、工作异常报警人员总数及人员信息;
+     c) 显示巷道布置模拟图.人员位置及姓名、超时报警.进入限制区域报 警、特种作业人员工作异
+     常报警;
+
+  2
+
+AQ/T 2080一2023
+
+
+     d) ABATE            DD
+     e)  ABLSE RRS    ti EL. LHR SPH  EWE) PERRY Be MDL EAI IRS
+     f)  漫游分页.总图加局部放大。
+5.2.6 系统应能打印下井人员总数及人员信息.重点区域人员总数及人员信息、超时报警人员总数及
+人员信息、限制区域报警人员总数及人员信息、工作异常报警人员总数及人员信息、领导干部每月下井
+总数及时间统计等。
+5.2.7    系统应能实现下列人机对话功他
+     a) “参数修改.功能调用aa Hs
+     b)  操作权限管理;
+
+     c) 对参数设置   等           应硬用密码操惧.并具有操作记录，
+     d) 在任何显示模式下,均丰百接进入所选的列表显示、模拟图 各示、打5 生参数设置、页面编辑、
+   if)               ak.
+
+5.2.8 RIUM                                  AP i  MMe fae I AL a eH  RY  HR MRS OF  ek SE   RC   TY  AR  Hc BRE
+5.2.9 系统主业应具有芭机切换功能。
+5.2.10 系统认具有网络接口,能上传监测数据等信息。
+
+
+     a) FAL                                                                                                                                                   |a   iw) EL   AGN     d)c)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |                      \     数据备份RMA:5.2.12 蒜统      。                 !              my
+Wy ELSA     67         EAC        a8 aRAN Ryspe LHP分站识别范围
+站发出求助信号    应“oa   功能    aa   ollie a或5.2.13    FR 86sAG|     By  ik mea     历 "beEe Wi VA  Ae ZU  2a RBSh)  功能。
+5.2.14  Bhi ie Aa Baie 48           «BBE   HAT EMT. HY  HE EARN  SS          AEN 2a 3BSEAFF TE
+党
+                    —sT 上 天一  时,上人于:中心昌.     | 2 = BZ
+5.3.1 识别  事与分站之间的无线传         二 和
+5.3.2  SETA   (YZ) BCH .配备的识别卡数量应不超过系统最大监控容量。
+5.3.3                                  s。    系统巡稳周期应这大于20
+5.3.4      RACEAMAIA IAT AP BER
+     a) HEA BARA SEES      HH / A  BEE AS BX So  abt al   HE / A BR dB  Sa  EAP)          BX Soe   a)   RL
+   THEE                   EWESSPU LE'S  EWS UR 9S Tf  JOT PE gE A  ESE LR FE   1 SELLE
+     b) 分站存储数据时介必不少于3
+5.3.5    调出整幅画面的响应瑚间应不大于OSs
+5.3.6 从工作主机故障到备用主   视  和      愉  正常工作的时间应不           夫     min.
+5.3.7  Ce  HEL PO  035 eb Ji.  foe FAD  FE (RE  A   EY   TH] AS 2  h。
+5.4 设备配置与安装
+
+5.4.1  各人员出/人井口.重点区域出/和人口、限制区域.井下主要行人交叉口. 工作面.工作面超过
+1 km中部等地点应设置分站,分站与传输接口 之间的线缆最长距离应不大于10 km ,并能满足监测携卡
+人员出/人井` 出/人重点区域. 出/和人限制区域的要求。
+
+                                                                                                                                  3
+
+AQ/T 2080一2023
+5.4.2 ”识别卡应专人专用,并配备不少于经常下井人员总数10%的备用卡。
+5.4.3 ”调度室应设置显示设备,显示并下人员位置等信息。
+5.4.4 各人员出入井口应设置检测识别卡工作是否正常和唯一性的装置。
+5.4.5 分站应设置在便于读卡、观察.调试.检验, 旦围岩稳定、支护良好、无淋水.无杂物,不容易受到
+损害的位置。
+5.4.6 中心站应设有备用电源。
+5.4.7 中心站设备应有可靠的接地装旺 囊中方再区首。
+5.4.8 AAA)ASE  dene  Ae be
+5.4.9 fC ik ACRE BE Wir  WO  Fo 2  hz 4                     is
+5.4.10 Ptene  felt A ae  HLaA.
+5.5 维护和管理
+5.5.1 应指定人作负责腹 弘的日常检查与维护工作,制定人员岗位责任制嘲每天验系统进行巡检。
+
+
+
+
+
+                                                                                                  。5.5.2 识别卡必放及信短变更应由专人负责管理
+5.5.3 中心站应24 WATBE.
+5.5.4a)  irate设备、仪表LAKWKaR合账;                                                                                                                                                                       | nn    Ny
+     b)                            te    HCBRR ICSE  AM     c)   BBS         |     d)   fining:  a    |AAA间           Thowrs eee  Geazeh               |               N5.5.5  ee       bea                                                                    |       MAT WILE A   Sh He Cyto? PA   Ra Rae AA         tai 1 ya Ha,WHF0
+Peat eee Aiea = = Zz
+5.5.6         ”应       等     3 4 At  Siri  BOOM, SPIE eae) «6 (RE  RAE BAT VE
+5.5.7   eim   deteGone      ©WentNd =.                             2                          Ken Nf SS jCME «5, A RC aa
+AT MET  PEIEA BBA  )Sse
+6 ”检验方法
+
+6.1 环境条件
+6.1.1照度,随机FEUD取37+wi ERE ASIRIRAE:aR  5 RO(FPPaR欠的各 度计测试机房、值班室距墙面1.  00          ma 生地而875 m水平工作面上的
+6.1.2 PEAEMIAIEE A  TANS   Dak 3    Oablads2e op es     oe HL ES
+
+6.2 主要功能
+6.2.1  监测功能
+  指定携卡人员按下列方式模拟各种状态,查看系统监测功能是否正常，
+     a) 出入 井`出和重点区域及限制区 域,查看系统及分站是否能正确识别卡号及记录出人时刻;
+     b)  携卡人员进入巷道分支区域,查看系统及分站是否能正确识别位置的方向性;
+     c)  乘坐电机车等运输工具,查看系统及分站是否能对人员位置进行识别;
+
+  4
+
+AQ/T 2080—2023
+
+     d)   1/4 最大并发数量的识别卡同时从前、后\ 左、右不同方向进出识别区,查看系统是否能正
+    确识别卡号.进出方向及时刻;
+     e)  佩戴他人识别卡测试是否具有唯一性检测功能。
+
+6.2.2 报警功能
+
+  修改系统中报警限 值,指定人员模拟各种状态,查看系统是否进行声光报警。
+
+6.2.3 存储查询及显示功能
+
+ 随机调取近3 个月3 期的下 列在储阁蔚。  有本动0据的完整性答查系统存储查询及显示功
+能是否正常:
+     a) 出/人井时多
+     b) 出/人重师区域时多
+     c)  tH/ABR ml DX SRAZ!  s
+     d) 人员 售息.运动轨迹和定位距离;
+     e)  FSH (a.
+6.2.4  #7  Esha                fil‘ iN管理 同报表        EVA ASEASEGD, 2.6AEM AZ. 操作,条本和络条天网人员
+
+
+                                                  ps
+          hes    aml 中
+
+     by     c)   esieH  HE  Ax   DUH PBR-AEAILAeTSB  EA IAS 1 BIER                                                 A
+     功能，    =  225 2     Bat 6S ANB 1 2 HE “ BR   AUEA W  Me  Bae ZA  295: Ra  ALB
+     d)  ABAAR   Bh RASBELE  . Ue IOIA  2e Gb  Fis EAA A. ASSEN. SG   OTe i HEE A       pak.     WO UE Se
+             ee     ee6.2.6      LEMEA,       \ SSSaS SE OE    自诊断功能          十 =二=
+
+  按下列方式检查 系统诊断功能是否正常:
+     a) 模拟分站、传输欧口故障, 查看报警 和记录信息;
+     b) 上断开分站通信3 min 后恢复,查看分站数据存储及上传状态。
+
+6.2.7 双机切换功能
+
+
+
+6.2.8  网络上传功能
+
+  系统接人网络后,验证系统能否上传监    测数 和握对依旧
+     a) 查看是否具有网络接口,且接口配置文件中是否配置监管部门  的IP A FTP地址;
+     b)  通过网络WEB 端远程查询监测数据,验证网络上传功能是否正常。
+
+6.2.9 自监视.容错、实时多任务.数据备份功能
+
+  通过以下模拟操作方式,检查系统软件功能:
+
+                                                                                                                                  5
+
+AQ/T 2080一2023
+
+     a) “打开设备状态显示界面,查看软件中设备运行状态,验证系统是否具备自监视功能;
+     b)  通过连续5             次按下SHIFT 键启动粘滞键`人为断开打印机与主机的连接电缆等方式,检查整
+    个系统软件的运行是否受到影响,验证系统是否具备容错功能;
+     c) 连续打印日报表频繁操作键盘查询历史记录,反复操作结束后查询存盘记录是否有信息丢
+    失现象,验证系统是否具备实时多任务功能;
+     d) 调取系统存储数据,查看系统监测数据是否备份,验证系统是否具备备份功能。
+
+6.2.10  其他功能
+
+
+  其他功能采用目测法检    骤  ”
+
+6.3 ”技术指标
+6.3.1  以分站为由红,确定三  区域,随机选取不少于5 个识别卡,置考区域外 虽看识别状态,验证
+识别卡与分站间胸无线传输距离是否符合要求。
+6.3.2 检查系综设备台晤,确定分站及识别卡数量。
+6.3.3 用分关力不小皇0. 1 s 的电子秒表测量,在组成测试系统的3 个独立调别区域和同时通过1/3
+6.3.4最大并发 数哟识别卡钱开始计时,待Ua  A eG  8K6.3.5   SMUSCHE AME if   Kot mi  要
+ne  JIBS  NF 0.1    4 228SND AA  eg   Se? Geet Sen      ei     wont Al)   KK
+6.3.6  横拟主  Bc  Larnan  gncnbie.        /  不小用s   FY          HAG Rb  Se ilEA A i bis IF A El ALIE  VE AY Bet
+6.3.7  统使             志疝 秘起测量系统四党WU 作的时加是否达到2 h。
+     用pene  不小        1 s的:las  机NAAR}
+
+                                                                                                                                            )    天一  天一一
+6.5 维护和管理      \ = 全全  查阅资料,查看 融场。  ee
+7 “检验规则
+
+7.1 正常运行的  应每 少检验一次。
+7.2 ARAVRILRet  ir TREee
+     a) PRORWAS
+     b) 系统升级改造后
+
+
+     d) 其他需要检测检验的情况
+
+8 判定规则
+
+8.1  将所有检验项目分为A类.B 类和C 类,分类见表1。
+8.2  表1 中和类项目有1 项及以上不合格即判定系统不合格;了类项目有2 项及以上不合格即判定系
+统不合格;C 类项目有4 项及以上不合格即判定系统不合格;也类项目有1 项目C 类项目有2 项及以上
+
+  6
+
+AQ/T 2080—2023
+
+不合格即判定系统不合格。
+
+                      表1 检验项目及分类表
+
+
+           1    环境条件eeEe
+ SR
+ aa和^
+               posetee|Qe<> See
+       2    Oeeeet,ENNWO,
+            庄要功能 Pu)
+                       2a           e   a a a
+                  | ha  DQ4% CmGa,haeFT
+  人人一人    |
+                                                                                                                Hh,                                 “h,         :oS|
+
+
+ eeA Ae
+  eeeee AY Ae
+      ateeeee) Ae) A         [sa  a A a  ee       Se aeaeAAA
+       samme |MA
+   neee
+     ce ee
+     ee ee
+ ee
+
+
+
+
+
+                                                                                                                                  7
+
+AQ/T 2080一2023
+
+          #1(续)
+
+
+            检验项目         技术要求      试验方法  项
+      OE                    目类别
+
+  EeeSS   ———
+
+     mm Ne
+         Pos Qe
+    or  Qe
+
+
+
+
+
+  8
+
+ICS  53. 100. 10
+ccs  J  81                             fi Q
+
+中华人民共和国安全生产行业标准
+
+                                        AQ/T 2081一2023
+
+
+
+
+ 金属非金属矿山在用市式输送机
+     安全检测检验规范
+
+
+
+       Safety inspection-testing specification of belt conveyor for metal and
+
+                              nonmetal mines
+
+
+
+
+
+2023-02-21 发布                                              2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ/T 2081一2023
+
+
+
+                     目   次
+
+
+前言                                           ECCESORSOOSEO CORSO OSOSOOOSOOSOSSOOOOOOOSOOOSOOOOOOOOOOOOOOOOOOOOOOOSOO   |
+
+
+
+3 术语和定义                                          SEE  SE SSEE OOSEOSOOSOSOOSSOOOOSSSSSOOOOOOOSOOOOOOOOOOOOOOOOONS    |
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     I
+
+AQ/T 2081一2023
+
+
+
+              前   言
+
+
+
+  本文件按照GB/T  1. 1 一2020% 标准化工作导则  第1 部分:标准化文件的结构和起草规则》的规定
+
+  请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会非煤矿山安全分技术委员会(SACVTC 288/SC 2) 归口。
+  本文件起草单位:中检集团公信安全科技有限公司.中国安全生产科学研究院、.中国矿业大学.齐鲁
+工业大学.招金矿业股份有限公司.中矿检测(辽宁) 有限公司。
+  本文件主要起草人:张盛 敏.宋宪旺、李双会.陈玉东\ 高金成、徐士伟、于东升.李碳. 李国。
+
+
+
+
+
+   Il
+
+AQ/T 2081一2023
+
+
+        金属非金属矿山在用带式输送机
+           安全检测检验规范
+
+
+
+ 1 范围
+
+SR ROW本文件规定了金属非金属磅加在用带式输送Rr es                                                                                                                                                                                                                                                                                                                                                                                                                          OL A      机安全检测检验的基基条件、检测检验项目及技术要
+ ASMEJF   45  AEA Lay  & iea)He FAP             ie WL   Rte 2    oo  De
+运前检测检验。
+
+2 规范性引用芝御
+
+  下列文全的内和天过文中的规范二旨用     件必不可少的条款。Cieechps件, 仅该日期再应的版本适用于本 文们:处这月        最新版本(包括所衣的俩站单)适用于
+ASU.                     人
+TGB 16423 ”金属非金属矿区芝全规程A  h  hy Les7 a wor san   :          I   85a 有          BF   across bridge     | OUR NN
+            SS == 全
+4 mie et      ee         \ a= B= EZ4.1 受检带武输送和—__: SSSUl Ue 用的还应具有矿用产
+品安全标志。
+4.2 输送机选 风的输送囊应符合GB  16423 的规定。
+4.3”  受检和输送机 和主要堆缉件应配套齐全且符合设计要求, 输送机应能正超运行。
+Wear ham  Ustte: ieace
+4.5  Sue  till mE Ly Be ie  Se ORE  ET BUTT.
+4.6 ROMPAL RS AL Je iz PR azBEE     EN REA    6 BEBO      «
+
+5 ”检测检验项目及技术要求
+
+
+5.1 照明
+   机头. 机尾及搭接处, 兼做行人的输送机走廊应设有照明设施。
+5.2 ”防护装置和警示标志
+
+5.2.1  在经常有人接近的机头、机尾、驱动滚简 改向滚简、拉紧装置处应设有防护栏和警示标志。
+
+                                                                                                                                                                                                    1
+
+AQ/T 2081一2023
+
+5.2.2 输送机高速轴联轴器、低速轴联轴器、制动轮.制动盘、液力偶合器应设有防护尝。
+5.2.3 当驱动装置设置在地面或人员能接近的平台上且带速大于3. 15 m/s 时,整个驱动装置范围应
+采用高度不低于1 500 mm 的护栏予以防护。
+5.2.4 大型料斗或溜槽应设置检查门,并设有保护措施;大型料斗在其显著位置应设置防止人员进入
+的警示牌。
+5.2.5 跨越输送机的地点应设置带有安全栏杆的跨越桥。
+5.2.6 输送干燥粉状物料时除设密封红脸  密封答送外,还  同吸尘或除尘装置。
+
+5.3 整机运行稳定性
+
+      Hag PS BLISS AT AY.              FE VB BER
+  一一整机运行平稳无异常  的振动及响声,所有辊子应转动灵活;
+ 一一输送带应乌打滑和握傍现象;
+一一输送带拯缘无超 钊托辊管体和滚简简体边缘的现象
+
+
+5.4.1 输竟机运行时速度不应小   a NAN ARFFil rE HUE HY                                                                    110%.
+5.4.2    Had       WLAy   AR PE 、制到          AR   SORAO03. m/s
+
+
+    fn POBL TE WU AEHY Gt AK    况  油电(GOK   NAN     105%h.
+5.6 Smee         |   |  输送 天应设na    \ RRR
+
+5.7   ”机电保护装      y= = =5.7.1      1 2!<全天Ze    防递转装置       全8
+    |Se EAPDOBL . He TEFYBE 人的措施
+
+5.7.2 超速保护装置
+
+ 倾斜向下运料的输送枫\应设置防止超速的安全装置,当带速超过哲敌带速的名2攻时应报警并自
+动停车。
+
+5.7.3 防跑偏保护装置
+
+
+     a) 当运行的输送机跑偏时,也跑偏保护装置能报警;输送带政型托辊端部边缘20 mm 时, 防跑偏
+    保护装置能中止输送机的运行;
+     b) 对于使用接触式传感器之类的防跑偏保护装置,其保护动作所需作用力在20  N 一100 N 范
+  围内。
+
+5.7.4 打滑保护装置
+
+  输送机应设有防滑保护装置,且在输送机正常起动和停止时防滑保护装置应无误动。井下安装的
+
+  2
+
+AQ/T 2081一2023
+
+
+运输   长度不超过400 m 的输送机可不装设。
+5.7.5 ”防撕裂保护装置
+  运送大块.坚硬物料的钢绳芯输送机应装设防止输送带纵向撕裂的保护装置。井下安装的运输长
+度不超过400 m 的输送机可不装设。
+
+5.7.6， 断带保护装置
+
+  输送机应设置防答送带断带 保医要置。井下安装的运输长度彩赤过400 m 的输送机可不装设。
+
+5.7.7 ”过载       保护装置
+
+ 输送    机应装设过 载哥护装置l寺下安装的运输长度不超过400 请的输送机可不装设。
+
+5.7.8，    防大块冲者保护装置
+    Si    BL IL BEBE WiA   as CRAPO
+
+5.7.9 空仓4满仓      保 搞和报警装置
+  输送机紧料点和印料点应分别A NON      je BLBERLESe LI
+
+
+
+    4638 BLE
+TANYoo+irig SLLa Se     oe he5.7.11  fe. agate :                    hs
+
+设置急停报强开关。当输送机责侧设有贝答; AILVA    SL   SB       TG PLSmendesAe oeeeKABE OLASEERTFa   il AFGOL 9 Bn —  08k“A8)aEAS|    Ih ieETO  am2 ee  HLA           TF
+
+
+    3  Biz  iy ABEL PIAL  HAE  IL ESL  BEA IO JF ROE ES EO  ABT ALIN.应报
+警,同时终止 输通机运行
+
+5.7.13 过电流和入电压保的装置
+
+
+
+
+
+                                                                             。  输送机应设置过电注和欠电展品护装置
+
+5.8   张紧装置
+  张紧装置应调整方便            \ 动作灵清哇季保证输送机启动. 制动和上用茶时的工作要求。
+
+5.9 液压、液力元件
+  所有液压、液力元件不应有渗漏现象。
+5.10 ”清扫装置
+  输送带应装设清扫装置,清扫效果好,性能稳定,不应发出异常响声。
+
+                                                                                                                                  3
+
+AQ/T 2081—2023
+
+
+
+5.11   液力偶合器传动介质
+
+  除调速型液力偶合器外,              液力偶合器不应使用可燃的传动介质。
+5. 12 ”电动机            . 电控设备外壳接地电阻
+
+                                                                                                                                                                                            49, 井下  电动机、电控设备外壳接地电阻:地面不应大于      不应大于2 0.
+
+6 “检测检验方法
+
+
+6.1  速度.加速度
+  启动输送机, 待遂行稳定局  葵行制动,用准确度不低于2.   0 级的油寻仪器测 贰输送机启动加速度、
+运行   速度、制动减递度。
+
+6.2 功率
+
+
+  5X OL LH
+
+                                                          0                               a cee I      1-0 kiLR a
+ee|1             1  iAl                 ARE A HL JEAEB          £4;  SOLAWL SUEORL  FTL FAT Wah  te RIE
+能制动。                  |         |                |
+cl用准确度不低于1.0 级的继7)   装|  仪 对输送机过流及An thhen  ei  ik     s HUME   hh BE AS
+低  于2. 0  Be 3 Fa  kL  A        2h Os FEL  Ey AR IR  Lam       Ke PE    I     Be
+离等参数   CD
+ a cea  CSL  nS  |  eM.  ie  eae oe Qe
+6.5 有               ae  = 2 =  电动机.电控设备外壳接地   ss  2S=  Zs
+  FTBE AS AERTS     2H He He BELA Us DP     fa  82 es
+
+   POAT   EL SPA ELL Ra  te EL    3
+
+7 “检测检验规则
+
+
+7.1 正常     使用的输送机得媳至少进和SS人从测检验。
+7.2 ”有以下情况之一时应进夭愉测检验, 并可    本  定出车测检验，
+     a) “新安装.大修的输送机使角
+     b) “闲置时间超过1 年的输送机使用    请
+     c) 发生自然灾害或者经过事故等可能使输送机结构件强度,刚度.稳定性受到损坏的输送机使用前。
+
+
+8  判定规则
+
+
+8.1                  类和C 类, 见表1。   将所有检测检验项目分为和类.B
+
+  4
+
+AQ/T 2081一2023
+
+8.2 表1 中人A 类项目有1 项及以上不合格即判定输送机不合格;B 类项目有2 项及以上不合格即判定
+输送机不合格;C 类项目有5 项及以上不合格即判定输送机不合格;B类项目有1 SHA C 类项目有3 项
+及以上不合格即判定输送机不合格。
+
+                     表1 检测检验项目分类表
+
+PT
+ee,
+cee
+fren
+AAA
+AN       es OQ
+|
+
+ffi,efee 玫队古天困   ET                  T卫和天国
+有ZE人一SS       IT|有
+ ee   ll. —
+
+ ane See
+ee       SS 1 a ae ie
+
+a  ae immer [ne   和
+aea           [oom  |  ft J.     gegen ae    | Fn Fn
+
+es
+aee
+pe      imewtaee pn [ek
+
+
+
+
+
+                                                                                                                                   5
+
+ICS  71. 100. 30
+CCS G  89      人Q
+
+中华人民共和国安全生产行业标准
+
+                                        AQ 4131一2023
+
+
+
+
+
+   烟花爆竹重大危险源辨识
+
+
+
+             Identification of major hazard installations for fireworks
+
+
+
+
+
+2023-02-21 发布                                              2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ 4131一2023
+
+
+
+                     目   次
+
+
+前言                                                OEE ESO OSSESSSSSSOOSOOSOOOSOOOOOOOOOOOOOSSSSOOSOOSOOOOOOOOOOOOOOOOOOOO||
+1  薄半         EESESSESSESSESSECOST OOOO SSSSSSSSSOSSONSSOSOOTOOT SOOO  SOSOSSSOOSSOSSONSSNNS
+2 规范性引用文件ESEESEESEOSOEOSES OOO OOSTSSOOSSOSOSOOOOOOOOOOOOOOOSOOSOOS
+3 术语和定义  ceecee eee cee cece  eee cee cee cee eee ceecee eee eee ceeene cesses eas eeseeeaseenseeessecsseeseeessseeseesseeeseeeseee]
+A  PATER}  veceee eee eee cee cee cee cee ceeaeeeeeeee ees ensceeeeneeeeeeseeaeesse esseseeseeseeseeseeeseesseesessessessesseeseee]
+5  临界量确定                                               ESEESEECSOT OE OOOO TESSSSOOSSSOOSOOOOOOOOSOOOOOOOSOOOOONS
+6 辨识指标和方法3
+
+参考文献
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     I
+
+AQ 4131一2023
+
+
+
+              前   言
+
+
+
+  本文件按照GB/T  1. 1 一2020% 标准化工作导则  第1 部分:标准文件的结构和起草规则》的规定起
+草。
+  请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会烟花爆竹安全分技术委员会(SACVTC 288/SC 4) 归口。
+  本文件起草单位:北京市烟花爆竹质量监督检验站、北京市熊猫烟花有限公司、.训州永安安全生产
+科技服务 有限公司.中国烟花爆人竹协会.万载县汇夺源礼花制造有限公司。
+  本文件主要起草人: 李增义、村志明、张晓成、潘笛、彭 勇、兽鸣、赵 勇、.张玉峰、赵旭超、刘洪艳、
+程映昭。
+
+
+
+
+
+   Il
+
+AQ 4131一2023
+
+         姻花爆竹重大危险源办识
+
+
+
+ 1 范围
+
+  本文件规定了烟花爆竹成品      .      半        威   恬 过生产烟花燥竹用f革站时材料.烟火药(含黑火药.单基火药)、
+引火线等危险物品的单元划分4 唤盐量和重大危险源府识。
+  本文件适用于生产 或储才烟花爆位的瑚本尼背单位
+
+2 ”规范性引用文件
+
+  下列文件中皇内容通全文中的规范性引用而构成本文件必不可少的条吉，其4 岗注日期的引用文
+件,仅该日期对入的 版枉得用于本文件;不注日期的引用文件,其最新版本(包  篇所有拘覆改单)适用于
+本文件。
+
+3 RBA  从a  BIDE   IE AEGEN                . |      {8 TERR hhaTt   危险源|     ajor       hazard             installatio    thN    fay ea Pee    HA   Vaa) Ceee:Gye  OE  Decne s
+Ne                                                                                          a sc
+3.2            z= BZ BZ     ij      Ek    2B), |2  PANG  AD \ EE  临界晶threshold_   \Ze  —— aa
+    SE  FR  On i AAK
+    SSS3.3                                         fe  y =  =
+  单元     ou  [一一一一一一一一一
+  涉及危险豚品生P 王储存的装置.设施或场所。
+
+4  单元划分
+
+4.1 单元划分为生产于示和依?语元
+4.2 ”对于危险物品生产请每栋工房等载庄或每个晾晒场划8 葬一个生形黎元;当工房.中转库或防
+
+
+
+                                                                   册晒场之间通过管道传送带、续 动装置等相运放二用 亲所有工房、 用这或防晒场划分为一个生产
+单元。
+4.3  MFA WYO Hh  Oe PEK ET HE XS Bp                                    PCM       25  IE CBB) .引火线、硝化纤维素仓库
+划分为一个储存单元;每栋独立的烟花爆竹成品和半成品仓库划分为一个储存单元。
+
+5 ”临界量确定
+
+5.1 生产烟花井人竹用化工原材料的临界量按GB 18218 确定,主要化工原材料的临界量见表1。
+
+                                                                                                                                                                                                    1
+
+AQ 4131一2023
+
+
+                    表1 主要化工原材料临界量       单位为吨
+
+ 氧化剂ww  Rnw
+ee ylinnyinaneCo,”  i, Oh
+ OUI  ar
+
+5.2 “jE BE PAB    a RYaNaayan)               i ian      ek  Tan                                               a              non
+ CmaBT CA AWi国本国硬
+
+ ou)a  oe 2
+    AW Cnaa                          a 关
+
+5.3 KAZE            RR        Pp ih Al  品的临界量按表3 确定。和
+
+                 表3             烟花爆竹成品和半成品临界量          单位为
+
+NNO                                   ff oe
+
+    75   RV EAL FE HM  ih BoE  QM  s                                                                                                                    1
+白药开包药大于7 g 的小礼花类、缉 给姻花类成品及其   半成品
+
+
+  6  号及以下礼花弹成品及其半成品; Ra
+ 除雷弹外的其他效果内简;
+白药开包药小于等于7  g 且大于个人燃放类中组合烟花类、小礼花类最大白药开包药药量                 5
+ 的小礼花类.组合烟花类成品及其半成品;
+双响成品及其半成品
+
+
+
+
+
+  2
+
+AQ 4131一2023
+
+
+                         表3  ( 续)                    单位为吨
+
+ 单个爆竹白药药量超过0.单个爆竹黑药药量超过1 g14 的结革爆竹及其半成品g 的结凌爆竹及其半成品;                                                   10
+
+ 个人燃放类组合烟花及其半成品;
+ 单个爆竹白药药量小于等于0. 14 g 的缚对爆竹及其半成品,单个爆竹呈药驳量小于等于              50
+  1 g 的结鞭爆竹及其半成品
+   a
+
+
+5.4283 ACRE  MAGEE                                     LY «A BOT TE A  rh HLA OI FEY   5. t,BPRRER PR AFEEI 10 tC
+级和D  2B A  AE AE   gisi  ROE     ky 50  HALLE A  wh Ed  — 2 SNMe 1SE
+
+
+6  辨识指标和   方法
+
+6.1 单元的证大危险源辨识指标  comm JOIN
+      thinned
+
+                  LDS         AWAY)
+
+    s     ee a, | a   OOMOOK MR  Qi aie AD Gay ia,eM ,    QQ — Ff((( 危险INCWU)
+6.2  ae  A  法        MsNCC),          (\      NN    人MC                                    人      Wn
+   4                     My,     "Why "Amen
+      ATELY S OI   ni IK  5 RS
+
+
+             i ==  a=  SS
+
+
+
+
+
+                                                                                                                                  3
+
+AQ 4131一2023
+
+
+
+
+
+             参考 文 献
+
+     [1]  WJ/T 9093一2018 ”民用爆炸物品重大危险源辨识
+
+
+
+
+
+  4
+
+ICS  71. 100. 30
+CCS G  89      人Q
+
+中华人民共和国安全生产行业标准
+
+                                        AQ/T 4105一2023
+                                        代替AQ 4105一2008
+
+
+
+
+ 烟花爆竹  “烟火药TNT 当量测定方法
+
+
+      Fireworks-Determination methods of TNT equivalent of pyrotechnics
+
+
+
+
+
+2023-02-21 发布                                              2023-08-20 实施
+
+
+        中华人民共和国应急管理部  发A
+
+AQ/T 4105一2023
+
+
+
+                     目   次
+
+
+前言                                                 SESSESOE TOE OOOS ESSE SSOSSOSSCESONSOOOOOOOOOOOOOOOOSOOSOOSOOOOOOOOOOON      ||
+
+
+
+3 术语和定义   cee cee eee cee cece   eee cee cee  cee eee cee cee  eee eee cee ene cesses eas eeseeeaseenseeessecsseeseeessseeseesseeeseeeseee    ]
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     I
+
+AQ/T 4105一2023
+
+
+
+              前   言
+
+
+
+  本文件按照GB/T  1.  1 一2020% 标准化工作导则  第1 部分:标准化文件的结构和起草规则》的规定
+起曹。
+  本文件代替AQ 4105 一2008(烟花爆竹，烟火药TNT 当量测定方法》,与AQ 4105一2008 FALL,
+除结构调整和编辑性改动外,主要技术变化如下:
+     a)  修改了试验数量要求(见5.4,2008 年版的8.9);
+     b) 修改了起爆方式(见5.6,2008 年版的第8 BE);
+     c) 修改了测点布置要求,包含内外部安全距离(比例距离)范 围(见5.7,2008 年版的8.2);
+     d) 重新编写了试验测量仪器设备的主要技术参数和要求(见第6  章,2008 年版的第4 FE);
+     e) 提出了新的超压TNT 当量计算方法,包含测量数据归一化处理及不同比例距离TNT 当量分
+     布计算( 见   8.2.、8.3、8.4.8.5.1.8.6.1.8.7.1.8.8,2008 年版的第9 BE);
+     f) 增加了爆炸空气冲击波比冲量TNT 当量计算方法(见8.5.2、8.6.2.8.7.2.8.8);
+     g)  增加了测量不确定度评定方法(见8.9 和附录AD。
+  请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。
+  本文件由中华人民共和国应急管理部提出。
+  本文件由全国安全生产标准化技术委员会烟花爆竹安全分技术委员会(SACVTC 288/SC IAA,
+  本文件起草单位:中国兵器工业火炸药工程与安全技术研究院, 北京市烟花爆竹质量监督检验站、
+中国烟花爆竹协会.北京理工大学.南京理工大学.国家民用爆破器材质量检验检测中心。
+  本文件主要起草人: 李素灵  UT BR                 . 兽丹、崔宁、杜博文. 净独、雷驰     . 李增 义.杜志明、徐森、张建新、
+刘刚PARE.aE
+  本文件历次版本发 布情况为:
+ 一一2008 年首次发布为AQ 4105—2008;
+一一本次为首次修订。
+
+
+
+
+
+   Il
+
+AQ/T 4105一2023
+
+
+       烟花爆竹“烟火药TNT 当量测定方法
+
+
+
+
+ 1 范围
+
+ 本文件规定了自由场条件下       爆竹 用烟火药爆炸冲击没想蛙及比冲量TNT当量的试验测定
+方法,包括试验条件.试验    仪器 和设备.试验程      蜂及测量不确 冠度评估等内容。
+ 本文件适用于烟花爆箭用烟火药儿      NT 当量的试验测定。
+
+2 规范性引用文体
+
+  下列文件 啤的内容通过文中的规范性引用而构成本文件必不可少的条款量其中 稚日期的引用文
+件, 仅该日期双应的版本适用于本文件;不注日期的引用文件,其最新版本( 包手所有的性改单)适用于
+
+   GB/T   B7418—2017 LLAS wifi HE   EAE A de本文件-      INN |   GJB   5720—2006  BEBEA if     Mt
+    JJF    1059.       12012 “tk   be Seas
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                       iNantec | 7  :   Ay A
+3.1 RAPHE RUEGEFE PRU   \   |
+      i  — shoek   wave             2E2”  全2 全全全  ih            \   | mR
+  介质晶相对     :站  前介质以    伟        波, 测国标上介捧的让力(或压丧 ERE ED
+理3.2 量发生[RR 帘跃变化BIB 5724-2006 ,2. 1. 4yf人 B= 2S                全全二二一二全全全全全全
+  爆炸冲击     explosion wave
+ 爆炸作用在周围介质中产生的冲击波。
+3.3
+ 冲击波超压。sliockwave  overpressure
+ 冲击波波阵面与 周国未被    扰动企 质(如空气)之间的压强差。
+
+3.4
+ 冲击波比冲量specific       Ise of shockwav
+  ee DE Rs PT Tia   o> Gd lf    De TE A ba5                 HE            HE  。
+
+3.5
+
+ 冲击波超压TNT 当量  TNT equivalent of shockwave overpressure
+  在距爆心相同距离处,产生的冲击波超压峰值相等时,TNT 装药质量与被试样品装药质量之比。
+
+3.6
+ 冲击波比冲量TNT 当量  TNT equivalent of specific impulse of shockwave
+  在距爆心相同距离处,产生相同的冲击波比冲量时的TNT 装药质量与被试样品装药质量之比。
+
+                                                                                                                                                                                                    1
+
+AQ/T 4105一2023
+
+
+3.7
+  测带” experiment band
+  试验场地中用来布置安装传感器的带状区域。
+
+3.8
+   测量不确定度uncertainty of measurement
+  利用可获得的信息,表征赋予被测量量值分散性的非负参数。
+ [来源:GB/T 27418一2017,3.1
+
+
+4 测定原理
+
+
+  采用压力传感器外下简称 德感 器),将烟火药爆炸后在不同         距离   生的 冲击波压力信号转
+换成电信和号,并                  记录 用传感融                输出  的信号波形(冲击波超压一时间曲线) ,多数据处竹计算得到不同比例
+距离处的冲击波赵压峰值竹比冲量,并与相同条件下获得的TNT 爆炸冲   超压贬值. 比冲量数据进
+行比较, 根据爆眸相似率得到不同比例距离处烟火药的冲击波超压和比冲量TINT 当量
+55.1_ 件   aitl    iN   环境条件    A
+  试验场区相对湿度
+           小于j hs   a     FE FESUE     5 mys。
+5.2.1BAASSMe7 验场udel. LSEveED            , mm视    阔， m      peARil,木板边长应不小于装药纸简直径Fr BEOR     PALA       Meron      Hb,  Tea        / 砂土或
+Fe5.2.2WS  2S  [ia]WOH MaCURLBL Ak                                 A        >BSAEmy                                                                       Al  a   Se———AMBAOae   2    yas. ot
+5.2.3 SOME            5 JET, 200m PY Ni IGA Bi a     se   8
+5.2.4    ill WP  ir Te ea be Be  HAS 10255 全
+
+5.3   试验药  ,二
+ 被试药剂 通验药量宣在3 kg一10 kg 之间,对未知爆炸能力的被试药剂,分别  于1  ket]    g、3 kg士3 g、
+10 kg士10 g 进行如友测j 克根据测试结果确定试验药量 。对比试验TNT装药量应与被 试药剂药量相同。
+
+5.4  试验数量
+
+  一种被试药剂最少和进行三发通验，试验出现异常或测试数据 出车异常时应补充试验,获得至少三
+发有效试验数据。
+
+5.5 装药方式
+
+5.5.1 被试药剂及TNT YAK   ESE                ICE      fete      A 1? 1.
+5.5.2 根据TNT 和被试药剂的密度级试验药量, 用牛皮纸(120 g/m? ) all VE BE 25 AG  fad GP ee kV
+TNT 和被试药剂缓慢倒人相应纸简内, 轻轻振动使药面平整。
+
+5.6 起爆方式
+
+5.6.1  试验采用和触地起爆方式,TNT 和被试药剂放置于地面木板上。
+
+  2
+
+AQ/T 4105—2023
+
+
+5.6.2 aRAOME       RA    ALMERIA      PPAR   NR AR  We PIR, AERTEL eo
+可增加    传爆药柱。
+
+5.7， 测点布置
+5.7.1  试验应至少布置两条测带,夹角应不大于90*。
+5.7.2，测点应布置在测带的轴线上,每条测带可根据试验药量在比例距离             3 mykgls一50my/kg'2范围
+内布置     不少于10 7BEES4   ORR          2p   REALE       i  OG BEAMCM,ak
+A AO  NLM  SHAR   OY EES              a   , 测点布置示意图见图1 。
+
+                                                                                                                       O〇
+
+
+                                                                                     OO         OD
+           oo   2    2
+      eo Bee    8                     测点
+
+        9a   in5.8     人\       示   BEAK    上                        HK     weit               lm             & TNT 13%
+6                        HABEBL     \                   LU N stems      |   | 和6.1 er  neatME  FA        i   AAS F?8 上和时MARAE  4 ps.SP
+畴率应 不于量程  用1/10".  “ECASTTIE     TAT EARi 全全
+6.26.3 (THOR人Ex  ”数据记景仪各通道最高采样率频条洒本ESESES  SEN 7K] 1     ME,Pg EL
+1% ,存储深度  三不小天.4 sy/ch。
+6.4 ”低噪声信息电缆宜  食用50  O 同负铜芯屏项电缆,电费铜芯截面积应不  做于0.  5   i? ,噪声参考什
+应不大于1 mV.             ARGS WEEMAC 95 pF/m。所用电缆长度尽可能保持-- 堵,相差 馈不大于50%.  BR
+与传感器、信号放大宽、信号调 旺仪连接处外,每个测量通道的电缆应无其他接3
+6.5   起爆器与雷管应配套,确保 鹿能起爆并联的双发雷管。
+6.6 温度       °C     计分度值应不  区王0.5
+6.7 气压计分度值应不大于      apa。
+6.8 风速仪量程为0.4 m/s~30.0 精度为士2.0%% .   HERO FOO.1 m/s.
+6.9  UPS 电源供电时间应不小于0.5 h-
+6.10“零时信号源采用通断靶。当测试记录装置超过一台时,应采用逮辑电路将零时信号分配为两路
+以上,分别为测试记录装置提供零时信号源,                      零时信号同时作为测试记录装置的触发信号。
+6.11  传感器安装件由传感器安装孔、基座和紧固螺栓等组成。
+6.12 ”传感器、信号放大器、信号调理仪. 数据记录仪等测量和记录装置应由计量检定机构进行检定或
+校准。传感器宜用激波管进行动态压力、谐振频率和灵敏度校准。数据记录仪的校准参数包括直流精
+
+                                                                                                                                  3
+
+AQ/T 4105一2023
+度. -3 dB 模拟带宽、线性度.通道隔离度等。
+
+7 试验程序
+7.1 测量信号预估
+  根据试验药量及被坛药剂爆炸冲击波TNI  当昌的 大致范围,预先估计各测点处的冲击波超压值，
+作为选择传感器和数据记录仪量程范围而乡氟。各测点站    RT    He 28 3 C1) LE
+             AP=1. 02   _  }+3.99        、    wal       6X a 0)
+   式中，
+ APnab ag  we         (EAI   APE,单位为千克每平方厘米(kg/5 革即10 写          )，
+  W oh       eel: TNT 药量或被试药剂按预估TNT RAEA DREL. RI TIEce)
+      R_ 一爆虽各各测 同哆实际距离的数值,单位为米(m) 。
+7.2 测点位置及传感器安装
+
+7.2.1 按
+7.22?   ARLE    A;507.2布i  lp ceeRIU晶出点。    nnER  POORAHAER  be  tc oP 22 (OE  WaaBD  BI  EL
+mii.          a
+72.3    enebesaudte   ao  20 any SN   Ha  ENESNF HO mm
+7.2.4  fee                       28-2 HUG IS  ~~ ~  |   '7.2.5   fiat side             «fe AMAR Ie 2   A teh shanti FEE AREABR  A SLBPee  Tee                                                                                                                          |    WSU
+
+PA    ee    a)    ee eee
+13 xAeelbe    :                  |  ROSSA)  a. Ue  ee eee   ae vee7  ee. aed eee
+iret,»       一 关一一—     ae       a=  SE BE
+
+7.4.1  Ci  ed  Ve Verein CH CUT ETcTe. oa peewee
+
+1 ms,
+7.4.2 ALSfe aks MRL  FE 9 Bg  (PCE  CARE   1  SEALS aL AE  aR Ey  aL OO  MP HR
+7.4.3 ALEUH ee  Be  oe Begs Sa ECAR  ek SE AN   RLF  He  AM                Fo  heRCH
+转换为压力数据。
+7.4.4 设置数据记录仪珊汲伴率不人  ae_MSays,恨据冲击波痢嘴最远测才的时间确定记录时间, 记
+录时间应不小于300 ms。
+
+7.5 “爆炸      及测量
+7.5.1 检查各测点传感器及其信号传输线路是否正常。
+7.  5.               2 ”采用与试验药量相同药量的散装TINT 进行系统验证,分析验证试验数据,判断系统是否正常，
+如系统正常开始正式试验。如系统处于不正常状态,应分析原因,消除影响因素或故障,并再次利用散
+装TNT 进行验证。
+7. 5.3 ”再次检查各测点传感器及其信号传输线路是否正 常,确定零时信号装置处于断电状态。
+
+  4
+
+AQ/T 4105一2023
+
+7.5.4 将对比试验TNT 置于爆心位置的木板上,连接雷管等起爆装置。连接零时信号线及电起
+爆线。
+7.5.5 人员进入测站或捧体。
+7.5.6 警戒人员确认场地警戒安全。
+7.5.7 起爆前1 min 内测量风速.风向\ 大气压,温度.湿度等气象数据,并记录。当风速和湿度不符合
+5. 1 的规定时,应停止试验。
+7.5.8 打开零时信号装置电源。
+7.5.9 测试系统进入待触发测请状态。
+7.5.10  i BE.
+7.5.11  爆炸结束后. WCW ik it         SeeBe    TE: FE FF TE HY ath 2. A   A  TG RI  «HE A)  AG  FA) WE SB GE:
+FS BRAE TE A  A 1SSP C0, FR ARR GE ENCTSe  UR Te BE    EN HBRSL A
+FR BCAY 20% EY. Ab FIA  Ie
+7.5.12  RARSCPR CIEASAMA: ik  BEOR HY  Ha Se 4S  RL  GEE AYE FB SBM,
+7.5.13 [elSS95 SE, IRE EH de. MES ETT Feike
+7.5.14  FH   p25HI          ARRE  TNT ,重复步骤7.5.3一7.5. 13。
+78157.5.   8 on a ~ one二 ii岂Cee: 人a) MAN                                  io                  、     16                                                  i 分析  EEE TNT op            r\ "iyi   i, a  NINA), 均应不低于90%   - My            H 行补充试验,以  确保三NT 和的aas 由 得试验数据的90只以上
+SEE“k\ =8.1 ua        |       \  出I,
+   试验完成后SABE  Hi a A      2                                                  j        s  est Ve]   FP ANE  YA)   TE  FE
+8.2Sich   toa tale,   Yaa, initia
+             SS <全  BSE  将试验毕件参数和得试验数据归昌化处理到的冲 \  压妖秆二冲击湾豚证量数据村芷行归一\Z 全全   化处量,修甫到标准环境
+下的数据. 全
+
+8.3 PWM                 eS
+
+ 利用归一化的理后的 数据,分别计算各测点距离    eb TAG oR  As WEE LS              oft     1  OF Sg    PAI     os HE 2
+
+8.4 异常数据剔除
+
+  分析各测量距离冲朝玻超压和  国钊量的平均值及标准 差,用格芝布斯法闻断在测量过程中由于仪
+器突然故障.突然的环境条 任菊化(如突然渍击 或振动  ， 蕙斋 证订突变等) 区原因导致的测量数据异常。
+经判断确为异常的数据,予以剔多
+
+8.5  INT 爆炸冲击波变化规律分析
+
+8.5.1 超压变化的一般规律
+
+      VA TNT 试验各测点冲击波超压峰值及爆心距各测点距离归一化处理后的平均值数据为样本, 按
+公式(2) 用最小二乘法进行数据拟合,计算拟合系数a = (ay ,az ,as ) ,得到TNT 爆炸冲击波超压变化的
+一般规律。
+
+                                                                                                                                               5
+
+AQ/T 4105一2023
+
+
+
+                 AP                                  一AGORT,a) 一>  ，a, (“e-) 2    1)
+ 式中:
+  AP一一TNT 试验爆心距测点距离与冲击波超压峰值利用最小二乘曲线拟合得到的晒数关系;
+   Ry ——TNT 试验测点比例距离,单位为米每千克的三分之一次方Cm/kgl' 3 );
+   Wy ——TNT 试验药量,单位为千克(kg) 。
+
+8.5.2 比冲量变化的一般规律
+
+   以TNT 试验各测点冲进波比冲量及侣    ,   心晴  到   卓识上归一化处理旦的平均值数据为样本, 按公
+式(3) 用最小二乘法进行 数据拟合, 讳得拆合系数b= Cy  be obs 疯得到单位  峙量TNT 爆炸冲击波比冲
+量变化的一般规律。
+
+
+
+    ath,
+   五一一TXT ih  or JE A   Sop aa ee ota A) A ie 7) =  Fe te 2 SU    PRE   AY  PROFH
+
+8.6 Hit
+8.6.1    GR HE oh ikLED | 出       ESLA 般规律1"A
+  以被斌品试验各测点冲击波超      Bs AOR  UN 化处理后的平均值数据为样本,按
+公式(9)         ABCD        — ae i CI   > HBL hn,1 ，                     p= °CeA K  式中               \     vo)      Mi 1)           |      dynes    seveeesggeeeee( 4)
+   APR  被和试验爆人ie   wa          58AanWY SA   — VIEGR/ke"*) 4; JPR        ;     被试试验测点\)  aly iAEF
+       WwW     Saat tg Mp MM~——= =| =
+     n He                   2\BR      3,经BUDE  SANE ie MOM  ie BOA  tHE   Ke BU        Bi  isk Ta  Wo (E19DL
+                                             选合程度, 播决定系Vian)                                                                                         。
+
+
+以被试品谷测点冲朝波比冲量及爆心距各测点距离归一化处理后的平均 伪数据关        样本          , 按公式(5)
+用最小二乘法进 得数据拟冶计算拟合系数d=(Cdi ,ds   ,qd，)。
+
+   式中，
+  [一一被试品试验爆心量 测点距离与羡 颖不比冲旺 利曙呈 小二乘曲线彼合得到的机数关系。
+  九取2 或3,经过多次拟合,届时决定系数(判定系数)和回归标  检验模型对被坛品试验值的拟
+合程度,选择决定系数最高时7 的取信   单位质量被运师          爆炸  冲击波比冲量变化的一般规律。
+
+8.7  TINT 当量计算
+
+8.7.1 冲击波超压TNT 当量
+
+   按公式(4) 计算各测点处被试品的冲击波超压值AP,代入公式(2) 中, 取AP=AP+ ,计算TNT 爆
+炸时与被试药剂获得相同冲击波超压时的比例距离,并按公式(6)计算各测点对应的比例距离处的冲击
+
+  6
+
+AQ/T 4105一2023
+
+波超压TNT 当量。
+          .  (Zu)    _{_R//W_)’
+            Ep =|          =| 一      医i (ee)一一一本 (©)
+   式中:
+  于一一未经传爆药柱修正时被试品的TNT超压当量;
+    Zr    一一被试品各测点处的比例距离;
+   2    一一与被试品各测点超压   峰值 相疝二有公式(2)计过得到的TNT 爆炸对应的比例距离。
+
+8.7.2 ”冲击波         比冲量TNT                               “4c
+  按公式(5)计算各测版处被试晶搏汪击波比冲量值,代入SRG3)        , 取PS.计算TNT 爆炸时与
+被试品获得相同冲击让比冲量 蛙的比例距离, 按公式(7)计算各测点允  晤的比例晶离处的种击波比冲量
+TNT   当量。
+                                                                                                                                                          ,人 (多i2 下  LethR/v现] oe            ‘7
+  Ae  arene LYONNON
+
+  若试旧时使有teaZ   eee)人    ROOD NMAE  HE LT  5 25 RS Me
+aaa tind 人i?TOya     ni  AL)Vou  AN)))N nn
+
+
+
+     Do—  Sf  2:  2 itAY i ke 全会人二
+
+8.9 测量不定度评= SSS
+
+
+按    附录A ig 09aWV  FR Mak 2ASEGREASE EE
+
+
+
+
+
+                                                                                                                                  7
+
+AQ/T 4105一2023
+
+
+
+
+                                                  Mt   se  A
+                          (规范性)
+     测量不确定度评定
+
+
+A.1 测量不确定度来源和评定方
+
+A.1.1 测量不确定度来源
+
+  本文件测量不确熏度来源  包括测量重复性引入的不确定度 和数据拟合中入的不确定度。两个
+以上同品种CTNT 蔓被试药齐罗阳炸物质量差异引入的测量不确定度        ,     判 征波超/卫冲击波比冲量引入
+的测量不确定度 赎及经标 难大气压修正后各测点距爆心距离变化引入的 测量不确定度均按测量重复
+性引入的测量       ASI     ne BE EAT PF 3
+
+A.1.2 WeABERHEEAE
+                                                                                                          |        Fa TN       .                                                                                                     SSE AR FL A 类评定 @数据拟会引入    ARGHJJF 1059.@-—2012 要求,试验重复  性i 的测 yaWh                                              的不  seBER BSBE.      la                                                                                         h
+A.2        ~*~        BER             |               |                                                                                                                      |    i
+A.2.1           aM,    i    i   ny    测量 不确定     Beat      度分        Mh      |        i   i XN   ") N     Ep              1          的不确定度Ait  \   mT
+     b>       0 acEg   4 aHr8       [A AS   as HE A  tt     c)  Ex  A      W==       六二二     围数据拟验引入的不        3} ESS  a= =
+             SF  BZ BZ
+DiMA: |
+A. 2.2.1    BER   HA Be TNT ke 28 tt) PREP EE  Eu, WIA  We)
+  质量测量更复性引哄的标准不确定度按公式(A. 1) .公式(A.2) 计算;
+                     [or  Ww:
+                          (W) = Te   naa                     CA.1)
+
+  式中
+     Uy  CW )—— Bb ak sh ia  Sor Baa FakAS
+
+                    u,(Wy)   (Wr)     Wa Wo!                     = Tan = me =D) 人A.2)
+   式中:
+     uy (Wy )——TNT  试验药量的测量不确定度;
+    my 一一相同药量的TNT 数量。
+
+  8
+
+AQ/T 4105一2023
+
+  其相对标准不确定度按公式(A. 3)计算。
+      2ay. WW) =O 人人           3)
+
+ 式
+     WwW 中， 一一测量出的被试品的平均质量;
+   Wr 一一测量出的TNT 的平均质量;
+     ul (W) 一一被试品试验药量的    相                  PR     We    TE
+       uw, (Wy)——TNT24 EE AY HOREARi EEE
+AL 2.2.2 SilCBRECy BE BS ap  AS i 2   BB   HMM)      分量
+    FH UL FEARASS,     NEES      SE CA.4 SSB   SF ABT Vd 25 ARE  BAY I  ASK  PP Wigan CHS I    IM EAS   SB    BR
+的标准测量不确定度
+                     us’ (R  一u, (R,) =ae           | OTB”(及   — Ry)? 人)
+
+ 式      中，
+      ue? (Ri      Hil ea amM iene 超压杨准测量不确      ul (R.)                           Eh44   mn       Bc     ES  BRS  Bey bake DB       LE ap  Hae a EE  一一村op We    R,    ——FA  [ri] 25 t  Y)  Be  aR    h   iy eiEE   EP  4S 点a   Mh                  。                                    AS
+Ce ee hw)
+   1                                        peak th Be                                                                       ZS 50        CA. 6) oe                TNTEe                                                           BEA a fat:         U2   (EL   YH  eb OeES AR   AS  RC A.5)
+ade ete  Beal aNte    |
+    = a           : hema
+   BpApu  第Sait  UA ataak nyAh isk     1   5)ooSeAS=SBT (A.oo889 HEE ;ad)  ，
+     n                     gk  isk ih      Ter  VR RL
+ DPre —— TNT 试验得到的第& 个测点冲击波超压修正平均    值  ON      (Pa)5
+     A Pn, ——3S OUR TN 现试验得到的第个测点冲击波超压修正值,单令为帕(P 冰;
+     ny  ——TNTIRRIKB
+
+
+        aw = nn                  -                ，   Oyy8         | =  Gn. =D 人6)
+
+ 式      中，
+    ow 一-被试品试验得到的各测点冲 笛源嫩四煞握的炊准不确定度，
+    ov 一-TNT 试验得到的各测点冲击波超压数据的标准不确定度。
+  将测点& 距爆心距离R, 代入被试品的冲击波超压拟合曲线得到Ap,’ ,水平投影到TNT 拟合曲线
+上,采用数值计算方法得到相同冲击波超压值对应的测点距离,记为Rm。
+  按公式(A.7)公式(A.8)分别利用3c确定被试样品和TNT 冲击波超压拟合曲线5和AZ 95%
+置信区间的半宽度。
+
+                                                                                                                                  9
+
+AQ/T 4105一2023
+
+                  a(Ap,) = 6%   KX Apps   al Apr) = Cr% K App!  ceeseerseeeeeeeseeeseeeeeeeeee( AZ  )
+   式中，
+     aC Ap, ) 一一被试品冲击波超压拟合曲线Ap95%% 署信区间的半宽度;
+  <aCApm)一一TNT 冲击波超压拟合曲线Apr 95 儿置信区间的半宽度。
+                 六(3cw/ Ap,             Ss) Gop, / Apr)
+
+   式中，
+  M一一测带上布置的不网距离的测点数
+测量值在允许误差极限范围内的 慨验分布按均匀分布考虑       司 册被试样  A TNT数据拟合引入的
+冲击波超压的标准不确定度PN, )  .wiir (Ap  ) 按公式(A.     IE
+                                              me (Ap, )   (Ap )/Rrs   unl? (Apr) =a Apr) Ry  cembeerrr  eee      sttheesseeeeeeeeee( ALY)
+
+   eh:
+     ud? (Ap,)              BSABAU.    2  S| ACES      isk  oat  TH i  EES  YY Bas PE AS  ae Es
+     une? (Ap)BOASLABS TNT 冲击波超压的标准不确定度;
+     ky         RE}  Ais A   ay  ite tk ) 5,
+    VACHE S| AC BY                       HN Be ZSheHE             EASTh EE? Spf ” Na 宽度A     TTNTP
+Ap,  tun (Ap,                                       2 TNE Wy WebE x  bie                 ) Baa  8] TNT nf   对mH    i  fi me! (Apr)
+0) AD iRH Ra        vi  Nt afRRA  BEAS
+TNTWAH ED a ' 定度     1) 和(| ir ke  Ta  0) ZsRCA.  11).                 my Ae ax(|   Ry,   QI Ha     ( ai,              seveeeete(    A 10)
+ 7          i
+
+   Rig   Bia —Whp,’ Ene AM) oe 二  eA   wt BR Hi. YU      OK CoD  «
+                           upet or     lax(                     | Re Rs       |       , 全   — Ripe Fiennes    seceeeeteee(  Al 1]  )
+   th,                                                                                                              | ===
+      AST     wif CR 同一   1 ns A bE     BES A                                       ENE BOFBA i A LFS Mk                 AS        HE
+    Roy Row          Aprict    unt! Ap, P52 B TNT 拟合曲线上得到对应的             ROBE.  AK Cm)。
+按公式(A. 曲)计算数据拟合引入的TNT 冲击波超压曲线上上距爆心距离 的合成极准不确定度。
+                   0T (Rey) = fur? Ryd? Feunet  Roy)?   (0 A.12)
+   st,
+     w.?? Reg)——    BRA  S| ADIN Tote  ob  BG oR   AGE EE  MB    eS 1pa  as HE ASWEPE
+A.2.2.4 lateBE Le   at   HAL  AS            BE    BT
+     55 UU   A  HH       i Et        RSE CA. 13)GRA. 14) 求算术平均值和标准
+不确定度。
+
+
+
+
+
+   st,
+ 五Beiih BEES   ke SUA  Pca DK Ee pe TE OF 3  (AL PB  Pa   © s);
+           Tig, 一一第;次  被试品试验第& 个测点得到的修正冲击波比冲量值,单位为由秒      (Pa.s);
+
+  10
+
+AQ/T 4105一2023
+
+  且一一TNT 爆炸第上个测点冲击波比冲量修正平均值,单位为帕秒       (Pav，s);
+    Tu 一一第;次TNT 试验第& 个测点得到的冲击波比冲量修正值, 单位为帕秒     (Pa。s)。
+
+     [TD    [om 一雹)
+            o 一31T     ol =  “tn, Qn =D人.14)
+   式中:
+      or 一一被试品试验得到的各测点广哇 波比冲量数据的标寡  焉确定度;
+ 1,TNT试验得到的名 测忆冲击波比冲量数据的标准不确
+  将测点& 距爆心距离 珊红和被测品药苦击波比冲 量拟桨曲线得到            Tk OEEYBI)TNT 拟合曲线
+上,采用数值计算方法香到相同冲 者波比冲量值对应的测点距离  TA Rv。
+ 按公式(A. 15) MASK CA. ]扩,分别利用3c确定被试品和NNT  ED ARTPUT 95%
+的置信区间的半 宽度C1,AW aTy)«
+               adJ=E%X1,  adn =6r% XI,’ .15)
+ 式中:
+ 0GCTm)  TN和二冲击波wit 二下ree比冲  VeHA Be                                            1 954 re
+  式中                |       M-- 量测带 旧布置
+      Sel CE St AF i  22 BR PRE Fl    率      ye,        E,       ni   NT  Ze WL ABLABy a
+                    Ht    4    on 确定                        Tp      “                            }       WU   的a ty  i   hy,
+  an        eea   a i
+    iy 1),BERSA        Ah A ABE Fa:
+           Lo)      wif GLAPN aROAS aD
+     ky    RS ia oo
+  DAF4> WARSLA9 tap  cb  DK Ee EE A AS WE Eel, CT) A  ht Cn)  OE HE BEA    TINT 拟合曲线公
+式,计算到taj, OAR        SEB  TNT WA HAE EEA RB ANT,”itC1 DAETNE AUHAREni
+AYR Ai  Ro,RAW Roy sRoi , 则由被试品及TNT abeUe Ee    AS Big ES| A TNT拟
+Fe  tity Ae   BE PS 0 NEE ASBEtel Rr)  AIL cc? CR  ) 分别按公式(A.      189880AQT OIF.
+                                                                                                                                    Mo Ro)=      Roa  Rie        |                            ，  |RrRgipl } oresgeen        A18)
+    sue:
+      U tye CR pe)  aK PA                                    PEE       os HE AS  aEEAC) TN Th             gue        tlh le  E EE SU EAS BE
+                          uit (Ry) =max               R                                                                                                                                         PR       iy    | prreceeeeretecee          A.19)
+ 式中:
+  zxCRm)一一TNT 冲击波比冲量标准不确定度引入的TNT 拟合曲线上距离的测量不确定度。
+   按公式(A. 20)计算数据拟合引入的TNT 冲击波比冲量曲线上距爆心距离的合成标准不确定度。
+                                         ul? (Ri) = July,CR和十MT Ra)?人A20)
+   式中:
+
+                                                                                                                                 11
+
+AQ/T 4105一2023
+
+      ui, (CRm) 一一数据拟合引入的TNT 冲击波比冲量曲线上距爆心距离的合成标准不确定度。
+A.2.2.5 合成相对不确定度
+  根据各测量不确定度分量               , 按公式(A. 21)  aR CA,  22) 分别计算被试品的TNT 冲击波超压当量
+及冲击波比冲量当量的合成相对标准不确定度。
+ Ew(E,) ==(En) NOW(“Frus(W))? 十|,  (ur(Wr)一一一站+\?         u,”R.CR.)         \’ RA一|wu.”  (Rr)         \?
+
+at“0
+    wb) ui2G |pBC(usWr)      (3.   uy             2           ull (Rn)?
+
+
+ 式中:
+     u, (Ex)  ak    AY   oft a  DE te TNT 当量的合成相对标准不确定度。
+A.2.2.6BR AR ALASDRAPR BEARih   Here) JJF                                    , ONAN                              1059.ff(    2ON2 A   TALE   DY 2h 公式(A. 23) ATCA.                   24050 iT BE
+io RP  BE It  9     9 置mFWOOD 展heAAA              }
+
+   U(Ey )—— ik  ih ah EARN    (PL 94 PE SHC aye)
+   NG LOO      4                              itt人   hh0)   |\))(\) REMANU7)     (AVAYECICRORY/AOY/ACODANANOAPANEAR  ereeeei,      essesHC A. 24)
+
+
+                              WY,   ityee  —-    s«s«-S=—S
+
+
+
+
+
+  12
+
+                          中华人民共和国应急管理部
+
+                                  公    告
+
+                                2023年  第2号
+
+     中华人民共和国应急管理部批准以下12项安全生产行业标准，其中，AQ/T
+
+2033—2023《金属非金属地下矿山紧急避险系统建设规范》替代原AQ    2033—2011，AQ/T
+
+2034—2023《金属非金属地下矿山压风自救系统建设规范》替代原AQ    2034—2011，AQ/T
+
+2035—2023《金属非金属地下矿山供水施救系统建设规范》替代原AQ    2035—2011，AQ/T
+
+4105—2023《烟花爆竹                            烟火药TNT当量测定方法》替代原AQ
+
+4105—2008。现予公布（标准文本见附件），自2023年8月20日起施行。
+
+     附件：1.AQ 1119—2023 煤矿井下人员定位系统通用技术条件
+
+            2.AQ/T 1120—2023 煤层气地面开采建设项目安全验收评价实施细则
+
+             3.AQ/T 1121—2023 煤矿安全现状评价实施细则
+
+            4.AQ/T 1122—2023 煤层气地面开采企业安全现状评价实施细则
+
+            5.AQ/T 1123—2023 矿山救援队风险预控管理体系 要求
+
+            6.AQ/T 2033—2023 金属非金属地下矿山紧急避险系统建设规范
+
+            7.AQ/T 2034—2023 金属非金属地下矿山压风自救系统建设规范
+
+            8.AQ/T 2035—2023 金属非金属地下矿山供水施救系统建设规范
+
+            9.AQ/T                                                2080—2023
+
+               金属非金属地下矿山在用人员定位系统安全检测检验规范
+
+            10.AQ/T 2081—2023 金属非金属矿山在用带式输送机安全检测检验规范
+
+            11.AQ 4131—2023 烟花爆竹重大危险源辨识
+
+            12.AQ/T 4105—2023 烟花爆竹 烟火药TNT当量测定方法
+
+                                      应急管理部
+
+                                    2023年2月21日
+
+中华人民共和国应急管理部
+        公  告
+
+                     2023 年 第2 号
+
+
+
+  中华人民共和国应急管理部批准以下12 项安全生产行业标
+
+准，其中，AQ/T 2033—2023《金属非金属地下矿山紧急避险系
+
+统建设规范》替代原AQ 2033—2011，AQ/T 2034—2023《金属非
+
+金属地下矿山压风自救系统建设规范》替代原AQ 2034—2011，
+
+AQ/T 2035—2023《金属非金属地下矿山供水施救系统建设规范》
+
+替代原AQ 2035—2011，AQ/T 4105—2023《烟花爆竹烟火药TNT
+
+当量测定方法》替代原AQ 4105—2008。现予公布（标准文本见
+
+附件），自2023 年8 月20 日起施行。
+
+
+   附件：1.AQ 1119—2023 煤矿井下人员定位系统通用技术条
+
+      件
+
+          2.AQ/T 1120—2023 煤层气地面开采建设项目安全验
+
+      收评价实施细则
+
+          3.AQ/T 1121—2023 煤矿安全现状评价实施细则
+
+          4.AQ/T 1122—2023 煤层气地面开采企业安全现状评
+
+      价实施细则
+
+          5.AQ/T 1123—2023 矿山救援队风险预控管理体系要
+
+      求
+
+6.AQ/T 2033—2023 金属非金属地下矿山紧急避险系
+
+ 统建设规范
+
+7.AQ/T 2034—2023 金属非金属地下矿山压风自救系
+
+ 统建设规范
+
+8.AQ/T 2035—2023 金属非金属地下矿山供水施救系
+
+ 统建设规范
+
+9.AQ/T 2080—2023 金属非金属地下矿山在用人员定
+
+ 位系统安全检测检验规范
+
+10.AQ/T 2081—2023 金属非金属矿山在用带式输送
+
+ 机安全检测检验规范
+
+11.AQ 4131—2023 烟花爆竹重大危险源辨识
+
+12.AQ/T 4105—2023 烟花爆竹烟火药TNT 当量测定方
+
+ 法
+
+
+
+
+              应急管理部
+
+                         2023 年2 月21 日
