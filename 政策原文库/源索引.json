@@ -1,0 +1,10 @@
+{
+  "dataset": "gov_policy",
+  "commit": "3f09ec2e22762abaef0dfb665c4a9722480d803c",
+  "sha256": "c1d0a8537a2d273984ab7f4436c2f72c30bc0029ee04d95d2b0b76a08bd66781",
+  "csv_path": "gov_policy/parsed/policy_documents.csv",
+  "first_pub_date": "2005-01-10",
+  "jsonl_path": "gov_policy/parsed/policy_documents.jsonl",
+  "last_pub_date": "2026-12-08",
+  "record_count": 36589
+}
