@@ -1,0 +1,2586 @@
+中华人民共和国应急管理部
+
+公告
+
+2024年第2号
+
+中华人民共和国应急管理部批准《应急避难场所 设施设备及物资配置》等3项行业标准（标准文本附后），现予公布。
+
+附件：3项行业标准目录
+
+应急管理部
+
+2024年2月29日
+
+附件
+
+3项行业标准目录
+
+序号 | 标准编号 | 标准名称 | 实施日期
+
+1 | YJ/T 26 — 2024 | 应急避难场所 设施设备及物资配置 | 2024年 5 月 1 日
+
+2 | YJ/T 27 — 2024 | 应急指挥通信保障能力建设规范 | 2024年 6 月 1 日
+
+3 | YJ/T 28 — 2024 | 灾害事故现场音视频采集和传输通用技术要求 | 2024年 6 月 1 日
+
+ICS  13. 200
+CCS A90
+
+
+中华人民共和国应急管理行业标准
+
+
+                                                YJ/T 26—2024
+
+
+
+
+
+应急避难场所”设施设备及物资配置
+
+
+      Emergency shelter—Allocation of facilities, equipment and supplies
+
+
+
+
+
+2024-02-29 发布                                               2024-05-01 实施
+
+
+        中华人民共和国应急管理部  发布
+
+YJ/T 26一2024
+
+
+
+                    目   从Aa
+
+
+
+
+
+6   重要求 9人
+  ag Sage  R ON                                              7
+  6.16.2  性级配     Fa   WHR)   Onin                                           J
+附录  [atheACRERHE)  4 Jela)10) eee 3% ONIONeG BaseAUR ee  cee  met8
+
+
+
+
+
+                                       ))             MOY                            49)             (())/
+
+
+
+                         NA)  1 <  二   ESS
+
+
+                  Ne J  ——   ae
+
+
+
+
+
+                                                                                                                                  I
+
+YJ/T 26—2024
+
+
+
+              前   言
+
+
+  本文件按照GB/T  1.    1 一2三0标准化工作导则“第1 部分:标准移交件的结构和起草规则》的规定
+起草。请注意本文件 的甘亚内容可能潍及专利。本文件的发布机枯攻重担识别专利的责任。
+  本文件由中华迪民共和国奏急管理部提出,地震和地质灾害救援是业务管移、政策法规司统筹
+管理。本文件由  您国应急             污理与减灾救灾标准化技术委员会(SAC/TC 307) SORIE Fe PRA
+  本文件趋草单位; 秘国标准化研究院,应急管理部地震和地质灾害救援司、 拓宗科技天学,应急管理
+部国家 减突下心.中国安全生产科学研究 院`中国水利水电科学研究院` 北京市科学技术研究院城市安
+中心\中A 局地震局昭震预测研究所展T sisal  lls Ne i HDT ADTFEB      BEE8 LA i oe   8 HE       FID  4 WHEARABiyBA  te                     mY EI
+FATEE PAB NE ye we  AO td      EAS  Wel
+Uh 3             ,                        \ ‘Wh         WA))\(uN FAUG)
+人
+
+
+
+
+
+(
+                               Mh,AN)              (\)()Mh, un)      (                                                                                                                                                                                                                                                                                                                                                        |
+                       MhMt)                          -    Zs==全天一 全
+                                                                              \(\   ass =   ==
+
+
+
+
+
+   Il
+
+YJ/T 26—2024
+
+
+    应急避难场所”设施设备及物资配置
+
+
+
+1 范围
+
+  本文件规定了应急 输难场所  设施股 备及物资配置的总         体 要求勋能设置与配置  要求、分级分类配置
+要求。
+     AS SC AA aE FN PN a    Ey    YT  EE ae HeEE.
+
+2 规范性引用文件
+
+   “FS BCEHP AY 容通过文中的规     Tae    FE   AS FY > AY Za.  A  ,注日期的引用文件,仅该有是期对应 的版本适用于本be       VAY S|     最新版本(包括所有 的修改  单)适用于
+本文件。GB5749  AiR tKAK                                                                                                      |                                          |
+        50763 | FoRTt   ML
+    GB 55037)iawn.25%Bi Jc i      Ae
+TAANN3.1 加     Micei ND
+     [应                                                                                   |  ,a se告
+   ie 急]避难场所Cemersetal  shelter i    eek a  FF       A BERES  AG EA  1  ARIE I  HE 1 22D   I
+  a         ARDS EDYAE BrkJ    ey              Be BERD  NE We BD HIE
+32           全全全全全全全全全过
+  紧急避难场所       «urgent emergency shelter
+  用于向-号定服务 淘围内应急避难人员提供紧急避险,并具备符合应急避难划能基本酌置要求的应
+急设施设备和物资的应急 避难场所(3. 1)。
+   注: 紧急避难基所也是 应息避难人员集合并转移到其他类型避难场所的过渡性场所。
+
+313
+  短期避难场所       t-term emergency shelter
+    FAP  a) — re A   AE  FT QQSE                                            fit     We i   SHE  BP Fle      14 天避难安置及集中救助,并具备符
+合应急避难功能配置要求     的应  急设施设备和物资的应急避难场所                                                                                                                                                                (3.]
+
+3.4
+
+长期避难场所   «long-term emergency shelte
+  用于向一定服务范围内应急避难人员提供紧急避险和15 天及以上避难安置及集中救助,并具备符
+合应急避难功能配置要求的应急设施设备和物资的应急避难场所(3. 1)。
+
+35
+     室内 型避难场所indoor emergency shelter
+  利用室内公共建筑或场地空间建设的综合性或单一性紧急避难场所(3.  2) 短期避难场所(3.  3) 和
+
+                                                                                                                                                            1
+
+YJ/T 26一2024
+
+长期避难场所(3.4)。
+   注: 包括室内室外兼具型避难场所。
+
+3.6
+ 室外型避难场所© outdoor emerge
+  利用室外开敞式公共场地                         空间           钵       文化  体育教育设施等建设 的红给性或单一性紧急避难场所(3.  2)、
+短期避难场所(3. 3) ,以及   根据实际需要建设       的 长期避难 场所(3.4)。
+元综合性避难场所multi-functional emergency shelter
+ 统筹多种 灾害8圭故,或                                                         兼顾 防疫防空等其他相关领域应急避难瓷源融合共建的紧急避难场所
+(3.  2)  , $5 BAIR      MESH    AR (3.30791  4K BA IGE MESH AT (3.  4) 。
+
+3.8
+
+  单一 £3AT /  single-functional emergency shelter
+      et Nop   FL    RE FE PRS  EE    FY  SPR SE ES AT (3.  2) 短期避难场所(3.  3) 以及必要的  长 期避难 场所(3.4) 。
+3.9             nt
+  特定避难场
+                                                                                                  1) 。  根据防毒.防爆忆open. 防辐射等tance牺危应急避难功能需要al e人8  a | 设置的应急避难场所(3.
+
+  省级避难场所  provincit emerg iin  shel  er
+
+应急导难场所局. 1).
+  级避难       场所    ”munici       ergencyA§  elfer  全= 全=
+          OS RE IA   ie aR 5aA AEP       FA   RATI
+
+JiveaE            EA        $2 GE  PR BeAY BZ qT6——
+   注:         Fe  tafJk   19 0   we a BI  ME TALI  MES
+3212县级    避难场所      nty emergency shelter
+  由县级统筹规划建 讽和管理,县级或乡镇(街道)级或村(社区) 建设、   管护 和使用, BE    AK
+行政区域或相邻 虽级行政加域发生突发事件或需要应急避难的其他事件量 有为本地因及跨本县级行政
+区域应急避难人员邦供服务保障的应急避难场所(3. 1)
+   注: 主要包括城镇  犁村地区的室                         现 型或室外型.综合性或单一性的紧急避难场所.短期  避难场所和长期避难场所。
+
+3. 13
+
+  乡镇(街道)级避难场所      nship (subdistrict)  emergency shelte
+     HE & SEL CBT I  ) A  BK  AY BE Zs  BEL A EP BE SL TE                                                                          NOY  (社区) 建设、管护和使用,主要用
+FAR S PCI) AF KAAS  S HA                         CE)                                                           A                    BN,   Be  He BE Be  AE NG he BED,  ak aE HE FY Sf SE
+时,为本地区及跨本乡镇(街道)级行政区域应急避难人员提供服务保障的应急避难场所(3. 1)
+   注: 主要包括城镇和乡村地区的室内型或室外型综合性的紧急避难场所,短期避难场所和长期避难场所。
+
+3. 14
+ 村(社区)级避难场所village (community) emergency shelter
+   由村(社区) 或乡镇(街道)级统筹规划建设和管理,村(社区) 建设. 管护和使用,主要用于本村(社
+
+  2
+
+YJ/T 26一2024
+
+区) 或周边地区发生突发事件或需要应急避难的其他事件时,为本村(社区) 及周边村(社区) 应急避难人
+员提供服务保障的应急避难场所(3. 1)。
+   注: 主要包括乡村地区的室内型或室外型.综合性的紧急避难场所和短期避难场所。
+
+3. 15
+   应急设施emergency facili
+   应急避难场所(3.  1) 配置的,用于服务保障应急吉 难的建筑或者部       件  邓统。
+
+    注: MABE               A ADE  wh
+
+3. 16
+   应急设备emergency equipment
+应急避难场所(3. 1) 配置的,用于服务保障应急避难某一具体功能的独细装置或也县。
+  注:SETT     HH.
+
+3.17
+
+  应急   物资   emergency supplies
+
+TL AE  25  th             PA  RE AY A
+TT通过实物或协lyin ARNeae    yim   JF BOE Eh  BE BYE th  A 7k VE 18Fah
+4.1   $3PH HilEL.2d    PPO HG A, AEMBSS F  HE Ba eA           . EGEK KEK   I
+                                              CLHEAADH  HK  BARE BIAS faiterae     Aa  A "nie 康Po
+4.2 紫难场所设施设备ea vic 据其人的功能进行配置,同时综合考虑不同地区气候特点、Pen ee Cet rte ee  eee. ae
+SF EOE                                  )                                          Wy 2" 27 2a
+4.3BE CEA   4 FER0 9 MESHa BkeBTL 20    We 6PAI SeaSAS, « LARA全>  5hZSDA <i CH   He5
+4.4 室外型避难By I       Ee Eh A SMS A  ia AES  HK  (i   itl Fr.BB AE     DY AE
+
+4.5 综合性避难    场所 宜考虑多灾种或防灾、防疫、防空功能兼用等需求,配置 满足多灾种Ve FG
+需要的设施谈备及物资。
+4.6 单一性 避难场所家考虑  满足单灾种应急避难或单项用途所需的设施   设备  静物资。
+4.7  特定避难  芯所按  其特定功能需求配置相应的设施设备及物资。
+4.8 省级市 级.届级.乡镇 噬道)级.村(社区) 级避难场所除了根据避难场所类型 人功能区设置和功能
+需求等配置基本设施设备及      物资  立满足体现分级管护和应急避难           服 务保障的需要。
+4.9 物资配置宜采用避难场所自身       实物 储备.协议储备和救宽物资调配相结众的方式进行配置 。对于
+不宜大量存储和不易长期保丰的物资,主要                  通过                                协议 僵短和救灾物资   调配 相结合的方式满足需要。
+
+5 功能设置与配置要求
+
+
+5.1 功能设置
+
+
+
+
+
+                                                                                                                                                                                                                                    、  避难场所根据规划和功能设计,应设置满足应急避难需求的必要功能区,选择应急集散、应急宿住
+指挥管理、医疗救治、防疫隔离、物资储备.餐饮服务.清洁铀洗、垃圾储运文体活动.临时教学`公共服
+务,应急停车.直升机起降,应急供电应急供水,应急排污,应急消防,应急通风.应急供暖.应急通道   BE
+
+                                                                                                                                   3
+
+YJ/T 26—2024
+
+
+
+
+
+                                                                                                                                                                     。全保卫、抢修抢建.无障碍.标志标识等中的相应设施设备及物资进行配置
+
+5.2 配置要求
+5.2.1 应急集散
+  为应急吉难人员提供集中 肚队和芒散转移等应急集散功能,设置竹应的建筑与场地等设施,配置桌
+椅板使、饮用水.方便食品钱级备及物资
+5.2.2 应急宿住
+PR  BEDE为应急吉难需员提供应冤宿住功能,设置用于宿住的建筑与场地、降油鼓供取暖千设RAS  Oi Ha eae A DYE                    施,配置帐篷、
+
+5.2.3 指挥管理
+  为应复指挥和理人员提供指摊铺得的ff交合定、中控室` 通信、信息4 Se CLos
+
+       a)/                                                                                       Jue  MEE IH FT YY) SE SE      JHER 应覆盖整个避    Pi ML                WV. 4d ant
+ Mmave prsre eee   can) meVane aaaaei
+5.24  Brae   人        \   th   iGi  ricate   ASURE  pe aH   2h 以       Is  oF BEE  AR aRTLE  BE       FS =  FF 38 he 28  Hh       BRINE. FRE   但不限开
+                 咯 。医疗点或医疗室守设置在避难场所内或太所局史    A HR oc Fd  2S HE:
+             b))  和垃最收集设施;                                                                            ), 2 ee             Ai  PE BOSE MESH JT I epA ae
+5.2.5  PRE               | aS  BS OF
+     Hy  AERIS EAT EEE By ED PE  5 ABE EOS eS SFL «EV: BE  AH AR
+SiSA  BROIYE
+
+5.2.6 WARE
+15 Ay “1Be SIREFYLEAByME Sp     Wa YE AiVE AeMRSHE,  WySL BEBRB AiWU  ASA PETa STEA AERSL,ES  PT IE ERATACBeNY BEDE.物资A VE. 存储
+体要求包括但不限       Witt:
+     a) RATETCH  RM  AG   500M   900 g 食品的标准进攻储备;
+     b) 医疗药品.器材宜援网2% 受伤者比率 的需东时进行储备。
+5.2.7 ”餐饮服务
+  为应急吉难人员提供餐饮服务功能,设置厨房.就餐区、炉灶、训饪等设施,配置餐桌椅、洗消设备、
+加工设备、保鲜设备、餐车.食品.餐饮用具等设备及物资。
+
+5.2.8 清洁庙洗
+  为应急吉难人员提供清洁鳃洗功能,设置鳃洗室淋浴 房固定( 含暗坑式) 或活动厕所等设施,配置
+
+  4
+
+YJ/T 26—2024
+
+洗澈用品.厕所清扫用具、卫生用品等设备及物资。具体要求包括但不限于以下方面，
+     a) 固定(         含暗坑 式) 耐所应具备冲水功能,并附设或单独设置化类池，;
+     b) 活动厕所可结合当地救灾物资储备情况,进行实物储备或协议储备;
+     c) “男女厕所坑位数量比例应按La              a    多天王过不小于可容纳避难人数的2%
+     d) 室内厕所宣设在避难场所纤册口附近,室外厕所宜位 于博多宿住区域下风向30 m~50 m。
+5.2.9 垃圾储运
+  实现避难场所垃 颖俐时存储秋里运功能,设置固定垃圾站、垃殉 移集点.过 吏晒垃圾车等设施,配
+置垃圾清扫工具、志汲袋等设短及物资。 具体要求包括但 不限于以下方
+     a) “室外型声所的垃拔储运设施应位于应急宿住区下风向  EB KR   Bm. 以上距离
+     b) 应急扬能区出怖口或附近宜设置垃圾箱, 医疗救治区宜单独设置应领泣圾储过设施。
+
+5.2.10  文体活动
+器为应揽避难人侍提供文化体育酒缠nee RUE                ah  ahMG I  材   SCUBAA A WLLHA FRA  ME   I OR        5 AH  Jes EMRYE
+5.2.11 临时教学   f                                      | |
+ 蝴
+a 固难学瞩提供临时教学服务   Be  aa                    al is Bot 3  a 6            «
+5.2.12 ee ea    |    HARES          He 2 i  Ne
+ 应公共服务急避牙和            |                             |eS Pa  aa人员提供入共服ee   ee          , 设 ah    vindesEAs agianeee 洗衣大开水cee ee
+物资。           Ss B= ZZ
+5.2.13 Mae       == fs 全
+  实现避难场所应 急车辆停放已能PE  Ae AP SIFFea:HL           HN SC   ES  it    A
+#8HH) 20 FES  ARE. ARSE  EAE  SE Pri
+     a)         EA      AEE Hi Spa 1  VE BEE A FESR ME  JR VAT  09 EEA, 4 AL FSR    3H  PG500m. 范围内
+       AE     MEA
+     b) A ICA1 Raa Bee A  SLFE
+
+5.2.14 BARB
+ BUIRE ME JF EL              PAIL 2WED)   SE  BE TT BE ETT WL ke WE AY 2            wg  RESH.BEANT BE
+备及物资,停机坪设置应夭合  MH 501                                  3°PR                    HLL  BER
+
+5.2.15  应急供电
+  实现避难场所应急供电功能,设置 多中评辣全  三索 绽蜂天阳能供电系统等设施,配置固定式或移动
+式柴油发电机、充电器.充电宝.柴油等设备及物资。具体要求包括但不限于以下方面，
+     a) “采用固定式柴油发电机时,应设置柴油发电机房且应符合GB 55037 的相关规定,柴油发电机
+    宣安装在配电房附近,应远离人员宿住区.指挥区.医疗区As
+     b) 采用移动式柴油发电机时,可不设置柴油发电机房,但应在发电机工作点配置灭火器材, 预贸
+     接地端子;
+
+                                                                                                                                  5
+
+YJ/T 26—2024
+
+     c) 应急供电应首先满足避难场所内关键负荷用电需求;
+       d)， 供发电设施应采取防触电、防雷击保护设施。
+
+5.2.16 ”应急供水
+  实现避难场所应急供水功能.亨枉2 种或2 种以上的应急任用 称设施,包括但不限于供水管网应
+急储水池、应急水井 等,并根据震求配置应急水箱痊    (滤 )水器.供水车 福装水、桶装水等设备及物资。
+具体要求包括但不限于出怀方面，
+     a) ”应急储水设史设备的储水芋应不低于3 天饮用水和基本    钴 酒用水的参量之和,饮用水应符合
+       GB 5749l的要求;
+     b)  应按照每250  少设置        1 处取水点,每100 人至少设置1                                                                                             KIER.
+
+5.2. 17 BARES
+  实现避蕉场所炭妥排污功能,设置排污管网.污水井.生活污水集水池、化类酒等设施寅置污水吸
+5.2.18)BERRI.MAB                                                                                                                                                                                                                                                                                                     ; a 网
+                                       ps"
+ Ln PIF Ws     RE  BH2 eeMA A A IHBMA     IN Bi ik  fh eB   25 We SPAREe535(8    RG  BE RIB  IC
+Se ee aeeede   Pi  i
+     HMESP 9 py   CE ae Sey weit ADH  ICH   HE                                   :
+    ae lee  WR MM
+5.2.19)  RAIA      i  vf ss 二 实现避难场记应急通风功   ge i a  2:                                                          A    AF ie REE HAL HA 、空气净化设备
+
+ae. i Medi  PSS
+   1  UL RE MSI J,RE WE:  « RP WO A  OE ESS rnPALES eB AO
+物资。
+
+5.2.21  应急通道
+  实现避难场所人秽玉散、车辆通行功能,设置场所外朴散道路,场所内玻散通禾等设施,配置交通指
+挥,移动式交通信号装置 三设备,并  根据 向套服 务保障需要配       续 受全警戒带 任名态散标志灯、发(反) 光
+标记等物资。具体要求包括利还限于以下方面:
+     a) “加难场所外下散道路宜员 二通道.次通道支  道和   得置分级设置,满足人员和车辆通行
+     要求;
+     b) 加难场所内琉散通道应连通避难场所的各功能区.主要设施和和避难建筑。
+
+5.2.22 BERD
+  实现避难场所安全保卫功能,设置防护栏.安防系统、警务室、.治安岗亭等设施,配置治安维护器械、
+保安器械等设备及物资。
+
+  6
+
+YJ/T 26—2024
+
+
+
+5.2.23 抢修抢建
+
+
+                                                                        五  实现避难场所抢修抢建功能,设置工程车等设施,配置维护修缮设备.抢修恢复设备、铁铁锤子`
+金工具等设备及物资。
+
+5.2.24 无障碍
+
+  实现避难场所无障碍动能,结合场 碾凋各类设施,设置  无二三通道.无障 往而所等设施,配置轮椅、
+支撑扶手、防护栏   等谈 备及物资,千尖无障碍设施应符合GB 50763                                        AOR IE BER
+
+5.2.25 标志标
+
+  实现避难饭所内外  您置方向. 路线等标志标识功能,设置标志、标识等 设秩,配置必难场所主标志、
+功能区标志 属作施设备狼志、场所内外朴散通道及道路标志、场所功能布局图   等误 涂及物 费。具体要求
+包括但不 限于以下方面:
+  站        tt     TA               i  UE DG i      20  Mie    en    A, AEE PR 标ha
+     b)   ee    sidan ron 芒散这路 办
+         /SREMESHBR ABEBE  A i           £1 ib   Ae  PRINT HE BEGRE WE 1m BE Eb a DhA          A                co) a, a fT    避难场所内的功能   因应       fe Wes I    区的昌黎位置宜设置功能有局图;
+         A) 避难场所内的设施讽           备
+gee A 应           i tsioR a“tet    (UN        \ee AY    SE: JS oeSRE Sy|RH, i NAARBE 2  Ta aa   ME  ag BE    iE DU  AE DX AL EL HH A BD
+BECBE ELREO Ad:     SS  OEE  OBE
+     a)  peraaaeB45ACK Sat  BN  EL 51 2)    FEE   A WWa   ig BEY, SARE  IL (EY.A   OXSaBBBE A)RALSE
+                    5 GS POE TER
+     b)  Br              EP    Pi  BRE I  J  Fe HE I SSL   09  BL eS  A KS 3 A,SE
+             fie aC    ASE  HSL pe  HE
+     c)   ACHRATER  GE BI PF  RARE EI JT WNL FS A A Bb HE TE ME IT RG  9 eA; .度假和村和民宿等设施
+     设备及物资。
+
+6.1.2 市级避难场所
+  根据短期.长期避难场所 号置. 管护和本地区驮葡采市级行政区域 店名避难需要,确定功能区和设
+施设备及物资配置,具体要求    包括;
+     a) “新建.改造和指定的市级避难       场 斤辣纲重 更生腕晰织配置,应依据避难场所规划要求,满足本
+    市级行政区域或相邻市级行政区域发生突发事件或需要应急避难的其他事件时,本地区避难
+    人员紧急避险和避难安置需求,以及跨本市级行政区域避难人员转移安置需求;
+     b) 新建的市级避难场所应按照规划设计的城镇地区的室内型或室外 型.综合性或单一性的短期
+    和长期避难场所的应急避难功能配置设施设备及物资;
+     c) 改造和指定的市级室内型避难场所应充分利用或补充完善所依托的旅游酒店.度假村和民宿
+
+                                                                                                                                                                                                                                                                    if
+
+YJ/T 26—2024
+
+     SHLD  A BOD YE  5 3  Sh HOLE ME SH BT OE Se  EPR UK PE 3p  ZS Dd SF DEAT BLE BL A BE
+6. 1.3 ”县级避难场所
+  根据紧急.短期.长期避难场所配置    , 简护肌       谭 汪加唤驳   路 水县级行政区域应急避难需要,确定功能区
+和设施设备及物资配置,具休要求 鼻用;
+     a) “新建.改造和指定的厂级避难场所 的设施岗备及物资配置,应代矣夫难场所规划要求,满足本
+    县级行政区域 或租邻县级行政医基发生突发事件或需要应急避难醒其他事件时,本地区避难
+       A GK SR                     AASBME Zee  GOR»  WL DBS A EB AK   SORRELL    AG OR
+     b)  BrHAEB  Re te3       48 SE SA  S A SS               Pe   as PRN 2   eB HE
+     6)<a  I 4   ae FF eM   ER LDL     BR
+  Seve sa)  Cea  ss ave Mr iPe Sed weed  oh ace   a) Cpe
+                                    ABE   HL DE  Sp DY  BE  Yb PRY SRE ME SH  BIT te PR SE Dy ZS  Bed EE TT  BB
+6. 1.4 SeEy iE) A   ake HEHBT A.                                                                  ,确  根据紧急、短fetid am   HTX    BeBe  Ae  Siti CEL) RAT WL SA  SRE MG
+
+    Ri EA    2  by 7           at  ak 2   道级行政域发生突发事保或需要应急避
+
+       SRE we  ASUEHEBt a                                     Mh    避难 2易所的He  ae i  Mi                   、短期和长期
+  eee     应龟溃难功能配置设施设入肥fis(HN                                    )         Crier. Cont  a ue ae 1、民福学校、
+ TU  ae   ees ee eee  paragon
+    备及物资配置
+
+      全6.1.5                      。                     |   ~—=  Bas  Bes     特(社区   种避难场所了全   ARR BA. .短期避难场所配置. 管护独未科全ES区天簿利雹全区) 应急吉难需要,确定 切能区和设
+
+
+     a)    新疆改造和雅定的村(社区) 级避难场所的设施设备及物资配置,应做独避难场所规划要求，
+    满足 性村(社区          吕周边地区发生突发事件或需要应急避难的其他习什时,本竺(社区) 避难人
+   员紧急如险                       夺需求           和吉难罕置需求,以及周边村(社区) 避难人员转移安
+     b)    新建的村勋区) 避难责所应按照规划设计的室内型或室外型 人革合 性的紧急和短期避难场所
+ 的      应急避难项 能配置设施性备及物资;
+     c) 改造        和指定的村全8区) 室内型有 壳者驱叫便利时 勤条充完善所  依据乓旅游酒店民宿.学校.村
+ (社区       )办公用房等设诊谈备及物资,室外型避难场所  优先选芋停车场和公园等进行设施设备
+     及物资配置。
+6.2 ”分类配置
+
+6.   2.                             1    紧急避难场所
+  紧急避难场所应设置应急集散区.指挥管理区、医疗救治区,物资储备区清洁旺洗区.垃圾储运区、
+应急停车区等功能区,并配置保障功能区基本功能和应急供电、应急供水、应急消防、应急通风、应急供
+
+  8
+
+YJ/T 26—2024
+
+WBE .应急通道,抢修抢建.无障碍.标志标识等需要的设施设备及物资。可根据场所空间类型.总体功能
+定位,适当增减功能区和相关设施设备及物资。设施设备配置参考清单见附录A, 物资配置参考清单见
+附录B。
+
+6.2.2 短期避难场所
+  应在紧急避难场所功能医绥置的基础上   ,增设  应急宿住区BIE NPR 餐饮服务区等功能区,并在
+紧急避难场所设施设备丽物资配置的基 栅于      , 增配保障功能区鞠宁功能和应 芒排污.安全保卫等需要的
+设施设备及物资。可  腿据场所空倒关 型.总体功能定位,适当增减芒  通区和相关 讽施设备及物资。设施
+设备配置参考清单网附录A 物资配置参考清单见附录B。
+
+6.2.3 长期避难场所
+
+  在短期避难场所 现能区设置的基础上,增设文体活动区,临时教学区.公共服务区.直菠机起降区等
+功能区,并移配保障 大能区基本功能需要的设施设备及物资。可根据场所空间类  型,总体基能  定位, 适
+当增减功能区和相葡设施设备及物资串纲记识贸醒夺宪沽清单见附录A,物资配置参考清昌见
+  eT                 附录B。                        Way  ia    ui                   iy            ((4(07)  1   WN?
+                                     (人                      及      人 NS                                                                                                                                                                                                                        \   "MtMp   vi i
+       Wy 人\)  00 NGN
+ A
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |  业    Mh)   ROAR   OOOR   IKON
+       "hth)   )))\UNAS
+             Wh  NZ7   全
+            中{(\)  <=(=         二一=
+
+
+
+
+
+                                                                                                                                  9
+
+YJ/T 26—2024
+
+
+
+
+
+                        附 录  A
+
+
+             紧急.短期  骨应急避难场所设施设备     配置  参考清单
+
+   表A. 1 提供了紧急.短期& 长期应急避难场 夯涡施设备配置参考清单
+
+              mA.1  紧急    A .长期应急避难场所设施设备配置   参考     清单
+
+区LV
+
+       y tf   |  ve | we | ve |  me [we |
+                           HY  y     neeld sacSON    WA)| —_— \ La
+   2                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |            aecisah Se Hb.  Re  |Nt   any三      |                   F                                                                                                                                                                               aoe Oseme i ie |  AE    erst   ec:
+          Oy   | UM    Uy, |a
+
+
+
+
+
+                         bt:
+                                                                                                                                                                                                                                                                                                             |                                  j  AN                   办公SE                                                                  .  it
+                                                                                ai.               ME     UE   BL.  |     oy    ZS  ae. He  RS |    PE BL.LM
+                      、扩音|eee |b  alee
+   些挥   |      申7 扬声器   区 管             、视等     ee"i METER.发|SBRBEi i2:  tal ASWee急通信   用&           Oe                路OE            == orePR 6 Seeen ed  eee      全                                                            |      设备 展给设
+                   f | RE                  se’  pile                ioS SSS eeEEi ea            oePa ae
+                 |               |
+      \                 医疗急救箱、         下疗和急救箱、                       临时医疗点`.独| 自动体外除| atsRe a ate J  a  1  ob we
+   4  AK         医疗急救箱等| 立垃圾收集设| MRE CAED), | oeBERR We EU | AS (AED),OF
+                                       机、医用|        it   EKAk                     BL.        四   »      施.供水点等 呼吸Poe:                4                                                气等   BE FA                    司         >  |                   多|
+
+
+    本 区                                                                                                                   了                          es
+  物资储|储备库、分|SSsscBe                                                                           Art aweeo  | aga     te |储备ee库、分发点| 搬运设备、储
+  备区| 发点等| 各货架等|等| 备货六等| 等       备货架竺
+                        ee ee         ae as
+ ，|餐饮服                 厨房.就餐区、炉| 设备,加工设         设备.加工设
+   务区                     直、训钙设施等| 备、保鲜设|全     备、保鲜设备、                                 备、餐车等           餐车等
+
+
+
+  10
+
+YJ/T 26                                                                                    一2024
+
+
+
+               表A.1                                       (续)
+
+
+                  Ro 要 求
+oe 功能区及eas          紧急 得难场所“天 =    所其  im 长期避难场所
+         a         4 me                         7”           : PP—                                                                                                                                                                                                                                                            cy      | ikDERE q = aa WS、| 洗注设备2    、淋
+                              winds           清扫设备等
+      Bi  Bit (全  固定垃圾站点、|垃圾栖、垃圾|DR  ee A  areA    Se
+   zx            |@    4       垃圾收集点等| 车竺    se es  Vge8
+
+                  ar                                                                             架fat
+
+                                                                                                                                                                                                          .    AL BL             |                            yf |                                     人                  |            备
+                                                                                                                                                                                                                                         }                |
+  es  es
+   \|)Sees Ce
+   |
+ai                                                                                                                                                                                                                                         |                 FF |  FL BEARR4.
+
+
+            OGA                                                                                           1
+ 13   -_        Ft. ; a                   Soa     |BE  ti    主轴       设备4.38 iF BE
+
+  a        停机坪等
+                能供电|柴油发电机、| 多路电加供电/Ge aOR Om fe  OE 油发电机、                                    WW,                   ask      BE m4H         xe                                    i   统或太阳多路电网供电系
+ 15 = ~— ee 、照 系统.发电装置、|seem |Peely 6  oe i OR
+     a              LOPS eae                                      ne” Ayey   Aes
+       置等
+                                                        |                      多|
+       seein is,Sie Tee) fae  boon us me  CD
+ 16  ree,    | 应急储水|                     RS         | To       aa ge |RESOK AI   ay| HESKA
+  |g   | Jee地、应急水|CaBSe | AOL ASAKFS     "espn水 eg |(ED7K BE. th      水点等“|供水车等                             ial 机、BADkk 4  |gn                                                                                                                                                         | BLKA供水车等
+
+ 17 应急排    排污管网.污水|污水吸运设|PERM ||污水吸运设备
+   =                   并.化关池等   aM     井.生活污水集等kM  AES
+
+
+
+                                                                                                                           11
+
+YJ/T 26一2024
+
+
+
+                        表  A.    1  ( 续)
+
+ai  紧急加难场所ai       长期避难场所
+
+                                  la    PP           7                            r
+                                                                                                                                                                        灭             灾自动报警系ma KTCait&
+   LA,   oe ieee OY HD e+ X |soya8. a
+CCL)8                      Zoe  ae      os    oy | 车、消防防护| 呈                  |  | 车、消防防护     | 5                                                               A  iy OE AE   | 消火栓消防站、|  ag  | DEE  HET
+           Cis 消防    Pe              水池、消防| 材等        ooae                     水井、消防通道       ahik防SIH  BTJPANae
+
+  19         fg |Hah   eee  ee NN  ig FH  | ccape      salty     |                              QL. HE      |  5            ith             riHEPE)  th   as      Me 人ON   [Basco te 排放管道等      VES  Win
+       ar    Wk)  nk                    “se
+                                                                        &
+                                                                                                                                                                                                                                                                                                         |    eye                           i 2  |e       a:  Pho    geupeerass   sek RE
+
+                                                                                                                                                                                       ’                                                                                                                                                                                 |                                                    5                                                         (一  台一出   | ioNa                              y 急通ee 2  21           RS| 3 nae CN式交通信|BHiSTteaPNB He  |feaBkee PBa     Ee       Aeeese ee  sb  0 动NE
+  22       本                                 Ht      —— ir foeEe  beeLe  faeeae    | 量                        eee  ee —ee
+                  eS   =  Ae | Pr re
+  23  Py ee   eehth        18 恢复  |                    fi  40 1 SE)工程车等       4 HOE RSL  | 工程车等
+              设备等             设备等             Bes
+                  me   aN
+  oa  | sepeemp   | >soPtr   pee ag         MAE MC AER “|| 障碍厕所等无障碍通道、无|ARR | Se MO 27] HeBkHE等 HR                     he 防护栏等          手、防护栏等             |B WA 手、防护栏
+
+              避难场所主标        on          和避难场所主标   NSWWE  __lae®                                     K fr          oe a           志、功能区标
+  25 |标志标|识    标志,标识| 志\设证                s   公       | 标志,标识设施|  。     -国史| 标志,标识设施| 志,、设施设备        设施等   标志、场      所    ar  等  标志、场所内
+              外朴散通道及              mie ae          外疏散通道及
+              道路标志等                  eee                    1          道路标志等
+
+
+
+
+
+  12
+
+YJ/T 26                                                                                    一2024
+
+
+
+
+                                                  Mt 录  B
+
+
+      eT  ett apes ea
+
+ 表B. 1 HET Ae  AHi a a ES      Hac esYTA
+
+                 B.1  Aa. KAMARA WARASS
+
+Tiegh  [afry   venas —[ankrenasse oe    [goals被得      We si iCBm
+
+
+
+
+
+                                                                                                                                                                                                                                                    人                                                                                                                                            }ENF Le TL    a
+   |           baaeby              94  mcs2         ZI   nna ‘+=  wi eene aR                                                                                                                                                    | Asti2     A + 24     A)  ydWIIoh                           S  ime  1]                 2)  an +2          yA     iim       、
+              “ti 、血精1      ie            LBA
+FeTesiLoseyi        SN    peiBy          ee    |      Sh  户用品等卫生防疫消bia 等|RA SEYani      Paani     一            ee  ee ee oe上     |
+               eat  ats  ae  Pee ee
+
+7  ae eeCSET: Ca, Ci — RECY Cer coe
+hiBefaaene NeweyenEy[aawenmman A 4[aghuxmaeld|Es, Sn,  ae
+
+
+
+   _[uannexnathrf asus |                    [aawnaxnae
+                                        灭火器材、消防防护服、消防                                                                                                                    ，  |    灭火器材、消防防护服、消防
+
+
+
+
+
+                                                                                                                        13
+
+YJ/T 26        一2024
+
+
+                             表B.1  ( 续)
+
+ peng |功能区及功能
+    a ee|  EES
+                       应急通风相关用品等“和     |  5 A
+                                                                              WP a ceepot  WeSeoe2  oe
+
+Ese  ow cca eeeeTI
+   人Oy     NINOS                       BC)     人NCO)  HIS                                        ny)     User?       NK 0 LK
+       fA  SI, AM
+                                                                                DSSCODLKSSACUNIAOTOINCASOLCRECCOCCODDIECCDCh)
+      Wy                        pnKt                (\\Wh,                                                                      ))  JUNaNAAI
+
+    a) Ss
+
+
+
+
+
+                                                                       (\)(( =  7 和
+
+
+
+
+
+  14
+
+YJ/T 26一2024
+
+
+
+
+           参考 文 献
+
+[1]  GB/T 18883一2022 ”室内           空气     质量
+[2]  GB 21734一2008  Hh PMP SRE MESA AT 场址及配套设施
+[3]  GB/T 33744一20  地震应急避难场所运行管理指南
+[4]  GB/T 356242017 ”城镇应 急用难场所通用我
+[5]  GB 550282022 ”特丈认施工程项目规范
+
+
+
+
+
+                                                             \(\)           MAND   IMAC        SC (\ (00 )7)))7
+
+
+
+
+
+                                                                                                             16
+
+ICS  13. 200
+CCS A 90
+
+
+中华人民共和国应急管理行aa     —  业标准一«~f
+
+
+                                                YJ/T 27—2024
+
+
+
+
+
+    DY ts $1815 ORR AE 7) EAN SE
+
+
+           Specification of emergency command communication support
+
+                               capability construction
+
+
+
+
+
+2024-02-29 发布                                               2024-06-01 实施
+
+
+        中华人民共和国应急管理部  发A
+
+YJ/T 27一2024
+
+
+
+                    A   次
+
+
+WU  weer awonsrrnnwrerresaes Se. Ceeee  eee |||
+
+
+
+
+A AWGGB  ee Man ee ceceaMeee cen ceeeee nee cence  nesses een eneneeceneeseeasecescnsesensesertMbereseesestiberssesesseneteeee2
+
+
+
+
+
+  能 方要求
+                         ph  分“AS     ee 36  5.3    MenWK AHEMdl. “3   7. 语音real                              oetena 47 i he   le ily oo
+
+   8.  宽带通信…………… 四      | 人全全5
+
+
+
+
+
+  9.2      RIB    HE  Cy  le  Set FG FET  PE HE BRED ELRN
+  ORR    MEET:  WEECEL URLCA ork a eeeeceeeeceeeeeeeeeeeey    erence’    _Soneneerereeeae:|
+
+
+
+
+
+  10.1 装备建设pp      EO”  LOTTO  ere
+  10.2 装备储备:PN                                         9
+
+
+
+
+  11.3 联动机制和9
+
+1S |Sk3   ce eeom  C0
+
+                                                                                                                                                              I
+
+YJ/T 27一2024
+
+  18,1. SPUR PPPES IER   o6« nos cesmvonsmnnasavurniommmmnmnnananianmamnmmnnsasmne  TE
+
+
+附录B (资料性) 应急指挥通信保障 装备目 15
+附录C (资料性) 应急指挥通  匿能力评估指标.PP 8
+
+
+
+
+
+       LAN)人NANCCONNYCLLANN NA全
+                                                                                                       f}                                              人人IKONESOYIKODIACODINAKCCOACCNOTED NCEU  NLA)                                             代          NYLCAOTACOSCAODDIKCODDIKANCCOLOYINYDIADYLEDDICK   ONAN                     从    AN)       ))CMDDLCAQRDDINHUNG) (\1)\)\
+                                                                                                                               (  m/))(\}                           JU 人ANAL()))) 人人   NACL    |\(())( DA(NM(()))(U) 从)NM
+   六 ON 天)
+                       让     (1)    DDN)    DDSI
+                                                             ((\              )\)\y       ULD)NNC      NAN NON
+
+                                 人     ea)      AA)          DDILANVDASKOLAPIAEDDADDDICANUICHYDINCHAANC     OITA                                                                                                      }      yi)        i) )/(             AMAVTICDDIYROYANTEXOLAZAQOYTAOTIEDNICCCUDDLEC                                                                                                                                                                                                   AND)
+                                          )))\NC       WOK     x) (( AUDMY                                                ((()}NA      (4)LAY)())(\¢      AYIA人人4)
+
+        人        UDCANNAANNNLNAL
+                                    NN)mi{\}}2\                                                                                                                                                                                                                                                                                                                                                     Bf) NAN7K )  一一<   一一一ER  一一ES
+                                      {1}(AL              \\\\)VATA)((('\)        ) aeSSS一   See一———  FS_ B=
+
+
+                      (人       ———————    人RE  ——
+
+                                                                     XOvIAye,  一一一      _—  一
+
+
+
+
+
+ I
+
+YJ/T 27—2024
+
+
+
+              前     OB
+
+
+  本文件按照GB/T 1. 120200 br   ET PESSLAR  sas   PG              SC EB 2  AD a BL)I az
+起草。
+  请注意本文件的某些内容可能   涉及 专利,本文件的发布 机梅匈承担识别  专利  的责任。
+ 本文件由中华大民共和国 应急管理部提出,科技和信息化司业务  管理,政策渍规司统筹管理。
+  本文件由全国应急管理演减灾救灾标准化技术委员会(SACVTC  30A 玻术归口 及咨询。
+  本文件起幕单位:应 阁管理部大数据中心.中国消防救援学院.国家消 静救援局呈肃省应急管理
+厅、成都市救援及减灾朱术中心.西安电子科技大学。
+  本文      作证 要起   草从                 : 房玉东、`马 辉、.袁芍、耿团团、.李俊、梁冬 冬`.梁云杰、 韩朴邓新开A崔斌、尹晶、
+BH EWS  EEE  —
+
+
+
+                                               (中                          \
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |                ，a a A
+
+ »                                                                                                                                   |    HN  My
+       i                              |              i TAN       )           ‘       M
+     QAR
+       ,
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                       Ill
+
+YJ/T 27一2024
+
+
+        应急指挥通信保障能力建设规范
+
+
+
+1 范围
+
+
+  本文件确立了应急 蓝挥通信保障建设原则、建设内容守建设体系,规定了通信网络.技术手段、
+保障力量建设.装备建设与储备 其及相关制度建设的要求,描述了应急 指挥通 信保障能力评估内容及方法。
+  本文件适用重各级 应急管理部门应急指挥通信保障能力建设。
+
+2  规范性引有 到文件
+  本     文件 没有规范性引用文件。Ga
+   列术语和定义适用于本文ys
+
+   急指挥   emergency     and
+ a3.2             BE ICECRADLE|                                           | 筹协        让
+    信保障communication su       t
+  De es  ae Ce
+                          和两从
+3.3           ne     ae i (e006 (A \ "2 2
+  处(BiBIS RP REDD   ent ency  aaamand communication support capability                                                   ,为灾害    置灾害事tL Ee kA  BA EB eB LC 5    此同作用
+
+
+3.4
+
+  指挥中        command      center
+处置各类灾害事故 的指挥部。
+    注: 指挥  中心      是 应急救援的指挥平台.信息中枢,协调机构。
+
+3.5
+   现场指挥部on-site command.    center
+  根据灾害事故   救援  需要«FPR                   DOG   SE IBATS FE  Ad ol  SY FP PE      SOR     VASFH IT,
+    注: 现场指挥部主要依托所和 在地区应急管理部   门<国家 综合性消防救援队伍a)Be  “AE  AE 9?   OB HE BT  ETE.
+
+3.6
+  空中骨干节点   air backbone node
+  依托大型长航时无人机搭载宽带自组网.窄带数字集群.卫星等通信载荷构建的空中中继节点。
+
+8.7)
+ 地面骨干节点ground backbone node
+  基于大中型通信指挥车建设,融合集成宽带自组网基站、罕带数字集群基站、卫星通信装备、微波散
+射设备`. 无人机边缘云(车载服务器) 等硬件设备以及相关信息化系统建设的地面通信节点。
+
+                                                                                                                                                                                                                                                                                                                                                                                                        At
+
+YJ/T 27一2024
+
+
+3.8
+   前突侦察”forward reconnaissance
+  灾害发生以后,由指定侦察队伍第一时间赶赴灾区目标位 置,对灾情进行侦视探查, 并将灾害信息
+回传至约定指挥机构的活动。
+
+4  缩略语
+
+ 下列缩略语适用于 本文件。
+   ATPC :自动    发      上    3848filCAutomatic Transmit Power Control)
+   B-TrunC;宽带集群通    Broadband Trunking Communication)
+   DNN: 域网络名(Domaan Network Name)
+    LoRa: 远 路离无线电(Long Range Radio)
+    LTE:    3) if HE    Long Term Evolution)
+     NB-IoT        : 4 4  HK(Narrow Band)   fernet|of Things
+    OFDM  ; 4 #5 TE  26 Sil 4} 42 HY                (Coded a Fe ( i    ivision Multiplexing
+      PDE.  S/H  HEF IAEABE (Police   Digital Trin
+                  o@: 公网集群对 讲(Pushifo      over Cellular’
+        QoSs :服务质量(Quality of,  TDMA:时分多址(Ti      Serviision          Wiiple AR| |
+    art   ie i
+5.1  能力建设原则        | on
+及社会面指挥四isi esJ7     EBARETE2:Be DEB BAHESGOR hlFPLEESE SE Hsib elHE IEI AhE
+HE Sc Re AY asKH         As  Ae J aH EH   Fé RBE TH Ht REBAR  设RG EI
+购买服务      等多种形式开展。       二  大大天生
+
+
+5.2.1 指挥协同通信保障能力
+
+ 通过应急战未互联网 黎队伍协同通信、公专网络融合等保障手段,结合大装互派腾合演练等工作
+机制,实现应急救援过程中本级指挥部与其他各级指挥部.各指挥部成     员单 位以及归赂本级指挥部调度
+的专业救援队伍、社会救援队伍  等  救援力量 之间语音、视频数据 的互联互通。
+    注: 应急战术互联网是综洽运用无线通   星通信等新技术所构建的 应急指挥通信 网络,采用骨干网和战术子网
+    相结合的两层网络架检  王撑现场救援各级    指      Ba     BA  Th  119 ih fe.
+
+5.2.2 现场处置通信保障能力
+
+  通过现场网络规划与构建.频率管控. 公专网络融合等保障手段,实现灾害事故救援现场单兵通信、
+队内通信、小区域多队伍协同通信以及现场无人智能装备控制的高效有序。
+
+5.2.3 情报获取通信保障能力
+
+  通过前突侦察,感知网络构建.外部信息调取等保障手段,克服大灾巨灾、“ 断路断网断电?等极端条
+
+  2
+
+YJ/T 27—2024
+
+445 F BAS Fl si (i A 2   «. SEB   FE  RR UG CA BR  ee TO A A    AE  it  AR IE  07
+救援现场环境信息等情报的获取与回传,支撑各级指挥部开展情报处理和辅助决策。
+
+5.2.4 社会面指挥通信保障能力
+
+  与电信运营商等相关单位建羡肇调联动机制,通过天通、. 北SR公用网络等通信手段,形成针对灾情
+速报员、社会救援队伍等社会面放急救援力量的指挥联络能力。
+
+5.3 能力建设体系框架
+
+  应急指挥通信保障能力体系包含应急指挥通信保障能力建设要求甸能力要求分级.通信网络.技术
+手段、保障力量建设.装备建设与储备、制度机制建设,能力评估等内 容。应急指挥通信保障能力建设体
+系框架    见图
+
+                        能力建设要求                          能
+       指挥协同        现场处置        情报获取        社会面指挥      力
+      通信保障能力      通信保障能力                  通信保障能力     评                              通信保障能力
+                                                         估
+
+                        能力要求分级
+
+
+
+
+                                                           原
+              通信网络              保障力量建设      制度机制建设   则
+            er                       请  售                                                                                                                                                                                                    sy    fs    指挥中心
+
+
+                                                         评
+
+
+
+
+
+                                                                                                                                                                                          =                                              v
+
+                                   教学培训
+
+
+             图1 应急指挥通信保障能力建设体系框架图
+
+6 能力要求分级
+
+  应急指挥 通信保障能齐 按照国家区域中亦` 省` 市县五个层山进行建设,重点保障通信需求
+如下:
+     a) 国家级应急指挥通信保障力量负责统筹上曙时三国 应急指挥通信保障力量和应急通信资源, 重
+    点保障国家应急指 挥总部、国家现场指挥部.领导遂行指挥调度通信需求;
+     b) 区域 中心应急指挥通信保障力量重点保障跨区域救援场景 下现场指挥部搭建.通信骨干节点
+    构建.灾害事故救援现场感知网络构建等指挥调度通信需求;
+     c) 省级应急指挥通信保障力量重点保障本级指挥中心、现场指挥 部.领导遂行指挥调度通信
+
+
+
+
+                                                                                                                                  3
+
+YJ/T 27—2024
+
+     d) 市级应急指挥通信保障力量重点保障本级指挥 中心.现场指挥部指挥调度通信需求;
+     e) 县级应急指挥通信保障力量重点保障灾害事故救援现场通信需求;
+     f) 各级应急指挥通信保障能力要素见表1, 具体能力要素应符合附录A 的要求。
+             表1 Sqee  ee PRE RR
+
+        J  — feosNN
+ 一AAA
+ AAA
+ Ta  NA
+一
+ae
+        Coins oe O  VERE Ve
+maSS       Se
+
+
+  ey Wt
+                                                                                                                                                                                                                                |                                                            | iesTINK    一。，                     F=f =n)@ &    awe
+
+a
+ Agence   (Ngee  Poofetfi
+ oo.onan) Wee Offf sshA
+ Netcc, SS ff MA|fo
+
+
+7 通信网络
+
+7.1 语音指挥通信网络
+
+ 利用罕带集群 、罕带自组网.天通卫星.短波通信等传输技术手段,构建语音指挥通信网络,满足应
+急救援指挥调度业务需求。
+
+  4
+
+YJ/T 27一2024
+
+
+7.2 视频指挥通信网络
+
+  利用宽带自组网.LTE 卫星、微波.5G 切片等传输技术手段,构建视频指挥通信网络,满足应急救
+援视频会商、现场视频回传以及指挥调度等           业务
+
+7.3 救援现场感知网络
+
+   利用LoRa db}       ,      Aa, NB-IoT\R       Ae     fe    fin   Be  ANP Bene  FL  4  £8 fit                   SBE  AY Sb Ai Kise Bk BEER
+建,实现对现场救援态势的实时 感知和数据上传。
+
+7.4 北斗保底指挥网络
+
+  ARGAL SES           FRC     HR SS ,构建应急管理领域北斗指挥通信体系,实现移端 环境王应急指挥保底
+通信。
+88.1 技术 段   有TN
+8.1.1 Rei宽带       ys       自组网
+      iy AA ey   l BUF BIER.  Et 2s                                                  2 NCCES)Bea ZS 2  20  BL   a   AE Hy    ERO, FEEE
+               )  Ex dene  ee 5 5 时\\ FE        Da) ABE         1   fi  HE  FA AN)    Te   10   ,且 数据传输速率不                           ) {30 Mbp: A 时设和Be \\ ol 10 W;     RL  DFDM. TMA. AT ROA FREERI  AE 8
+  See VL CE    a    ae
+     i  ek   | crea le 2oe es
+     1) SC
+              SRI   ea SF 2   ySSSBz _8.1.2                                        SST    LIES        [二一一一一一一一一一一一一
+
+   LTE   者网具有  大并发接和人\ 高速率传输,支持多媒体业务等技术特点,主要 于于保障现场指挥部、
+灾害事故   救援现场等 热点区域宽带网络信号覆盖,可支持集群多媒体业务和  分组数据       传输  业务,满足现
+
+     a)  采用CGSA 或了B-    C 组织制定的LTE 技术标准,依托微波  频段电磁波 和构建宽带无线通信
+  集群专网;
+     b) 支持数据 传输速率下行峰秆下低于100 Mbps、上      行甩  低于50 Mbp
+     c) 具备低时延.广域桥关高速移动件强等能
+     d) 支持北斗等定位及授时 服务系统;
+     e) 具备灵活机动组网能力,支持         3    组网   绷网等多种形式组网。
+
+8.1.3 微波宽带专网
+
+  微波宽带专网利用微波定向传输技术构建专用宽带链 路,具有灵活组 网,大带宽、低时延等技术特
+点,主要用于灾害事故救援过程中高速大带宽数据传输,可支持分组数据业务、多媒体视频流业务.语音
+等业务传输。其应具备以下能力，
+
+                                                                                                                                  5
+
+YJ/T 27一2024
+
+     a)  支持数据传输速率不低于200 Mbps,单跳传输距离不低于5 km;
+     b) 支持多跳级联传输,级联后同等信号条件带宽不下降,无额外引入时延;
+     c) 支持快速对准能力。
+
+8.1.4  5G 切片专网
+    5G 切片专网利用运营商5@ 喷切片技术,具有公共无线网络安全包间专网的技术特点,主要用于
+公专融合应急指挥罕带无组泛信网构建      CE Ly   Pe  MIB  AE “8    (gs 其应具备以下能力，
+     a) “采用QoS iE  FEE BEEF  DNN 的软切片技术;
+     b)  支持保障请萌、.视频等雪人碟体信息的回传;
+     c) 支持物联数据、移  避单兵.宽罕融合等业务扩展的需求。
+8.1.5 微波能射通信
+  微波散人后通信利 是对流层对电磁波产生的散射作用进行的超视距通信,具有   撕 席能力   a A
+AERA  SS  THER RRR     。其应具备以下能
+     a)   F430  90 km 点对点  距通is    |
+     Syb) [BeAPEAMIE  4   ny) peae
+
+
+
+                                                                                            (        CUNNING8.1.6 |5  aT  f                   vies
+          PO  单站数据传输| J 行          6 M Atay 40 Mbps;          b)   3cRPA  i 2     A LO
+  . seg  a  8 STC LE  om 全7     d) EM ARLe =    人全
+8.1.7  电大波苇            m 星通信     | | fn       i 全    Kia   [SSJE DeHAEHE scoZINecroST  SL WY BLBRccnaE370 MHz SEE  BS Ol  STEdennTER
+HUARD:
+     a)  依托Kou AVE SRA. aa  wt ke FL   ASP
+     b)  Se  SSB a RR   Jak vy Hs ELI  BEA
+     c) ERT LIESBHA MIES
+
+8.2 sais
+8.2.1  窄带集群通信
+  罕带集群通信利用370 MHz 应急必用顺率*构建应急 指驿么带语音通信网络,主要用于保障灾害
+事故救援过程中的指挥调度。其应具备以下能力，
+     a) 支持PDT 数字集群技术,采用4FSK( 四电平频移键控) 射频调制方法;
+     b)  支持频率范围为372 MHz一376 MHz,382 MHz一386 MHz;
+     c) 支持同频同播组网技术;
+     d) 支持直通.中转、集群等模式
+
+  6
+
+YJ/T 27—2024
+
+     e)  支持通过TP 技术和网络交换技术与公网PoC 系统实现公专融合通信的能力。
+8.2.2 窄带自组网
+  罕带自组网具有结构简单.即开即用.自动组网有较强网络自组织和自盒合能力等技术特点,主要
+用于构建语音传输链路.队伍问通信 量讲信和节点延伸等通信场 晤昌网络建设应符合PDT 标准规范。其应
+具备以下能力，
+     a)  支持至少4 个间隔设备实现链状丰       同 缮二关爱汤      洽 类型的无 线售动组网
+     b)  支持语音.数据等业务功能;
+     c)  支持PDIY/DMR 制式手持终端.车载终端接   入
+     d)  支持370 MHz及和多专用频段;
+     e) KEEI A   LAR IE RESBIEAS
+
+8.2.3 MAIS
+HE J oy19 Dseel. EBS Sabaneta.Eh  A           Fi BlkAPRON FBR),FETAL£9    DLE FLAHED 2
+     a  支持    Hz~30 MHz 的频率
+          bd 支持外适应实时选
+8.2.4 KH mee   |  en天通卫星通信网|      |                                                               bh  sea 备以下 能力:              )     “支持  虽星移动请兰.短信es 于为应急救援快速提供数据通信 等业务，
+  ak  ay  执                                                    cp    Ga      ek  NAAR
+8.2.5)js} dt} Sete          全 \球 )                                                                                                                        7  mm人    三号指挥通信利用北洁号  下是导航系统过有极端条徘十的高精度并位导航授时、得
+pan eae   BEAL 1) EE  Ic   EAE ST NCE  5
+iF                 ORIG FB|     SELL LFen
+     a) 长持采用下斗短报文技术实现信息传征人
+     b)  FS  RAR, Fe WR BE AE .高可靠性等能力，
+     c)   支持  手持、睛长穿戴.车载.机载.船载等多种终端形态。
+
+8.3 物联通信
+
+  物联通信主要媳于灾害事考救援现场构建装备物联感知网络。基诊具备以  形能力;
+     a)  利用LoRa, NB-IoT .ZigEBESS蓝牙等技术实现装置互联的皖线自组风量信，
+     b)  FLAIR WRG  AIR Mas  8.   ok  ae EH
+     c)  SERA BAA  Air AR iE  IIA   EE .大型装备工况信息等物联数据传输能力。
+
+9 保障力量建设
+
+9.1 国家级应急指挥通信保障力量
+  国家级应急指挥通信保障力量应包括部指挥中心通信力量、现场指挥部通信力量和领导遂行保障
+通信力量,主要承担以下任务，
+
+                                                                                                                                  腔
+
+YJ/T 27        一2024
+
+     a) 部指挥中心通信力量,负责应急管理部指挥 中心与各级前后方指挥机构和灾害事故救援现场
+    的通信建立.通信资源协调、信息化支撑等任务;
+     b) “现场指挥部通信力量,负责国家现场指挥部与各级前后方指挥机构和灾害事故救援现场的通
+    信规划.通信建立、通信资源协调.信息化支撑等任务;
+     c) 领导遂行保障通信力量                                       ,负责  嚼国家及应急管理部领导          锋         供  赴灾区途中及救援现场的应急指
+  挥通信保障服务。
+9.2 区域 中心应急  指挥通信保障             力量
+
+  区域中心应急措挥通信保障入量应包括区域中心指挥 中心通信力量 型场 指挥部通信力量.救援现
+场通信力量、领导磋行保障通信力量和教学培训力量,主要承担以下任务，
+     a) 区域噶心指挥中心通信力量,负责区域 中心指挥 中心与各级前后方播 逻机构和灾害事故救援
+   现场的通信建多.信息化支撑等任务;
+     b) 现场指挥部通信力量,负责现场指挥部与各级前后方指挥机构、灾害事故政援现场的通信规
+
+                                                                                                                                                   } Wie\ 通信二iplCO a                    Oe         aee: 让He             ;
+
+     d)   ASLORfH soa i 3 HEB  Ste eta (A  HF 度保障服务，     e)  | REHM  AH  FE  pa ik RE,
+
+9.3   省级应急
+                               ps         指挥通信保障        |   ‖                           |  省级 应急 指挥VS 1  通信保创力  包括  中心通信力量Was 人
+                  a),         OR  FH        ERA                                               iN          的通信       W4SF Fab      rt Ait   eas  与各级前后方指挥机构和灾害事故救援现场
+     b) 现场指挥建立.通信资源H部通信 i Aee NAAR
+  划、通信建立.通信资源协调力量!和负责现wi FE GPE  Hi PATE OLPDE SE ie BAe  BN  IH 9 A   AFF BL     c)         、信化去i  ——_ aa——s     【救援现场通信力量, 负     3 BORDiti (se; = 2
+     di 3 APR RG  Ae Vo  ies 指挥通信保障
+9.4 市 级应急指挥通信保障力量
+
+  市级应急 看挥通信确障力量应包括市指挥中心通信力量、现场指挥部通信  考量.救援现场通信力量
+和前突侦察力量肚要承招以下任务:
+     a)  市指挥中 心通信力别负责市级指挥 中心与省级指挥 中心、.现 场指挥部、.灾 雷事故救援现场的
+    通信建立  Mee TE ES
+     b)  PATS HEADS RDA. he DE                            pd   HE       Sg 4 A HT Js         DPE    BL Bd.He      DE  WR HEBSBAE
+    立.通信资源协调                     PRO ALSE  EY
+     c)  救援现场通信力量,负责  帘害事故救援现场通信建立;
+     d) “前突侦察力量,灾害事故发生后第二时让                                                                                                                  ICT     (FS AUTAR IAL A
+
+9.5 县级应急指挥通信保障力量
+
+  县级应急指挥通信保障力量应包括救援现场通信力量和前突侦察力量,主要承担以下任务，
+     a) “救援现场通信力量,负责灾害事故救援现场通信建立;
+     b) 前突侦察力量,灾害事故发生后第一时间赴灾区开展灾情侦察和情报回传。
+
+  8
+
+YJ/T 27—2024
+
+0.6 应急救援队伍自有通信保障力量
+  应急救援队伍自有通信保障力量主要负责救援队伍途中通信和灾害事故救援现场通信建立。
+
+10 装备建设与储备
+
+
+10.1  装备建设
+
+  装备建设应以能贸建设为目际:在现有装备基础上,合理配备 志急指挥通往装备。附录了给出了
+应急指挥通信保障装备目
+
+10.2 装备储徐
+  应急 指备通信装 络储备应同时考虑大灾巨灾情况下跨区域支援.多队伍协同需求,利用自有装备储
+备.厂商联动等多各形式,对集群对讲、自组网.北斗等关键通信装备进行装备储和
+11                                                                      , Ia
+11.1) BUEHLER应急预              |
+
+   据本级 要项应急预   制   应急指欣   通信 和保障应急预案   ) 明确人员组 成岗位职责&装备配
+障工性灵活11.2  人ia 方案                             |               N   急指挥通信保障力Sale  "   M|   章| NTN旧
+              by,忆，岗位责任制度，    pe a B=     AR Sek aimee,  人> 全全
+     c) 装备操作及维护规范; 2   和关二   研二
+     d)  peZt Pa  HE a
+     e) 性息报关   制度， 人
+     f) 应急响应    制度   ;
+
+     2) wae
+     h) 技术  档案管理制度;
+     i) 安全与梨密制度;
+   j) “救援现场表信保障工作规范;
+     k) “现场指挥 部保障工作规范;
+     1) 指挥中心保障工  禹规范。
+
+11.3 联动机制
+  联动机制包括信息共享机制、会商研判机制 应急救援联动机制.前后方指挥联动机制等。依托联
+动机制形成应急救援合力,提高应急指挥和综合救援能力与效率。
+11.4 ”实战演练
+  建立应急通信保障实战演练制度,提高应急预案的实用性和可操作性,加强应急救援中应急通信保
+
+                                                                                                                                  9
+
+YJ/T 27        一2024
+
+障预案的组织实施,提升各级应急指挥保障力量与队伍间协同通信能力。
+
+12 ”能力评估
+
+12.1 评估内容与指标
+
+    HE FTE ht A AA  UD .省级.市级,县 级五个级别。能力评  按照附录A 的要求开展，
+评估指标要求可参照附果E。
+
+12.2 评估方法
+
+  评估方法包括资料审查    8 日常考核和现场核验等。
+
+
+
+                                         MCANV MOCC(C))NCS ON
+                oth外     AN)UO205)  02)))  “UNAANN
+                                                              ((\yn                                                                                               ( "()\)\\(  NN,ASCONOSDICED) ONA)AUN(0 (nn
+       机            ()/)))          NYCCCDIOLAQOD)DANCING内)))人LN)CCST CO
+        %人WC   JJ)MhWh 人MK)ihWh OTAJJMUN(tN CCDNA
+                     MN,   区人Nt     It)WAN 人人
+             Wy                 yj 人ACTAAAACNy     AS》JAYACCC ODSNC人                                   Nii)  Am‘WY, <=OU= 人上
+
+                             0),  4s SO
+
+
+
+
+
+  10
+
+YJ/T 27—2024
+
+
+
+
+
+                                                 Bt   se  A
+                         (规范性)
+
+
+  应急指挥通信保障能           力要 素应符合表A.1  的规定       。
+
+                 应急指挥通信保障能 为要素
+
+
+          横向匣同联络| 与抗震救灾、防汛抗旱.森林草原防灭火`安观业产、防寅诚灾救灾等议事协
+              能力    调机构成员单位建立必要的通信链路,实现音视频互联互油和信息汇聚
+
+                                                      级指挥   en  ee es ee   等各
+    amd  能    中心以及各现场指挥部( 含国家综合性消防救援队全和专业救弛队伍现场指
+   7  Aerrr          al
+                      seveonteme°    yO eva PAE aS          EASea Se
+                       im is    | 挥通ibFO Fe IE et  BE
+              征稿规划| Sodese sca Neal ea     Hi                        (GUA   PO ae       FE eeOR  I
+                                                                                -   让      DDNGCOCNMCO)NDJRCACANJSACL)NSNL DG      ai
+            SL                        }  OE ti pg  kit HA KALIL      Fe AHL  2S   4   1A  Seu   TS       Go CBEAE 3 BC Jk HL
+            coh   Sb  Oe,  el  4  LA  4                                       Hi (8 A.AL                                                    能 Van      NA IiO0   Nala     lil
+国家乡               7 |fie                              ) 展灾害/一SS于歼救援现场频率资源、卫是资源.通信装答车通信资源协调一BSS  一一BSS
+nen      *   NT  arepepe vc PEER   WA Me  Ja ES) PT 7 EA
+7s信保障     SUIik                                                                                   HET, i一  LE—— a 二汉
+  量          和| ise ea 4      JRE  IDE  2A  AY FEAL AA AIC AEA. GA  ks CEL   Wy MEA PS
+
+    enDs fi,   | 通过信息化系统或联络机制,完成工业和信息化、 袋受.民政BwOKA
+      oS
+                                 es ce   Aa ‘ee eeeeed
+    a                   fi Tetratea  Lae? 奖区三维建模等
+
+          现场感知矣矣| 具备救援人员位置. 生命体征、现 场环蕊.灾情态攒伙多维度感知数据获取
+
+    mE   | PTW   oe Lee Lie meMeetee     宣传能了RICHEET ET ME
+    ee
+   社会面指|ES公网指挥通信RE  aanee   MEET      Ae 9      2 BA ALN. DeISE     挥通信保      sss    通信
+  障能力
+    社会入会应急应急救援| 通过多种通信手段,联络调度社会救援队伍、应急志愿者等社会应急救援          力量指挥调度|能力     力下本
+
+
+                                                                                                                                11
+
+YJ/T 27一2024
+
+
+                             表A.1  ( 续)
+
+ 力量级别        能力要素                  能力要求
+           横向协同联络| 建立与忆区翅竹英季称 鱼队民航 、铁路等相关单位必要的通信链路,实现
+
+                Foy |              Le  ng    LF 45SAE
+                                                                                                                                                                                                                                                                 ec aes)   VRE eau   MY  A                                                                      IE POLI BA  BLS HIE OB DL           a idl         观音视频互联互通和多源数据融合汇于           ce 能力多
+ |保障区域中心后方指挥中心及现场指挥部指所明度、会再狂判;统筹指导指
+        全    挥通信体系构建;开展通信值守联络.信息化系支保障等语人;调度相关保
+                  障力量做好领导遂行保障等工作
+         if PUTTCICeteee tet   tek                                                                        EAE 4 EOE BL
+              能力  A人ae FEA
+    ee   sii ii Ba  Se ALA AO A  Da 8                                                Es  ps Cs hl aeCapen   Hs                             AGS     Mb i
+                                                                                                                                                                      (             Ara HES     s  AAS   TX  TR   BE Ni, 5a             i  lia 障任务 区域中     a  MAN) Sp  () ch  ee
+aa       bh.   NO,  —
+
+      通信 保障a |a CP              2
+                                    生命体征等信息回传        能           ied    a x RY iN 视频通信以及位置.
+            "anti]       YR )He      FJ A 一一UP一一 一Oare  trate  tr
+
+
+                                                i —  SS  aS
+                        scum atte He 据thi—        -一 (AeFa a JiJ  OUSU).， FARE OMT.i             Hy Hak培训、新型;装备  3s             ih
+        放生全三各本三三
+     \     \ 通信装备战时|aBe    成时运维能力        PEE se               wf vi“
+             we  yee  | DEM  Ota    11 | FL IH    ROR OTE  Me AR eB IT
+     HL    er, mes    See  wea  ae  ers ap                         ee tees
+       能力  eA  | 汇聚能力
+
+                                        >  |
+         OUELmL SAE eRpa            OC eee               ee eaeee fea
+                                              i  ae         wi  et 5SSL LO
+ 省级应急| 指挥协同 re.    作出rier区各现场指挥部(ie含国家综蓉  性消防救援队伍,专业救援队伍现场指挥Laeeer
+ 指挥通信| 通信保障              部) 之间的通信会路`  实现音视频互联互通和多源数据融合汇聚
+ 保障力量| 能力          保障省后方指挥中心.省现场指挥部指挥调度.会商研判;统筹指导指挥通
+     指挥                 部保障“| 信体系构建;开展通信值守联络.信息化系统保障等工作;调度相关保障力
+              能力                   量做好领导送行保障等工作;组织协调电信运营商.电力公司等相关单位完
+                  成指挥部通信和电力保障任务
+
+
+  12
+
+YJ/T 27                                                                                 一2024
+
+
+                            表A.1  ( 续)
+
+力量级别| 能力目标| 。能力要素    能力要求
+          现场通信规划| 统筹指导多     呈现场应急指挥通信体系构建;开展灾害事故救援现
+          能力 “_居有是这仿真推演频率规划` 下用 协这.无人智能装备用频管理任务
+
+
+           B             GL   CE  35 5 RUE ES PPS NDR    3  CS    J a HP
+            Gaes      Ce eee
+
+                                                                                                                        Y     4  a                ee Lee weene                                                        ’       BS FEW   A SS A      通                        TLRR 2 3
+     人a         路;组织执行灾情侦察应急通信保障任务
+                              | 怖入指能力挥通信| 的指挥通信保障利用集群通信、自组网.LTE  GBR  BL SL A
+   ae单兵通信保障|eave  ib利用集群通信vs自组网s((phRAR  WCU)TE VE也星、室内定位、物联网等i i   «meAihenl 3多称 ee层术手贡区现救援Me         人
+     ach)  Wk           ae—
+ide   fe     onbe Oseno lita Pri
+temaial   he  fA «a=OULeU UEC                  |   ee |yA     MW  gen iNet   ‘or? Ve ae      3 (2 (9  Bee  让息获取能网 水利军阶等相单位灾害信息   获取    汇              涌          iN
+
+     ce |A    sl
+           amyoleaeneee   Sih Ssoarre?Ee Ue = ee     eM? Poe
+           支持关键地区
+      十会面指  公网指挥通信|恢复    eee(Me TAee ee eee «eB     8 81
+    通信保会应急      能力| RRR  |             指挥调度  力量通过多种通信手段,联络调度社会救援队伍、应用志愿者爸守会应急救授
+
+     eae Peatesa tr) LT? caer  ce
+       \  ie    防指挥调度网等有线专网
+             PT eee ent ea  ee eeeae
+                                                                                                              7 (RE                                               fit                           9 LP EL                                                                  aL  3           be hee
+SoS  erate] ioc      le PLASEL                             iki  UOTE   TE BBS AR ET TM ELAR PEP   WL Be  IIA
+                                               之间的通信aie lage tes    rn    挥部( 含国家综合性消防救援队伍专业救援队伍现场指挥部)
+hel    Ler          链路,实现音视频互联互通和多源数据融合汇聚
+
+                                     开展                          se sevype | 保障市后方指挥中心市现场指挥部指挥调度、会商研判*
+                  络、信息化系统保障等工作;组织协调电信运营商`电力公司等相关单位完        th                                   通信值守联
+                  成指挥部通信和电力保障任务
+
+
+                                                                                                                       13
+
+YJ/T 27一2024
+
+
+
+                                    表A.1(   续)
+
+力量级别| 能力目标| 。能力要素                  能力要求
+    Mes能力有”ett     TT eeeeeies
+         ee aee ee
+      Bunn  |  | SEime ga  90 a2
+      通信保障           链路;组织执行灾情侦察,应急通人往避障任务
+       能力“仆人队内指挥通往fl         ”| 的指挥通信保障利用集群通信、自组网.LTE  Ge                                                                            &  稿队伍内部高效快捷
+
+             单丘                                                             、生              畔信保障| 利用集群通信、自组网等技术手段,实现救援 仙音视频通入以及位置
+              能力 命体征                        等信息回传
+    /        Ali   eset  Jy  | 指挥调度前突侦察队伍5 —mt   AE Ie ae Rew DR ee      |
+
+ 指挥通信由。。       | 一
+ rami)   全2大| 更训徊数据(|由|axe?          Nagel   UM),
+ eeeiv                   ((\)                                    lanl    (2770) 2004)人
+      挥通 SeaN
+                wens        2  WG                      | ESA                                                                                                          |  xs  Oe  Pe  NU2     ite   ew ca
+              tt 内 ee 全全7
+          有线专网铺设下工业各人是部门建委济通联络协调秀和,高效铺设应忽指挥信息网、消
+              能力       By it ei EaSHR   天二一到
+                                      在     a    ¥      _———<——<———
+
+
+     一     电信保障|全挥协同汉人全xy网              i ae     向指                挥调度| 建立与所属市指挥中心以及救援队伍之间的通信和伤路,实现 考视频互联
+               能力    互通
+      现场处 司队内搬镍通信|                                                        于          利用集群通信、自组网等技术手段,实现救援队信内部高 效恢捷的指挥通信
+ 县级应急 mikone       FHL(FG能     BRE 保障A  FN SHAPE   C87   EY SL IU BARB         SIE AR     SLI    SO FLA
+ 指挥通信保障力量| 情报获取|eRe|| amPte eR   ROT   — a Ae BE OCRTERE
+      通信保障| iyURESE] Cems  BE WDE HT I TE OMT   写员志愿消防速报员, 第一时间掌握
+       能力   获取能力   | IC SR
+   社会面并|社会a    A    面广播宣| 与电信运营商建立沟通联络协调机制,利用应急广播`电视、短信等途径开
+         vemira |_fetes  | 展灾害预警、宣传引导等工作
+          weeJy |社会量指挥调度能力|力量应急救援旋| 通过多种通信手段,联络调度社会救援队伍\ 应急志愿者等社会应急救授
+       有条件的乡镇(街道).村(社区) ,可根据实际建设应急通信保障能力
+
+  14
+
+YJ/T 27一2024
+
+
+
+
+
+                         附 录  B
+                          (资料性)
+                                                                                    5                             Tf        1  15   1k  he  SeBe Ae
+
+   表B. 1 给出了应急指挥通入保障装备目录。
+
+                                   长   应急指挥通信保障装备目录
+
+CS  2,
+            和       | Prscvarei     iL MSE AF  AB Bh EL BA I  9  AI       LE                   网或现场指挥专网实现信息回传
+       2,       3H  2 高;      采集应急救援现场音视频信息,与单兵图传.卫最便携站王波宽带专网
+        视频    清摄像机| 设备等装备配套使用
+            aiid  六|BettonRae  a  a Si     By eA   Mb    AEeer,TS  Ae 8ae  几Rt2S en
+
+         i  ee NN
+    :              TyWR    ER   HDR  (ieByATAR ALT   >  SUL a. — i      eR ORI EE
+               测器      |              |   payee  ALON) BURT DNERCE West cre)  AUP ae  Tac
+Oe eS         aie                 ee       信息|  suetnem yy  |NaMMM         F   HeARRii aeee eR 7 知网                                           Ae  orA
+
+
+
+
+
+          .     信息  g集         Ny, |SRA  ie          te a    Poe
+
+
+                                                                                                                                                    |     pen aee
+
+               a SS
+
+            生命体征监测| 监测灾害事故救援现场救援人员个人生命体征  储息.。TT    FDP  HE eB
+ :            \  #2    援现场物联感知网
+
+   13EI   \ Agee                                              售 定位装备知网| MERA A BS PY ESL BEARTLT                                            FRE   ty At AR  Be EB  IH WE
+                 司bese  Rea  | 用于第一时间开展灾害事故现         接、三维建模等工作ae
+          Pee       es  Seer  US era  ie Set  aoe
+   15     大和|  RPEA   TIPO   He 6 A BL    SAE ABLEACABL  人ESOS  通过单架或多架中继形式  ,搭载月旦通信设备.光电吊舱.倾斜摄像系统、
+                                                 TIN                EMO         D Dee         C370  MHz) 宽带自组网基站 、应急搜救载荷等
+     ee
+                    任务载荷,实现应急通信保障、侦察航测、物资投送等多样化任务
+
+                                                    及通信保障, 通              Sy espzmg | 用于极端条件或大范围灾害事故应急救援现场灾情侦察
+ ‘              Ties  Aw. | EAR  eet 4 RL 6s CCD 航测相机、公网通信基站、卫
+            应外通信系统|”|   星通信设备宽带自组网设备.370 MHz 集群基站等装备,实现灾害区域
+                     大范围态势感知.信息实时回传.现场通信保障.地形地瑶成像等功能
+
+                                                                                                                        15
+
+YJ/T 27一2024
+
+
+
+                                     表B.1(  续)
+
+ |          数字集群手持| 。  aera°                         ,
+     终端mW”
+
+        WES V a    |RSPR   HIE  BI  (Hi He He 2S ed 2    PR       8    we.  ak Tk RHE LG PILA
+                        GE 等形式报送灾害现场信息
+
+
+                  用于北斗终端用户数据的监 收\广播组播及信     乱理,与北斗通
+
+
+  二一
+    a)  Na)am
+                wie |) sews)                                         |        UISONAINIKUION
+  27    faat                                                                         2)         ()     号      (UE    ORR         Reg ee  5 5Ee         i  a                     (W)
+
+
+
+                        rr             ace Maa ee |  —— rw———
+  28       ais     ey) a es ee
+                                     ee    ii TEA
+  30              cea,本iAP          |    LSP RGR eeCGTLPE AEA    信息                _1c6_|     [SFR  Bre rE                                           届  短信指挥车”| 用于教援现场保障指挥调度,通过卫星\ 公网等手攻建立通信全路 |
+  传输\ ee a7 eae TIN eae A AAA |                                                         |       mrmaunaman nang fo
+                                             (AGE IC ARR   i SF   aL Wi
+ 7                            sig,
+                                      跨得盖距离延伸的
+   a |  LoRe>       *   |    FEL蓝牙    TL村  46  Oy DHE剖数据i桶$实现信息采集终4 PE    TYAN Fa  2A By 1      效果
+        via,= Ewe   wee:       70 MHz 集群信号的覆盖
+
+                          370 MHz                  自组| 用于灾害事故救援现场或现场指挥部手持电台同频中继,延伸对讲机信
+  ,，        网基站| 号覆盖范围,完成基站间无中心.无线序.自动组网
+     多链路聚合“| 用于现场网络的互联互通,实现公网4G/75G、专网.卫星网、宽带自组网、
+              设备        Wi-Fi 等网络融合功能
+
+
+  16
+
+YJ/T 27一2024
+
+
+
+                                     表B.1(  续)
+
+
+
+
+
+        合通信    综合
+
+
+    指挥
+
+ ——ecWA  |
+OD:                                                                                                                                                                                                                                                                                                                                                                                                                                                | Risinsconn out aon |) la a           el
+
+    ns          | ( 和ULE        xan (=, | ke    R NN at       Ma ae em
+              A          [Nath Moe“EEC
+ meSL ee
+iE  MnO
+
+
+
+
+
+                                                                                                                        17
+
+YJ/T 27一2024
+
+
+
+
+
+                         附 录  C
+                          (资料性)
+                  Me            fa 15   tk eB          hin
+
+   表C. 1 EMT FRR IN,                Sg       (3 CE BRE               AAS  HA ee A A.
+ EN
+|
+        y,  SEaamaameRe|
+                    横向协同联络语音互联互通      somnmnenerens支持     AT 生人
+   UTHERrN  GDMEARE-- e  上                       ’
+                                                                                        te Lasker temiecement
+          a  记      besetfo  &Wee
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | a=]      SIE
+                                                                                             1S cooeccna acme)|                       Wh BATT a TE   5                                )
+   |stats全一
+      相，iA ee1 a Beee                                   y
+           \          建立无线电频率管控预案等无线通信规划相关制度.预案与机制                          q|  人和
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     «dy,   eens 7
+     ere ee a   2
+  现场处置         本根据任务规划天型疾航月Ce   机航线2与任务医 域,并进行a
+                              fla      5  nt ee
+
+
+
+                 信链路
+
+
+                 根据一体化指挥原则,开展救援队伍通信保障力量培训、
+
+
+
+
+  18
+
+YJ/T 27一2024
+
+
+                           #C.1 (4)
+
+
+
+
+
+          能力 具备    队伍 ,志愿消防
+   0   前突侦察       速报员、灾性和芒息员调度能
+      横向峰辣单位信息4| |: lan,   a    宁通过信息化系统或联络机制,完成工To4 aa                                                         )     A Be SCHLIeAM  k AU ARB  IC a  ORK                                      |
+
+
+情报获取
+          ts   [nexameemner  “|
+            Pde iol MOM
+
+
+         nemrtnrce      | it ra aepast   f 联络协| aL 利用应Ae   |  7
+                             : 一i)    10   wy                 -                                                                            ;
+
+                    "  “it  a Naa
+     27 BE     ME tt a (SEE  1s  ES BAR ED       As
+  ia                    a     a    eo
+
+
+
+   (ES
+
+
+
+
+
+                                                                                                                    19
+
+ICS  33. 160. 01
+CCS M 30
+
+
+中华人民共和国应急管理行业标准Yaw    人一    一wp
+
+
+                                                YJ/T 28—2024
+
+
+
+
+  灾害事故现场音视频采集和传输a        wa       wv]                -人、
+      通用技术要求
+
+
+
+ General technical requirements for audio and video capture and transmission at
+
+                                disaster accident sites
+
+
+
+
+
+2024-02-29 发布                                              2024-06-01 实施
+
+
+        中华人民共和国应急管理部  发布
+
+YJ/T 28—2024
+
+
+
+                    目   次
+
+
+
+
+
+5 将币是要要
+
+a ee Ae Leee, Se eae
+
+
+
+  5.1 通       see ccces    PPUTeTI PTI PTT ETT   e   rr er Terr erie  ree  rie rrerer rr errr rr err err errerr errr ree rr err ery se 1
+
+  oy ne comer|)ee  Ven We
+ = rapeacempe a
+                                    ;                                                                            hs      sais    Ny 人
+       5.10   Bi  ecch, Ge,  Wak, Se ee ee   5.11 其
+   他in   We 人Uh al, .9
+
+
+
+
+
+Ae i  eeeek aee           15
+
+
+
+
+
+                                                                                                                                              I
+
+YJ/T 28        一2024
+
+
+
+              前   言
+
+
+  本文件按照GB/T  1. 1一2020(标准化工作导则  第1 部分:标准俺突件的结构和起草规则?的规定
+起草。
+ 请注意本文件的基些内容可能 涉及专利。本文件的发布 机构且沽担识别   专利  的责任。
+  本文件由中   民共和国 应急管理部提出,科技和信息化司业务管理,政策法规司统筹管理。
+  本文件由全 国应急管理  减灾救灾标准化技术委员会(SAC/TC 307) FOIARHF if.
+  本文件起草单位:应 得管理部大数据中心.杭州海康威视数字技术股份有限公司 、硕急管理部沈阳
+消防研究所羞[京邮电大学.北京安信创业信息科技发展有限公司、江苏范特科技痢 限公
+  本文 佳主要起草从: 房玉东、杨继星、柳树林、黄晓辉、白新 宇`邢晓角、 常半淮、张渚 清、党桥桥、
+FE Bk    EE                            BE
+  本交作为首次发布。           t ci                 Ay ORM“)
+     WN   URN,  ANN
+                                                                 (\     a)           NYCCODSC014C0)             sS)( 4) 人i                          asl)    WO  WN  Den AON ma
+
+                                      1)))     wth   rn
+                (并   人           人人)N  (他NAN 人AN AS) 大\\((( 有人)
+
+
+
+
+         让  全二一   全一 一
+
+
+
+
+
+  I
+
+YJ/T 28—2024
+
+
+        灾害事故现场音视频采集和传输
+
+
+
+
+
+ 1 范围
+
+  本文件规定  害事故现 莪使用的音视频装备进行信息采集和传输 时应满足锡各项技术要求,包
+括场景的音 视频呈集与传输` 音视频采集装备技术. 音视频采集装备搭载平 钥技术 等内容。
+
+害` 和危险化学品事故、硝山事故、消防火灾等灾害事故现场音视频信息采集、传输装备      FE FEALOE
+搭建。
+
+
+
+          7                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+四WCE             ps
+件                                                                                                                                                                              HAR 户容通过痢“  性有人本文几iN注  日期的   ea FOP GEA  HAYS  |Fc
+a,仅 该日期对应的版本适用于本a,    Lon引用文件"其最新版本(包括所有的曰改单)咎用于
+    GB/T 2423.21 电Nl   i iii 境    第2部分:试验 方法   ”试验                                     ME:        FB.
+    GB/T 3836.1 爆炸‘eid  mi 部     通用要求
+aa
+
+                                              AS 5 3PA    1  ES A i    ak
+   GIT 1762644             GB/T   17626. 3 ean  ee HUE         电磁兼容【让和测量鞠未”电忌速瞬变脉坏姓狗扰度试验
+      GB/T    17626.5 ”电磁兼容  nic 1MFASFRAhabHie  DIE I  isk ot
+     GB/T\17626.6)    HyReaeAS ikAIFe Ae  SR   AT A  PE
+    GB/Th7626.11) 电磁兼容试验和测量技术第11 ABS)   eh A Sy A i tnt)kt   Se   O16 A 设
+2B FY Fs  a JePi AT  S28 a  PE  ak
+   GB/T 28181—2022 \ Zee 4  Hh it Ws TR  FA  9 A  AA  H.C BP    hill     BOAR     BE OR
+   GB 31241 “AHsh                                                                   Hay" ihFSA    OR A
+    GB 50198—2001    Fe FY PAN  is UL, OR Se TR AL
+    GJB 368B  38                                                                                                AME HET  (ES BE
+    GJB 4477  PRPSee   th 2H   SE
+   GA/T 669. 6—2008 ”城硬监控报警联网系统       “技术 标准  第6   BBG    OLE  LAD aS FERAR
+要求
+    GA/T  1127 安全防范视频监控   摄像     机通用  靶未有
+   GA/T 1411.  1 一2017 警用无人驾驶航空器系统第1 部分:通用技术要求
+    ISO 7637-2:2011 道路车辆来自传导和耦合的电气骚扰第2 部分: 仅沿供电线路的瞬时电传
+导(Road  vehicles-Electrical disturbances from conduction and coupling-Part  2;  Electrical  transient
+
+conduction along supply lines only)
+
+
+
+
+                                                                                                                                                             1
+
+YJ/T 28一2024
+
+
+3 术语和定义
+
+  下列术语和定义适用于本文件。
+
+31
+
+  音视频采集   audio andvvideo capture
+ AlFGAs 2 ARAB iet EAA           PP   a AB  BS FY RAE
+进行有效处理的过程
+
+3x2
+
+   音视频传输，audio                  and    video transmission
+ 利用有线威无线传 输介质, 将原始的音视频信息或经过数字化处理的音视频信息,网采集装备传输
+到其他装备 铺首给予质量保证和管理控制的过程。
+
+3:3
+  无线组网         技术   wireless networking   technology)
+ cas peneee meade            Mb     55.  注量包含蜂帘组网技术及其他at 网技术) WD   网名  Oh                           2G /3G/4G/5G 等。
+4        aw
+   FLASK $32 4%   audio  and  video capture    equipment
+  ted Cee  Me LI RE
+
+3.5                                                                                                                                                                               .
+
+  单兵式音视频采集        indi           1 audio and    video             capture   equipmen
+  a  cD     IRL  RAR MBN ERANa   AL es
+SCY   A HT BAPE&        <人> BS BS
+   i    ex aA    2 PR2 Ges
+3.6          ZS BF Be
+  布控球式音视频采集装备      Wh | ball audio and video capture equipment
+  FL LR GE  a SESE00       Se   ER  A   a Fil DIE  SIE He  WS Fl FA] Dc He 2A  DI BR RE 7Er
+
+
+ 注: AME MBAER.
+
+3u7,
+
+ 无人机    搭载  式视频 采集装备  UAV mounted video capture equipment
+ Beee ee                                                            控制  和存储等功能于一体HS LE AS    机 上通过无线网络传输的
+高清一体化视频采集   芍 阁。
+
+3. 8
+
+  音视频采集装备搭载平台   audio and video capture equipment  cargying  platform
+  作为音视频采集装备的载体,能例配合音视频采集装备完确 既定的音视频采集任务的装置人员或
+者装备。
+
+359
+
+   图像质量”picture quality
+  图像信息的完整性。
+   注: 包括图像帧内对原始信息记录的完整性和图像帧连续关联的完整性,通常按照像素构成.分辩率、信噪比、原始
+    完整性等指标进行描述。
+
+  2
+
+YJ/T 28—2024
+
+   [来源:GB 50395一2007,2. 0. 14,有修改]
+
+3: 10
+
+  公共陆地移动通信网络public land communication mobile network
+  由电信运营商运营并面向社会公众提                          的                          移     加络。
+
+3°11
+   热成像仪thermal  i
+  利用红外探测器和 关节成像 物镜接受被测目标的红外重    习        Ht ,并将能 虹分布情况反映到红外探
+测器的光敏元件上，   BRASZT    PUR ALWe
+    BE FYFEvee  PR osyaSH RAR
+
+
+4缩略语
+
+
+下列缩略语适用于本文件。
+    AAG:ADPCM;BREF  FAG (AdvancedpAWe 出WN    AMIR      Fiis liz 22 43 hk oh Sg i铜制Aese Differential  Pulse Code Modulatio                           Ms     E(B 2HS (Adaptive     Mult Rat      iy   ef ascii            Abe iM oN
+            A sos     assaaes                                             ote licVI    sia
+
+
+     CDMA2000 :码分多由2000(Code Division      Multiple      sess  2000)Lt  ae     EDD-LTE: 频分长:w aency OsaSG ong ANON My.   DMI: 高清晰度多媒体接口     (High  Definition Multimedia Interface)
+  Macca cna, rey NAIA
+     IPY4: 互联网协议第4 WiC  ernetWcdeETion —s                                        (j          全>           IPv6      WE  <= ‘-2
+        JPEG :互联网协议第6:联合 图像专家版( me   P  rtveol VersionSy — rs
+      MP8,         组 i.e a) 全              oy AS                    BRE  AE Si  HE 2             3 MovingPicturesExpertsGroup Audio/Layer  [I
+   MTR HH     al RG   al (Mca  ime Between Failure)
+    NTP: B28Hy [a] Phi     ( Network Time Protocol)
+    OSD, BEE 32JAG   7 sb (On-screen Display)
+    RTCP:   传输控制协议(Real-time Transport Control Protocol)
+   RTP :实时  传输协议(Real-time Transport Protocol)
+   RTSP :实时流  忧输协议       al Time Streaming Protocol)
+    SDI: 串行数字接得(Serial Digital  Interface)
+
+    SDP :会话描述协议       (Session Description,Protocol)
+    SIM: 用户识别 卡(Subsc      Identity Module
+   TCP :传输控制协议(Transmil        ontrol Protocol)
+ TD-LTE:时分长期演进(Time Division    Long         volution)
+ TD-SCDMA; AY 4} [al 42 85 4¢ 2 HE( Time Division-Synchronous Code Division Multiple Access)
+   UDP :用户数据报协议(User Datagram Protocol)
+    USB: 通用串行总  线CUniversal Serial Bus)
+  VSAT:甚小口径  卫星终端站(Very Small Aperture Terminal)
+ WCDMA;:宽带码分多址(Wideband Code Division Multiple Access)
+
+                                                                                                                                  3
+
+YJ/T 28—2024
+
+     Wi-Fi: G24 (KR ASE (Wireless Fidelity)
+
+5 ”场景的音视频采集与传输
+
+
+5.1 通则
+
+
+5 .11 采集内容
+  灾害事故现场音视听采集应满古强场指挥部和后方指挥中心筋息发 布驳女情工作需要, 音视频
+装备采集的图像应便括但 不限蔡灾观的现场态势图像和全景图像.微观FEL   ELA I                                                                                           I   IeNS     III APE BAA   HSA of  ATL  AY  PP OSSBE韵现场搜猎飞写图像、突发事件
+
+5.1.2 ees
+5.1 2.1  eAEy  PE BAR Me  AR  MAA A  REL REABA Ze    A  HE ME BRE 全不应携带
+6.1.2.2音视频采集装备eemsaie 过REose zecuBRStive TOAD i) 1 作    的辣榨球式音视频采集装句或无  已[搭载式
+TER Aen  caemacseaiye.    I
+5.1.28  HR16 2 ok MeeeSicax ae0 FRAPcae ksBI  Tf 34
+5.1.3 Preeieee   (\eRt               ese. |  hie.es Lee| iMee en Pe
+通信和卫星通车WirFi DER AT ROA HS      HE  UIT HEA
+5.1 4 传输            |    DEONOU
+       RB SSR Ae      Me 8 RAI  oH «LA |
+                                             Trai: pao                          eee 2) Laesis                        ales Weal) ae     mnMite  Mnea eeee  5 i  BE 1                    HEae Ree Ce eee
+
+5,2 bE Wea Rha   am om  oe
+5.2.1 灾害救援途中
+5.2.1.1 应 出王证信指探守,保障救援途中与后方指挥中心的通信联络,并硅时回传略途灾区图像。
+5.2.1     2 ”应重点搬服沿途灾 网房屋受损.道路受损情况等环境影像。
+
+5.2.2 BRE MII
+5.2.2.1 HBGA MLA                                                 AERO              Sa TMHeM bs EELBSISOI     Age ALRAE TE SE UG
+时全景图像。
+5.2.2.2 ”应重点拍摄灾害现场整体态势           PDE              1s 2cSea.
+5.2.2.    3 ”应重点拍摄房屋倒塌.基础设施损毁等情况。
+5.23 ”救灾现场
+
+
+
+
+
+                                                                                                            。5.2.3.1 应跟随搜救队伍拍摄救灾现场救援特写图像
+
+5.2.    3.2 ”应重点拍摄震区建筑物损毁情况.救援细节救援和被困人员状态等。
+
+  4
+
+YJ/T 28—2024
+
+5.2.4 灾害现场突发情况
+5.2.41 在执行现场态势图像. 现场全景图像和现场作业点图像拍摄任务时,应注意拍摄现场突发情
+况图   像
+5.2. 4.2 ”应重点拍摄突发余震次肆村言EE IIE. AAS  RHI
+5.2.5 灾害现场指挥部
+
+5.2.5.1 应拍摄现场指挥部场景
+5.2.5.2 ”应重点 播台现场指据员或指挥长指挥作战及指挥部的各要素几的图全
+5 .3 台风、洪洲灾害救援并视频采集
+
+5.3.1 灾害整体态革
+5.3.1.1iy 展迁择玫as.   sl  uk Fa Dee HES PRE DE UIT RE  4 PERE5.3.1.2)  ILAa |         等影像                MAH  BEI AKkps ae il  漫延
+5.3.2)5.    重灾区最现场      f       |  3.211  BRIG ABLES  频采集装备人Na        局部图像。为 现场指挥部
+或后上是指挥中时提供正 射影像 笛实时鸟轧图像。人
+ni  ea wna                         |                   | NR
+
+5.3.3.2  应将里视频采集装                                       j     摄。AE=”   人研一”
+
+
+
+
+
+                         ere
+  ee Per Met
+
+
+5.3.5 HpiHe=
+ DENSEHF BRINIG UIC IESG FBC HAT LY PRM IQABLAREDMTD SHIPS     5.   2d.2. 3G. 2.4 的规定。
+5.4 AAS RAGE SMRHe
+
+5.4.1  火场态势
+WERT    TCOCL  cCrts        TS rete  cette ceeoer Te
+SE A  MW TEICN LEE RRS  PG.
+5.4.1.2 TILASab aE                                          Baba AERASIE SL   SAME
+
+5.4.2.1 应部署无人机搭载式视频采集装备,从高空拍摄火场全景,或在火场附近安全的制高点部署
+视频采集装备,为现场指挥部或后方指挥中心提供火场正射影像或实时全景图像。
+5.4.2.2 ”应重点拍摄火场火线.过火面积.地形地狐. 道路交通条件,水源信息.防火隔离带、灭火队伍、
+重要目标等信息。
+
+                                                                                                                                  5
+
+YJ/T 28一2024
+
+5.4.3 ”救灾现场
+5.4.3.1 应跟随救援队伍拍摄灭火现场救援特写图像。
+                                                                                                                                                                                                                           队员                    和5.4.3.2 ”应重点拍摄灭火作战关键节点          员状态、人员转移安置.航空灭火和兵力物
+资投送、现场医疗救治.后勤 食宿保隐等。
+
+5.4.4 火场       突发情况
+
+
+5.   4. 4. 1 在执行火场态势图像OHSERBOK IH HES SRE AE  SS  HAP a  TE  RE HEHEBHHe
+情况    图像。
+5. 4. 4.      2     ”应重感拍摄天气葵化,火情变化.人员状态.紧急避险.队伍转移等
+
+5.4.5 火场指挥部
+  火场措挥部图俊狗摄应符合5. 2. 5 的规定。
+               |
+5.5 低温雨
+   雪冰a         iN,
+5.51/1SR     IRE     AE A LAR ALSLS2  AR 2FR    1  1      a ARPEWA       sh     Kt
+5.5.2)  REE 部位|        |  Be            SN       Se =
+5.5.3  其他拍摄要求                            |  ——— 全”   全=”
+     RE RAE  .救灾现场、   场突发情况和灾肆现场指挥部药锋像拍摄 应外别符合5.2. 1、
+5. 2.3.52. 4.5.
+
+                                                                                                    |                   905 的规定。                     | a= ss5.6 FAREMBS MAR ee  eee
+
+5.6.1 灾害现场
+
+
+                           现场指挥  应部署无央机搭载吉 视频采集装备从高空航拍重点区域全景图像或局部 圈像,为     部或后
+方指挥                                                    。    中心提供 宝射影像筒实时全景图像
+
+5.6.2 灾害重点部
+
+
+ 应重点拍摄        水源点术 六变化、调水注种现场,作物受灾等情帝。
+5.6.3 ”救援现场
+5.6.3.1  Jeb BF EA LG A  PE LH  HR EMS Ae BETTE I BIPAR
+5.6.3.2     应重点拍摄现场救灾救助情况。
+
+5.6.4 其他拍摄         要求
+  灾害救援途中,灾害现场突发情况和灾害现场指挥部的图像拍摄应分别符合5. 2. 1、5. 2.4、5.2.5
+的规定。
+
+  6
+
+YJ/T 28—2024
+
+5.7 地质灾害救援音视频采集
+5.7.1 灾害现场态势
+  应重点拍摄灾情动态.救援进展
+
+5.7.2 重灾区域现场
+  应部署无人机搭载 碟视频采集装喀从高空航拍重灾区域全时图像或 局部园像,为现场指挥部或后
+方指挥中心提供正身影像.借斜摄影  三维建模制作素材和实时全景图和
+
+5.7.3 灾害重点部位
+
+  应重点撒邓滑坡体 曲骨源区堆积区` 泥石流物源区HH  SRE RR TL dB
+人员等现场救援情况
+ra灾害 fees UD
+                                   ps
+5.8     危险化学现场指挥部图像拍摄应符合5.唱事故救援音视频     ayn          :
+
+5.8.1    事故现场态势     J
+
+5.8.11 应    [Xe  sade  al] SS Wes  HHL a       fea] 4  | SI HS HS a
+5.8.     IVE emi A — y  \\yee     Hh)      ha HEM  aieHi
+fi UEFED  WR Se 实际a itA有be  A   Ml
+
+
+                      =
+—                                                                                                   |                                      | 2 Zs  全
+5.8.    1.13)  sizHRIABEBO 1 OR A Se   a  By He SB             RE                           .
+
+
+
+                                                                           )
+5.   8. 2. 1   | ineBGA     BLES A DC  Bi GS es 5 ALI  BUI  EL (Ry SA  HE                                                     a esA HE
+中心提供通射影像SCE  PR PGEUR
+
+5.   8. 2.2 ”应重点拍摄救援现场的力量部 署、救援进展.救援主攻方向等。
+
+5.8.3 事故现场侦检
+5.8.3.1 应部署 请乓式音视总采集装备跟随侦察队伍拍摄现场俩检图仁，
+5.8.3.2 应重点拍摄观场周围                  的 道路及可供进攻的路线, 以及储饶攻敬道.化工效置等破坏情况。
+5.8.4 事故现场救援
+5.8.4.1 应跟随搜救队伍拍摄 现青     数 援特写图像。
+
+
+
+
+                                                                                                                                                                                     。5. 8.4.2 应重点拍摄集中冷却、. 灭火总攻` 关出吓笠二证油下封、人员搜救等关键救援场景
+5.8.5 事故现场突发情况
+5. 8.5.1 在执行现场态势图 像、现场全景图像和现场作业点图像拍摄任务时,应注意拍摄现场突发情
+况图像。
+5. 8.5.2 应重点拍摄灾害事故现场地面流消火蔓延情况,有毒气体液体泄漏情况和对周围的威胁程
+
+                                                                                                                                                                                                                                                                    if
+
+YJ/T 28—2024
+
+度等情况。
+5. 8.6 事故现场指挥部
+  事故现场指挥部图像拍摄应符合5     oe
+5.9 矿山事故救援音视频采旬
+5.9.1 事故现场态势
+5.9.1.1  应将矿区 筑度室监控  午闫回传到现场指挥部及后方指挥中时
+5.9.1.2 应部署 坑视频采集号备,重点拍摄事故现场整体态势.矿区事 珊受损、警吉线处群众聚集情
+况等。
+
+5.9.2 事故现场   救援
+
+5.9.2.1       TiS       PA ResteFu  aii SK Ae    HE    Pe   BS    Pr   5        Bh   Hy Td $A HE
+
+
+
+5.9.3        TETNAT LIGA      All   写BEE 9   Bh, 应    场突发情况图像
+ee
+   场指挥 时图像5 10  | 消防火员救援拍|音视 ne   5 的    |OCU        UA
+5.10.1,                 全>    现场态扫          |  中2” 人7
+5.ef10. 1时”应在葡害区域重点ie i AG FIR SA 5H 8 ae 4aa   RUE NEeB HF Se—
+5.10.   1.2   \si HE ABESHAS th EA   BH I  SEMI  BA RPP HE RE.
+
+5.10.2  ”救援现场
+
+
+5. 10.
+iL  BEBE2.TE1SY应部署ALS: 无人ot  SPRL入搭载  式视频采集装备从高空航拍现场全景图像,为现成指挥 部场后方指挥中
+5.  10.  2.    2  WeBe  CHGS REIM 1  7 EB  RE EIT Td
+
+5.10.3 现场搜救
+5. 10.3.1 WEPIB Re BA th                                                                       TARE     JH HY RES IR
+5. 10.3.2 应重点拍摄搜救关键             难点 要点,救援和被困人员贡从.特征等。
+
+5.10.4 现场突发情况
+5. 10. 4.        1 在执行现场态势图像.现场全景图像和现场搜救特写图像拍摄任务时,应注意拍摄现场突发
+情况图像。
+5.  10.    4.                2 ”应重点拍摄火情突变、突发塌方.人员受困等突发情况。
+
+
+
+
+  8
+
+YJ/T 28—2024
+
+
+
+5.10.5 现场指挥部
+
+  现场指挥部图像拍摄应符合5. 2. 5 的规定。
+5.11 其他灾害事故救援音视频采集
+  其他灾害事故救援(包括 性示限于堰塞湖        交通,  工贸海上石油天辽  气事故等)应参照相近灾害事
+Se故类FEE 型,结合AL SARAE灾害事故OE I现场的实际,在确RAAT      柠受公的情况下, 开斋现场态势全身S侦检、现场救援特写 、突
+
+6 ，音视频采集  装备技术
+
+
+6.1 通则
+
+6.1.1        JRA     TD RESBOR  UF.              F
+     a) Rew
+   So RIEA OR Woh‘a pan eae        b))  Oe
+                    | EULA    Se 7 28IL   \\ Nowa ios 传输信息的功能。
+6.1.2)a)   fetesAi (RYmarr)AE RE  IAGA G     669. |           |6-—2008  中第6 章的规定
+ ee Ge
+ ee ea  ea in sPEGgp EMP JOp— AAR SCH ER PE
+                 ce)昌   JMADSHEAESRHE人flBE      OA, 264 G..Hi265、AVS2a a. G. iW)格式的视频4 TN, MP3, AMR,  Opus,
+                       全=    AVS2,ADPCM其a ch i SIE |—
+             £)g) \ esk #1920X 108038 i sa  a DEF TIF az
+     hy 出应能将步采集的音频葡据与视频数据进行存储二会    怖支持LL   LORE  SCE SE eH aeCV isSOV. RAR 7  ERE 0 7
+     i)   RS  PULSAR CELE  IBY  IK  PN IE SE  FE  iC SEO EE
+          j    )   sac   FS Ll    DRG BUC ASREak EDs
+     k)  RES RRA  sa PzAa. EL  Se a   1 I  HE A hl AE
+     1)  FRAY BRA tt      \-F 128 GB,
+6.1.3 tise  Re Bek a:
+     a) 应具备时间  同些功能;
+     b) 视频存储时间  可 训场采集时间闹按园一时钟源校;估纲和内时  钟源逢与标准北京时间计时误
+     差不大于1 s;
+     c)  装备宜支持NTP Jy st ity BeBe                                       3   AE
+     eS    Sete iertue Vive dupes  Sa  OD eae  oe
+6.1.4 媒体回放功能要求如下;
+     a) 应支持历史音视频的播放、暂 停.快放、慢放、随机拖放和单帧等播放控制, 旦遵循GB/T
+    28181一2022 中7. 8 的规定;
+     b) 应支持历史音视频的检索功能,可按日期.时间、和触发事件等单一或组合条件检索, 且遵循
+       GB/T 28181—2022 中7.7 的规定。
+
+                                                                                                                                  9
+
+YJ/T 28—2024
+
+
+6.1.5 音视频质量要求如下:
+     a) 视频质量主观评价按GB 50198一2011 中5.4.3 的评价标准和评价项目, 在环境光照度不低
+
+      于300 lx 时,应              不低于5 级;
+     b)     应具有宽动态能力, 且不低于              G&                        现下   观定的综合指标评分要求;
+                                                                                                                                 籁     c) 视频信息和图像信息如     三 痢字符信息,应不遮挡视频图   旺重要目标和关注区域;
+     d) “采集的音频信息其此学音频采样率 应不低往16 _kHz,是采样便数应不低于16 位。
+6. 1.6 分辩率要求如    下
+     a) ”可见       光视频委集分辨率感未低于1  920X1 080 像素;
+     b) “传输视频的分辩率应 而调,可支持分辩率像素包括但不限      X 288404    X 576.1 280X
+
+               720.1920       X 1 080.
+
+     a)   JB   > Se Fe AP HW   FT SIL SE GW   Hae A  AE A   We PE 1 SR  ee  SE IF
+         6.1.6 的  规定;
+     b> 砍可根据
+    Me 3ERMN          FE    ，            tt6.1.8        网络情况动态调束袜  ia      eh  2) ih
+         by       fe SedeWHE 15   ETTI  A FAI          &e   5   WL           /Ae2s  W/E
+ar pen eee   i    ii gee. On
+6.1.      |   ake baked        Shen.)      er  6.7 vse Jer         h,
+TEVA10 AU BR6.1.9的Mee nseBELDie Oa(48TST     议UDP       RTPLRTCP  ATR       BSL Fe   PAL Ac
+6.1.      ae PBLRAE   2  obs                                                                                            a  BD     49 TCP 和
+UDP  phi.             <人> SS 2S
+6.  1.  12   | 音视频采集装备的媒体传输协议成满和是5GB/T28181—2022FS. 2 的规定。
+6.  1. 13 晶音视频流在基于IP (9 SR eRED  RS PE 9 Ze AEC Hr FT PE SDP Sct
+28181—2022Ge ee“fyBhateaeG。     \|  = ~  & 4571,WA LIE GB/T
+6.1.14   SyESER MIF:
+     a)    Jig EAT Bi  i aa   Bis Ac. Big   He AN TTA  oa  Ja  HEE NE ED Es
+       bb)   EEF  245 3a              RBI SPL  ll   « 30 SP kA  EE  A He BfUE 9 BE
+ 求,且有 出符合GB   28181—2022 中8. 2 的规定;
+
+     c)     应具有牌  丛鉴别.访 间控制等功能, 且应符合GB/T 28181—2022    +p  8.   1 AWS. 5 的规定;
+     d)                                 性保护应 特效GB/T 28181     应具有数据 沈整性,数据     币密 、信令认证等功能,数据完整                       一2022
+       中8.4  AY LE Bode I   kz FPAMGB/T 28181—20228F  8.  2 Ay HYRE. 信令认证应符合GB/T
+        28181—2022 中8.       te.
+6.1.15 音视频采集装备的MTBF 少于10 000 h。
+6.1. 16 ，音视频采集装备的维修应简便,     玫   多     于   要  本 鲁和功能和部件快速替换,其他维修性要求应符
+合GJB 368B 的规定。
+6.  1. 17 ，音视频采集装备在静电放电、电快速瞬变脉冲群、浪涌、.电压短时中断等电磁骚扰环境下不应
+出现电气故障, 试验结果评定应符合GB/T 17626. 2,GB/T 17626. 3,GB/T 17626. 4,GB/T 17626.5 和
+GB/T 17626.6 中2 级的规定及GB/T 17626. 11 中2 类的规定,即允许其基本功能暂时降低或志失,但
+在试验中、试验后应能自行恢复正常,装备内已存储的图像.数据不应丢失且可以正常读取。
+
+  10
+
+YJ/T 28一2024
+
+6.1.18 气候环境适应性要求如下:
+     a)  Ea LR   ERE Re 1 规定的高温、低温,恒温、恒湿各项气候环境条件下，
+
+    装备应无任何电气故障、功能保持正常;
+     b) BeeCABALAY iP AAT                                        Ba                                                         ne APES    Ih    She ARE  ,不应有锈蚀情况;
+     c) 装备应至少支持5  0004 和海拔高度的低气压环境                ive 下    Be USER GB/T
+          2423. 21 的规定。
+
+an Fe   ee  es ee
+                                       4h                                    r            f     ai      | ee yma|
+
+De
+     an se. ar Oo| wa gt anar有
+ Pcaiis   | eet ore  0
+ Se               Wh
+ set                        f LC  alae”                                                                                                                             fal    fale
+ panelQZ
+
+
+             雾沉降量;1.0  nn      Hoe  \   ae. 25:2 到a   ee’  fees    拱载式
+[CR        MOORS NTS RR  |
+
+6.1. 19    机械丈境适应 性要求如下:
+
+     变形;
+     b) RBAi FC               HAIN ,装备应莹电气   故障, 紧固部件应无松脱现获, 插头、通信接口等接插件不应
+  有脱落或接触和良现象;
+     c) 其功能应保持正常
+
+                       岂械环境适
+
+
+
+     频率范围:(10~55  一10) Hz( 正弦振动)                                                                                                                         ，
+
+
+
+
+
+                                                                                                                            11
+
+YJ/T 28—2024
+
+
+
+                       表2 (4%)
+
+
+
+
+ 冲击| 加速度幅值:30 g             XY ZH  3 次                                                                                  1    单兵式、布控球式   脉冲持续时间;11AAA  ef                      | ><
+EARL
+
+6. 1.20 根据钢场的实际情况,应选用具有相应防爆等级的音视频采集装符 呈是防爆  荨级符合GB/T
+3836.1 PAGALAHL Ex ib [|B T3 Gb/ExibD 21 T3 等级防爆标准(即I工B BYE AESRD
+6.2a 单兵式音视频采集装备特性ry     a)  hey eee  |  iN         bY   INCH  RHRIEA |         Wirz pb  aE eeBaL       AN
+                 CP)   ESCA STP                  SA A  AIR (8    CERI  Ae       PBF  EASE   40% 480 像素
+                            e)    HABA RM Cie Basa   MRF Ni M0 pe:   4) WERAS(ar:  800 480 像素，
+                                                               (>    #34   OSD ie 8                                           N
+6.2.2DelWHEP HERtea BEaree ae a
+             by)      应内旺Wi-Fi BEBE LEE  2.  4    BUBB GHz SBE SEH  802 1EB/ /1/ac/ax RRA                                     MBL:    Bicone      Za ZS
+       d)\  \#{ A   HDMI  AGEN   括mini HDMI 413 — 全
+     e) 人家具备SDI输入接口     === 三一生                              ; yu es     £)  West 4 305  mm 5582
+     g)                     IW    7M  个TF  卡( 极细小的快闪存储器卡) 卡槽;
+     h) && USB Type-C 接口;
+     i)   SEPA    ft FOZ BAe   852 AS a  BF  ER CP HL Ba OR GE He 4% EL R45CE                  TE 45)网络接口。
+6.2.3  网络制式要求及建议   如下:
+     a) 基于蜂需塑网技术 的单兵音视频采集装备应至少支持TD-        .FDD-LTE, WCDMATD-
+      SCDMA ,CDMA2000 等制式                        , 宜支持5G iB {#
+     b) SEFWe BS 2H  RAR       AY 8  Be ch GE                   pr    2 路SI   RAB
+     c) SEPAAFC 28 2) BA    A AR  Ee A BO   OS  ee I 2  hd LA A.  1 规定的基础上自行定
+      Ma
+6.2.4 质量要求如下:
+     a) 基于蜂窝组网技术的单兵式音视频采集装备整 机总质量应不大于400 g;
+     b) 基于其他无线组网技术的单兵式音视频采集装备整机总质量应不大于     2 500 g。
+6.2.5 供电要求如下。
+     a)  应采用内置锂电池供电。
+     b) 电池应可拆印,电池保护应符合GIB 4477 的规定。
+
+  12
+
+YJ/T 28一2024
+
+     c) 应至少配备  2 块备用电池。
+     d) 电池续航要求如下:
+          1)  低温环境(-30 C 士2 C) 下, 单块电池续航时长应不少于2 h;
+          2)  常温环境(25 C42 °C)         FS                                    eit  不少于5 h;
+          3) 高温环境(50 “C+                   , 单块电池续航时长应  不            丰富             4  h。
+6.2.6 FH BKK ANUP
+     a) HRA USB Dype-C #0            FHA  BS   1 SEATARAL] Eri   HL
+     b) 电池充满时了应不大    ,电池充电500 次后应保持初始赛量的70 多
+     c) 应配备询 电装备(包插但不限于专用适配器)对装备电池充电, 畏完电时忆 HARAS  fib  AN
+     d) 电缆晶肖应符合    4BB/T 2099.1 的规定。
+6.2.7  Spephar eae mee  GB/T 4208中IP66 的规定。
+6.2.8 (AS BRAN       FP  。
+     a)                        Fee 道路SEBBEALE  «HIT 9S ALR FN PR ROR AEHe  HH TE A HT FE BN Sy TOR AE LTSF
+     ALTERHEE BE A     VORA  PRU  IRAS. Tadint.      RAE 、路线、现场机a  ii) i(Div iy “Wikeipsiiong 1 3 da aA           fh                       se a SR  7   HE OU
+
+   信和号0   Wi BH 集音视频  回传刚经过网络边界安全  设备进入指驼信息
+
+
+  mee ee) ee
+                                                                                                                )
+mn eei,  WO | un
+     a)  i     Sc Em«IY  SX haga EN 1 PEAle Fh A   A  PL
+     b>  \   Ai SCID     m2 PL(1 MEDI.AE eon               4-42  GB/AP 28181-2022中
+              3 AY                        HL;  |EAA
+     c)  WS FREEBHT AY SEIN TLE, IE OS He Ae Pa TE THLE. ALF A GB/T 28181—2022  中7.2 的
+     Bes
+     d)  WESCRBEFBOT OL   HE. ALB 7 st    2 GB/T 28181—2022    497.     9 的规定;
+     e)  I   SCHIEFFER            ;
+     f) Wyeo  2    RBC WS     Sit  ML. PE Rt OSD  #8 I    DLA
+     g) WeRE          Rak a AES          . ATSC  BES ELA    5s  Ae ARG EH id  BR PP  dS
+    预置位A ft FA ABB             Ze KOE  A Bae              +
+     h)  BES KF WERE ffi HE NBEO?  HY  Al. He ALE HE   Fs  HE NHL: 20° ~ 90
+     i) 镜头光学变焦应不低于        30 Piling     28 HE      AB IRF 16   48
+    j)  云台和镜头的其他要求应符合GB      818                                  022    中7.  3 的规定;
+
+     1) 应支持前端显示屏,用于观察电量及网络信息。
+6.3.2 物理接口要求如下:
+     a)  应具备RJ45 网络接口;
+     b)  应内置蓝牙模块,且支持4.0 及以上版本协议;
+
+                                                                                                                        13
+
+YJ/T 28一2024
+
+     c)  应内置定位模块,支持北斗定位;
+     d)  应内置Wi-Fi Mik, AE  2.   4 GHz 和5.8 GHz 频段,支持802. 11b/g/n/ac 协议;
+     e)  应内置麦克风或支持外接麦克风;
+     f)  应具备至少1 个TF 卡卡槽。
+6.3.3 网络制式要求及建议如     下
+     a) 应至少支持  TD-LME,   FDD-LTE,         WCDMA.    TD-SCDMA,  CDMA2000 等制式, 宜支持5G
+        i fa
+     b) Ie2vb4    Be SIM afr
+6.3.4  低照度要   求如下:
+     a) 彩色最低照度应于0. 005 Ix;
+       b>) SAARI    大于0.000 5 Ix;
+     c)   AA Tb  EOE Fh ED  HAE «.2b Rb IG BB SE AN ZF 80  m., OE Fb GEE A DZ AN                                                                                /INF  300 m。
+6.3.5   装 徐主机    (全   电池 )总质量应不大于5 000 g。
+
+SS                                                                                         ane
+     a)  | SR AN  PY  FE He  fib EB
+                  c))  HURL FEA G ei   规定。
+                       d) 电池续航要求如下
+
+          3)  UIEGS C2    OF HR WEN   SR       ATIE MT eM                6h.
+6.3.7)  充电 一#如下，           2»      fpuscsds  iARMENIA?                             Ts ee10 ee ‘i nsRAPIDcbwe        %         aS Bf oe
+             by)     ©) 应支           habe   Ras EF  + 1S0 7657-2. 2011 HME                 \ \nege Aa   ait        a   4
+     d)          ‘Wa weR ME  GB/T  209! es
+6.3.8                                                 SRSE Bid ReeWE GB/T 4208 tP IP6e We,
+6.3.9 使用场景要 求如下。
+     a) 灾杀事故发得后,对于有毒气体泄 漏、火灾爆炸前兆` 山体滑坡风险等 场景下的灾害事故现场
+          TROL MK  人值守的布控球式音视频采集装备。
+     b) 当灾害  事故现场有公共陆地移动通信网络覆盖的情况下,布控球戒音视频有 集装备采用4GV
+        5G 信和 号接愉运营商网络,实现现场采集音视频公网回传。经  过网络边办安全  设备进入指挥
+  信息网   ABR   钢频调度系统。
+     c) 当灾害事故                                        现场 没有公共陆王  移动通信网络丁       AOL   DP  ,  布控环式音视频采集装备利用
+         Wi-Fi 接人卫星通信 移建传输链路  ,通过卫星地面站,经过加络边界安全设备进入指挥信息
+    网,接和人本级应急指挥视频调 度系统。
+
+6.4  无人机搭载式视频采集装备特性
+
+6. 4.                           1 基本特性要求如下:
+     a) 应支持远程程序升级;
+     b)  应具备远程配置码流、帧率、分辩率.图像质量`.OSD 和加等功能;
+     c)  镜头垂直旋转角度应满足:0" 一90";
+
+  14
+
+YJ/T 28一2024
+
+
+     d) 工                                        1411.  1      类和开类及以上无人机分类应符合GA/T        一2017 中4.1. 2 按照无人机质量的分类
+     规定。
+6.4.2 工类无人机视频采集装备可见光视频采集分辩率应不低于3 840X2 160 像素。
+6.4.3 开类及以上无人机应根据任务                  需求     AR                               的     和       RAE ES ,技术要求如下:
+     a) 用于高空侦察的视频        采集  葡 备光学变焦应不低于30 49     s
+     b) 用于倾斜摄影的视频采集装备总    像素   应全       2 亿;
+     c) 在低照度环境枉5 吕用可见 光成 移的视频采集装备最 低了刚度应不大于      09005 1x( 彩色)/0. 000  5 Ix
+       GRAD;
+     d) 在低 照麻环境下RK  外成像的视频采集装备应支持激光补        稚  补光距离泵小于300 ms
+     e) RA PUM RAR           钢 频采集装备分辩率应不低于640X 512 AE          WM    hah I  BA    fl  FH - 20 °C~
+
+         550      é
+
+6.4.4 RR    ny         Ae BD  1 4  TF EE.
+6.4.5 网煞制 式要万及建议如下:
+
+
+
+
+                co)  基于其 他无线组网局   机搭载式视频沙集装备网络制式应在满足5.  BL eA  EE.
+    可自得定义。                   |        ua
+6.4.7    iLSCEIE   A BLA   er  PR         让
+6.4.8. 使用A     A     "                                                                                                                              :
+     (8CAEHIG MEI5       x A    x eB     A
+              by)  we                                                                                                   »)    27 2 2
+    当灾雪taal   the hfe PL    te OAR F ALI nF   /5G  {peA
+
+ ce
+             SW  SG TtMBEy 3 AE HS FE AB «HLeaTe  WS ADB   aeEAa  taeBEAa  fe SayFrA. STSk EPPP)Re HeI
+                          NG   fey UE                          tet    St  reat oh AS a D2  FR  Ee  HE ATE HE A      BR A  SE PE
+
+
+
+7 音视频采集装备搭 载平台技术
+
+7.1 单兵搭载平台要  求如下:
+
+     b)   We fi 8  ek 4S A SB PES  AE .肩膀上或三加稳定吉上安装单   兵动    审视  频采集装备。
+7.2 定点搭载平台要求如下:
+     a) 三脚架搭载:布控球式音视频  采集竣答   序能通过 强做性底座固定在三脚架上,高度可调;
+     b) 抱短式搭载: 含钢带抱箱、转接支架,应能通过钢带抱箱将转接支架固定安装在树木.电线杆、
+    铁塔上,布控球式音视频采集装备应能通过强磁性底座固定在转接支架上;
+     c)  墙壁式搭载:包含壁装支架.吊装支架、转接支架, 应能利用固定钉将壁装支架和吊装支架安
+    装在墙壁上,并在该支架上安装转接支架,布控球式音视频采集装备应能通过强磁性底座应
+    能固定在转接支架上。
+
+                                                                                                                            15
+
+YJ/T 28一2024
+7.3 “车载措载平台要求如下，
+     a) 应具备对布控球式音视频采集装备供电功能;
+     b) 布控球式音视频采集装备应能通过强磁性底座固定在普通车辆上,应能通过专用支架固定在
+   举高类消防车上。
+7.4 工类无人机搭载平台要求如           有
+     a   )                                                                                                                                                       结入 眶携    应为多旋涡、复合下剧定翼等                类              型  无人机，旦 呈备一体化       性强，
+        MEME      Pate eeees
+    c)  REVEREIGGL   ab GSO   Fah ee Za  EP
+   ePeery))  AE  APIE RECaBCR,attmeeeTE  Pe SIME LEE DHeeAs   Te
+       f   )   te SPA  ts A  2h  WA  BER aM
+    g   )    IMBEHE A: MRI  RYE  PAT JE  Je  FN RRO  A
+   h   )   AAPA  et ACBL Be  ER MOH eo, PS  oe a SeALINE   aE AB“    30 Min
+   ey Li LE LO
+    kDR  sodereaaayfee  eat
+                                              a)                           m   ”起飞最大海拔高六000     RABAT  ATR     5 级
+ |
+7.5 电HB RRR ia GANTR41.      iz.                                                                   .     [A  BRUA IEA SURE  F  A BER
+  pie eeNoun  ae
+  ten oe  Ae      a 全 DR hs  ce  ee      a  全二
+     CO)  CREM   A  >       icsFt RMa Cr Re 6EB  Hh         \ CAFR    ncALB Wi"  BEE BlSestnat  GHaofties. $ GHz  88  BL, 3   46 802.  B/e/n/ac
+   e ) Ree    Myoe A-&  HDMI 输出接口,支持外接同步视频输出;
+        f    )   g   ) 应对坨和机启攻持低电最自动返航和信号丢失自动返航;拱吉式视频采集装备供电,续航时间应不少于60 min
+ Ne. Tee aes sae
+   i  ) RL  ee oe  FD  a  Ie ARF  4 Be
+         j      ) BARE     F 10 RR
+   k) FeAOK CRUE AZ) 18 m      BF}  io  BE Nie AR  Z|                0 m/s;
+           1   ) BUSRLEE              NRF ZAR      10 km，
+    m) BOAR        IA EE OY
+    n) 应能在降雨强度
+
+               )   o  起飞最大海拔高度应不低于5为6 mm/min 000AY                      By ms ee      la
+    p)  其余要求还应符合GA/T 1411. 1 的规定。
+
+
+
+
+
+  16
+
+YJ/T 28一2024
+
+
+
+
+                                            So 4    文 献
+
+     [1] “十四五?国家综合防灾减灾规 划区国减发    CE20229     二
+     [2] “十四五国家应急体系硕划     ( 国发(2021]36 号)
+     [3]  GB 50395一20074 视频安防监控  系统sa 程拓让规范
+     [4]  ITU-T Rec. G 琅11一1988     ulse code modulation    M) of vol     equencies
+     [5]  ITU-T Reé   G. 723.         12006  Dual rate speech coder for     timedia      eOmmunications trans-
+
+mitting at 5.   3 and  6.3 kbit
+
+     [6]  ITU    Rec. G.426—1990  40,32.24.16 kbit/s Adaptive Differential  Pulse  Code Modula-
+
+tion (ADPC
+
+     [7]  IDU-T Ree.                  G. 729—2012  Coding of speech at 8 kbit/s using conjugate-strueture algebra-
+
+ic-code-ex¢ited  linear  prediction (CS-ACELP)
+     [8][9   / ITU-T        A Rec. H. 264 = 207            Tal                                            /AASDwingAGIAS)   (]  vit           4        }  (ae For Generic:  Audiovigual:        Services.        ITU-T  Rec. H. 264.1  “2016  Conform nce  speci ica ion for ITU-T H.   264   advaneed video
+on   ‘ya
+                        [10]             ITUET     Ree. HL 2682028)  High efficient     leo codms
+
+
+                                                                                                                                                                \             [是   ]     IT@T  Ree. H. 6  1—2018)  Conformane   eto  or ITU-T H. 265    high efficiency
+vdeo  ding   Ok             \\\ STNNO)                {\))(\)     (i2]     IETF   RFC 351!    RMR                      ' Pro lefor(Vi   AucioWOOLand  Video  Coaerences wi  Minimal Control
+    [3]     IE@F RFC ah  F wing Rea e Transport Protocol(RTP)andCOE RTP     C@ntrol Pgptocol(RTCP)  Packets over Connéction-Oriented))\                                       Xs        Navi,       TrarispoICO),
+     [15]1]     IETF   RFC 67aNO)        dO       人(人NON)UNS)   几0NUN                      IETF   RFC 7798  “Rep  Poste Format for  High Efficienéy Video Coding    (HEV            人  WE 差  二
+
+
+
+
+
+                                                                                                                   17
