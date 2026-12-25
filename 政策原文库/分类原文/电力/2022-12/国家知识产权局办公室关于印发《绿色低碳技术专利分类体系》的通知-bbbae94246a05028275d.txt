@@ -1,0 +1,1353 @@
+国家知识产权局办公室关于印发《绿色低碳技术专利分类体系》的通知
+
+国知办函规字〔2022〕1044号
+
+各省、自治区、直辖市和新疆生产建设兵团知识产权局，四川省知识产权服务促进中心，各地方有关中心；国家知识产权局局机关各部门，专利局各部门，商标局，局其他直属单位、各社会团体：
+
+现将编制的《绿色低碳技术专利分类体系》印发给你们，请结合实际在工作中参照使用。
+
+国家知识产权局办公室
+
+2022年12月13日
+
+绿色低碳技术专利分类体系
+
+
+
+  一、制定目的
+
+  为深入贯彻党的二十大关于加快发展方式绿色转型、积极稳
+
+妥推进碳达峰碳中和的精神，落实《中共中央国务院关于完整
+
+准确全面贯彻新发展理念做好碳达峰碳中和工作的意见》《国务
+院关于印发2030 年前碳达峰行动方案的通知》等重大战略决策，
+按照《国务院关于印发“十四五”国家知识产权保护和运用规划的
+通知》（国发〔2021〕20 号）部署要求，围绕“双碳”目标，明确
+
+绿色低碳技术专利统计监测依据，促进绿色低碳技术专利国际交
+
+流和转移转化，推进绿色低碳技术创新和专利产业化，特制定本
+
+分类体系。
+
+  二、定义和范围
+
+  绿色低碳技术包括主要通过传统能源清洁利用、节能增效、
+
+新能源利用和温室气体捕集利用封存等实现减碳、零碳和负碳效
+
+果的有关技术，不包括减污、资源循环利用等起到降碳协同效果
+
+的绿色技术。绿色低碳技术专利，是指以绿色低碳技术为发明主
+
+题的专利，与现有技术相比，应当具有降低碳排放的技术效果。
+
+  三、编制原则
+
+  （一）以党中央、国务院重要部署为指导。本分类以《中共
+
+中央国务院关于完整准确全面贯彻新发展理念做好碳达峰碳中
+
+
+
+
+                           — 1 —
+
+和工作的意见》《国务院关于印发2030 年前碳达峰行动方案的
+
+通知》等有关重要政策文件为指导。
+
+  （二）以推动绿色低碳技术创新为导向。本分类聚焦低碳零
+
+碳负碳关键核心技术，结合绿色产业指导目录、国家工业节能技
+
+术推荐目录、节能环保清洁产业统计分类等，重点选取与碳排放
+
+直接相关的技术，构建与专利衔接的分类体系，支撑绿色低碳技
+
+术知识产权保护和转化。
+
+  （三）以突出国情和发展阶段为特征。本分类立足我国富煤
+
+贫油少气能源资源禀赋，坚持先立后破，有计划分步骤实施碳达
+
+峰行动，突出传统化石能源特别是煤炭清洁高效利用技术创新，
+
+关注节能降耗和替代能源技术的发展，促进生产方式和生活方式
+
+绿色化转型。
+
+  （四）以国际专利分类体系为基础。本分类体系构建上采用
+
+国际专利分类与绿色低碳技术对照的架构，借鉴世界知识产权组
+
+织绿色技术清单和日本特许厅的绿色转型技术清单等，实现分类
+
+体系国际可比，支撑全球绿色低碳技术数据库的构建，助力绿色
+
+低碳技术专利国际交流和转移转化。
+
+  四、结构和编码
+
+  本分类体系为独立的分类体系，采用线分类法，将绿色低碳
+
+技术划分为四级技术分支。一级技术分支包括化石能源降碳技术、
+
+节能与能量回收利用、清洁能源、储能技术、温室气体捕集利用
+封存等5 个技术分支。其中，化石能源降碳技术包括煤炭清洁高
+
+
+
+ — 2 —
+
+效利用、石油及天然气清洁化等2 个二级技术分支，下设7 个三
+级技术分支、32 个四级技术分支；节能与能量回收利用包括节
+油技术、节气技术、节电技术、能量回收利用等4 个二级技术分
+支，下设14 个三级技术分支；清洁能源包括水能、太阳能、风
+能、海洋能、地热能、氢能，生物质能、核能等8 个二级技术分
+支，下设22 个三级技术分支、14 个四级技术分支；储能技术包
+括机械储能、热储能、电化学储能等3 个二级技术分支，下设7
+个三级技术分支；温室气体捕集利用封存包括CO2 的捕集利用
+封存、其它温室气体减排等2 个二级技术分支，下设6 个三级技
+术分支、16 个四级技术分支。将上述绿色低碳技术建立与国际
+专利分类的参照关系，经合并去重，共涉及国际专利分类表8 个
+部、47 个大类、108 个小类、1090 个大组、9934 个小组。
+
+  五、有关说明
+     1. 本分类体系建立了绿色低碳技术与《国际专利分类表》
+
+的参照关系。绿色低碳技术对应一个或多个国际专利分类，表示
+
+该国际专利分类下专利与所述绿色低碳技术相关。
+     2. 本分类体系“国际专利分类”列中“部分涉及”表示该
+
+国际专利分类层级及以下分类号的部分专利涉及绿色低碳技术；
+
+“全部涉及”表示该国际专利分类层级及以下分类号的所有专利
+
+都涉及绿色低碳技术。
+     3. 本分类体系使用《国际专利分类表（IPC 2022）》为参照
+
+基础。
+
+
+
+                           — 3 —
+
+六、绿色低碳技术专利分类体系表
+  本分类体系表包含一级技术分支（5 个）、二级技术分支（19
+个）、三级技术分支（56 个）、四级技术分支（62 个）共142 个。
+
+技术分支编号  技术分支名称            国际专利分类
+
+ 1      化石能源降碳技术
+
+ 1.1     煤炭清洁高效利用
+
+ 1.1.1    煤炭低碳开采
+
+                 部分涉及：
+ 1.1.1.1   保水开采技术         E02D17/20,E02D19/06;
+                                   E21C41/16,E21F15/00
+
+                 全部涉及：
+ 1.1.1.2   褐煤开采                                   E21C41/18,E21C41/28,E21C47/02
+
+                 部分涉及：
+                                  B01D21/01; 1.1.1.3   资源综合利用技术                                    C02F1/48,C02F1/52,C02F9/12;
+                                   C02F103/10,E21B21/01,E21F5/00,E21F7/00
+
+                 部分涉及：
+ 1.1.1,4   地下气化技术         E21B43/295;
+                                 E21C41/16
+
+                 部分涉及：
+ 1.1.1.5   井下处理技术                                   E21B43/24,E21F15/00
+
+                 部分涉及：
+ 1.1.1.6   智能控制技术                                   E21B21/08,E21B44/00,E21F17/18
+
+                 部分涉及：
+ 1.1.1.7   先进绿色选煤技术     B03,B07B,B07C5/00;
+                                  B03B13/00,B07B13/04
+
+                 部分涉及：
+ 1.1.1.8   水源热泵技术                                   F24D3/18,F24D12/02,F24H4/00,F25B30/06
+
+                 部分涉及：
+                                   E21B43/12,E21B43/16,E21B43/25,E21C25/00,E21C27/00,E2 1.1.1.9   设备节能改造技术                                   1C29/00,E21C31/00,E21C35/00,E21C39/00,E21F1/00,E21F13
+                                     /00,E21F17/00,E99
+
+ 1.1.2    煤炭发电
+
+      整体煤气化联合循环 部分涉及：
+ 1.1.2.1      发电系统             F01D15/10,F01K23/02,F02C6/00
+
+
+ — 4 —
+
+技术分支编号  技术分支名称            国际专利分类
+
+                 全部涉及：
+                                   F01K7/32,F22B3/08,F22B35/12 1.1.2.2   超临界发电技术                 部分涉及：
+                                 F01K25/10
+
+                 部分涉及：
+ 1.1.2.3   热电联产             F01K9/00,F01K13/00,F01K17/00,F01K19/00,F02G5/02,F25B
+                                     27/02
+
+                 部分涉及：
+ 1.1.2.4   分布式发电                                   H02J3/38
+
+ 1.1.3    工业用煤
+
+                 部分涉及：
+ 1.1.3.1   煤粉制备技术         F23K1/00;
+                                   C10J3/00,C10L9/00,C10L10/00
+
+                 全部涉及：
+                                  F02B45/02
+                 部分涉及：
+                                   F23D14/26,F23D14/32,F23D14/58,F23D14/66,F23D23/00,F2 1.1.3.2   高效燃烧技术                                    3L7/00,F23L15/00,F23R3/28,F24V30/00,F27B1/26,F27B1/28,
+                                    F27B3/28,F27B5/18,F27B7/42,F27B9/40,F27B13/14,F27B14/
+                                    20,F27D19/00,F27D21/00;
+                                   F23B10/00,F23B70/00,F23C6/00,F23K3/00,F23N,F23R
+
+                 全部涉及：
+                                 C10B53/04
+ 1.1.3.3   干熄焦技术     部分涉及：
+                                   C10B21/00,C10B39/00,C10B41/00,C10B47/00,C10B49/00,C1
+                                   0B55/00,C10B57/00
+
+                 部分涉及：
+ 1.1.3.4   烟气处理技术         B01D53/48,B01D53/60,B01D53/62,F23J15/02;
+                                 C21C5/38
+
+                 部分涉及：
+ 1.1.3.5   工业炉节能改造       C21B13/08,C22B1/216,C22B15/06,F23C9/00,F23C99/00,F25
+                                   B27/02,F25B29/00
+
+       煤化工（气化，液化和
+ 1.1.4      焦化）
+
+                 部分涉及：
+ 1.1.4.1   煤制燃料                                 C10L1/00
+
+       煤制化学品（包括煤制 部分涉及：
+ 1.1.4.2    甲醇，煤制烯烃，煤制  C07C2/06,C07C2/40,C07C2/44,C07C2/54,C07C2/74,C07C11/
+      芳烃）                02,C07C11/12,C07C11/21,C07C15/00,C07C25/00,C07C31/04,
+
+
+                           — 5 —
+
+技术分支编号  技术分支名称            国际专利分类
+
+                                  C10G45/00,C10G47/00,C10G49/00,C10G65/00,C10G67/00,C
+                                    10G69/00;
+                             C07C
+
+                 部分涉及：
+ 1.1.4.3   煤气化                                   C10B,C10L3/00,C10J3/00
+ 1.2     石油及天然气清洁化
+ 1.2.1    石油低碳开采
+
+                 部分涉及：
+ 1.2.1.1   油田高效开采技术                                   E21B43/12,E21B43/24,E21B43/25,E21B43/34,E21F15/00
+
+                 部分涉及：
+ 1.2.1.2     CO2 驱油技术         E21B43/16;
+                                 E21B43/22
+
+                 部分涉及：
+ 1.2.1.3   瓦斯利用技术                                  E21F7/00
+
+                 部分涉及：
+ 1.2.1.4   智能控制技术                                  E21F17/18
+
+                 部分涉及：
+ 1.2.1.5   其他低碳开采技术                                E21
+
+ 1.2.2    清洁石油化工及转化
+
+                 全部涉及：
+                                  C10G1/06,C10G45/00,C10G47/00,C10G65/00,C10G67/00,C1
+ 1.2.2.1   加氢技术             0G69/00
+                 部分涉及：
+                                 C07C7/163
+
+                 部分涉及：
+ 1.2.2.2   炼化制氢                                 C01B3/00
+
+                 全部涉及：
+                                  C10G11/05,C10G11/14       先进炼油技术（包括组
+ 1.2.2.3              部分涉及：      分炼油，分子炼油）
+                                    C07C7/04,C07C11/02,F25J3/02;
+                               C10
+
+ 1.2.3    天然气开采与转化
+
+                 部分涉及：
+                                   E21B43/12,E21B43/14,E21B43/16,E21B43/25,E21B43/34,E2 1.2.3.1   天然气低碳开采技术                                     1F7/00,E21F17/18;
+                                E21
+
+
+
+ — 6 —
+
+技术分支编号  技术分支名称            国际专利分类
+
+                 部分涉及：
+ 1.2.3.2   天然气制液体燃料     C01B3/32,C07C2/00,C07C7/00,C07C11/02,C07C11/24,C07C
+                                    29/151
+
+                 部分涉及：
+ 1.2.3.3   天然气制甲醇         C07C31/04;
+                                 C10L3/06
+
+ 2      节能与能量回收利用
+
+ 2.1     节油技术
+
+                 全部涉及：
+ 2.1.1    燃烧发动机怠速控制                                 F02D17/00
+
+                 全部涉及：
+ 2.1.2    气体燃料内燃机                                  F02B43/02
+
+                 全部涉及：
+ 2.1.3    燃料控制技术                                   F02C9/32,F02C9/36,F02C9/38
+
+                 全部涉及：
+ 2.1.4    电气控制技术                                 F02D43/00
+
+                 全部涉及：
+ 2.1.5    燃料回收技术                                F02M33/02
+
+                 全部涉及：
+ 2.1.6    燃烧优化技术                                 F02D41/00
+
+ 2.2     节气技术
+
+                 全部涉及：
+                                   F02B69/04,F02C3/22,F02C3/28,F02M21/00,F23D14/02,F23D 2.2.1    气体燃烧器                                   14/20,F23D14/28,F23D14/32,F23D14/34,F23D14/60,F23Q2/1
+                                    6,F23Q7/10,F23R3/00,F24C3/00
+
+                 全部涉及：
+ 2.2.2    燃料预混技术                                   F02B1/00,F02B11/00,F02B13/02,F02B13/06
+
+                 全部涉及：
+                                   F02B3/00,F02B7/00,F02B9/00,F02B23/10,F02B51/00,F02B57 2.2.3    燃烧优化技术                                   /02,F02D19/00,F02D21/00,F02M13/08,F23D14/22,F23D17/00
+                                   ,F23G5/12,F23N5/18,F23Q1/04
+
+                 全部涉及：
+ 2.2.4    燃料预热技术                                 F23D14/66
+
+ 2.3     节电技术
+
+                 全部涉及：
+ 2.3.1    新型照明                                   F21K9/00,F21Y115/00
+
+
+                           — 7 —
+
+技术分支编号  技术分支名称            国际专利分类
+
+                 全部涉及：
+ 2.3.2    用电控制                                   F15B9/03,F15B9/17,F16D27/00,F16D28/00,H04W52/02
+
+                 部分涉及：
+                                   G01R31/00,G05B19/02,G06Q50/06,H02J3/00,H02J13/00; 2.3.3    智能电网                                H02B,H02J,H02M;
+                                    H02J1/00,H02J7/35
+ 2.4     能量回收利用
+
+                 全部涉及：
+                                   B60L7/10,B60T1/10,D21F5/20,F01K17/02,F01K17/06,F01K2
+                                    7/02,F02C7/10,F02G5/00,F15B21/14,F16D61/00,F17C9/04,F2 2.4.1    能量回收利用                                    2B1/16,F22B1/18,F22D1/40,F22G1/02,F22G1/12,F22G5/06,F
+                                    23G5/46,F24F3/147,F24F12/00,F24H8/00,F27D17/00,F28C1/
+                                  08
+ 3      清洁能源
+
+ 3.1     水能
+
+ 3.1.1    水力发电
+ 3.1.1.1   流体发动机     全部涉及：
+                                    F03B1/00,F03B3/00,F03B13/06,F03B13/08,F03B13/10,F03B
+                                    15/20,H02P101/10
+                 部分涉及：
+                            H02K
+
+                 全部涉及：
+ 3.1.1.2   水力发电站                                  E02B9/00(NOT:E02B9/08)
+
+                 全部涉及：
+ 3.1.2    水力机械                                   F03B7/00,F03B17/02(NOT:F03B17/04),F03B17/06
+
+ 3.2     太阳能
+
+                 全部涉及：
+ 3.2.1    光热转换                                    F02C1/05,F24C9/00,F24D101/40,F24J2/00,F24S
+
+ 3.2.2    光伏转换
+
+                 部分涉及：
+ 3.2.2.1   染料敏化太阳能电池                                 H01G9/20,H01M14/00
+
+      有机化合物太阳能电 部分涉及：
+ 3.2.2.2      池                   H01L51/42
+
+                 部分涉及：
+ 3.2.2.3   硅太阳能电池                                 H01L31/00
+
+      多元化合物太阳能电 部分涉及：
+ 3.2.2.4      池                   H01L31/00
+
+
+ — 8 —
+
+技术分支编号  技术分支名称            国际专利分类
+
+      太阳能电池封装、模 部分涉及：
+ 3.2.2.5      块、零部件等         E04D13/18,H01L31/00
+
+                 全部涉及：
+ 3.2.2.6   光伏系统                              H02S
+
+                 全部涉及：
+ 3.2.3    太阳能机械                                 F03G6/00
+
+ 3.3     风能
+
+                 全部涉及：
+ 3.3.1    风力发电                                 F03D,H02P101/15
+
+                 全部涉及：
+ 3.3.2    风力机械                                  F04B17/02
+
+ 3.4     海洋能
+
+ 3.4.1    潮汐能或波能
+
+                 全部涉及：
+ 3.4.1.1   潮汐能或波能发动机                                  F03B13/12
+
+                 全部涉及：
+ 3.4.1.2   潮汐能或波能发电站                                 E02B9/08
+ 3.4.2     海洋热能转换（OTEC）全部涉及：                                 F03G7/05
+
+ 3.5     地热能
+
+                 全部涉及：
+ 3.5.1    地热直接利用                                    F24J3/08,F24T
+
+                 全部涉及：
+ 3.5.2    地热产生机械能                                 F03G4/00
+
+ 3.6     氢能
+
+                 全部涉及：
+                                 C01B3/00 3.6.1    制氢技术                 部分涉及：
+                                   B01J27/24,C12P3/00,C25B1/00,C25B9/00,C25B15/00
+
+ 3.6.2    储氢技术
+
+                 部分涉及：
+ 3.6.2.1   液化储氢                               F17C
+
+                 部分涉及：
+ 3.6.2.2   合金储氢                                  B22F,B82Y,C01B6/00,C22C
+
+
+                           — 9 —
+
+技术分支编号  技术分支名称            国际专利分类
+
+                 全部涉及：
+                                  F25B17/12 3.6.2.3   无机储氢                 部分涉及：
+                                   B01J20/00,C01B31/00,C01B32/00
+
+                 部分涉及：
+ 3.6.2.4   有机储氢             C08G18/00,C08G59/00,C08G77/00,C08K3/00,C08K5/00,C08
+                                   L63/00,C08L83/00,C08L101/00
+
+                 部分涉及：
+ 3.6.3    氢燃料电池                                H01M4/86,H01M8/00,H01M12/00
+
+                 全部涉及：
+ 3.6.4    氢制冷                                    F25J1/02
+ 3.7     生物质能
+
+                 全部涉及：
+                                 C10G1/00(NOT:C10G1/10),C10L1/02,C10L3/00(NOT:C10L3 3.7.1    生物燃料                                    /02,C10L3/04,C10L3/06,C10L3/10,C10L3/12),C10L5/40,C12
+                                    P7/06
+
+                 全部涉及：
+ 3.7.2    生物发酵或厌氧处理                                  C02F11/04,C12M1/107
+
+      生物质高温分解或气 全部涉及：
+ 3.7.3      化                    C10B53/00,C10J3/00
+ 3.8     核能
+
+                 全部涉及：
+ 3.8.1    核聚变                            G21B
+
+                 全部涉及：
+ 3.8.2    核裂变                            G21C
+
+                 全部涉及：
+ 3.8.3    核动力                                 G21H,G21J3/00
+
+                 全部涉及：
+ 3.8.4    核能发电                            G21D
+ 4      储能技术
+ 4.1     机械储能
+
+                 全部涉及：
+ 4.1.1    压缩空气                                  F02C6/16
+
+                 全部涉及：
+                                    H02J1/16,H02J3/28,H02J3/30,H02J15/00,H02K7/02,F03D9/1 4.1.2    动能存储                                   2,F03G7/08,F04B41/02,B60K6/10,B60K6/12,B60K6/30,B60L
+                                     50/30
+ 4.2     热储能
+
+
+ — 10 —
+
+技术分支编号  技术分支名称            国际专利分类
+
+                 全部涉及：
+ 4.2.1    储热设备                                  F24H7/00,F28D20/00
+
+                 全部涉及：
+ 4.2.2    储热材料                                  C09K5/00,F22B1/06
+ 4.3     电化学储能
+
+                 全部涉及：
+ 4.3.1    二次电池            H01M10/00,H01M50/00,H01M4/02(NOT:H01M4/06,H01M4/
+                                      86)
+
+                 全部涉及：
+ 4.3.2    电容器                                H01G11/00
+
+                 全部涉及：
+ 4.3.3    车用电池或电容器     B60K1/04,B60K6/28,B60L50/40,B60L50/50,B60L58/00,B60
+                                  R16/04,B60W10/26
+
+      温室气体捕集利用封
+ 5      存
+
+ 5.1       CO2 的捕集利用封存
+ 5.1.1    碳捕集
+
+                 部分涉及：
+ 5.1.1.1   吸附分离                                   B01D15/00,B01D53/02,B01J20/00
+
+                 部分涉及：
+ 5.1.1.2   吸收分离                                 B01D53/14
+
+                 部分涉及：
+ 5.1.1.3    液化/固化分离                                    F25J3/00
+
+                 部分涉及：
+ 5.1.1.4   化学净化                                 B01D53/34 (NOT:B01D53/84)
+
+                 部分涉及：
+ 5.1.1.5   生物捕集                                 B01D53/84
+
+                 部分涉及：
+                                  B01D53/22,B01D53/24,B01D53/26,B01D53/30,B01D53/32,C 5.1.1.6   其他碳捕集技术                                  12M1/00;
+                                  C01B31/20,C01B32/50
+ 5.1.2    碳利用
+
+                 全部涉及：
+                                   C01B31/22,C01B32/55,C07C1/12,C07C273/04,C07C51/15,C0
+                                  7C68/04
+ 5.1.2.1     CO2 化学品     部分涉及：
+                                  B29,C01B32/60,C07C263/04,C07C265/00,C07C269/04,C07C
+                                   271/00,C07C69/96,C07D317/34,C08,C10B53/07,C25B3/04,C
+                                  25B3/26
+
+                 部分涉及：
+ 5.1.2.2   混凝土建材等                                  B28B11/24,C04
+
+
+                           — 11 —
+
+技术分支编号  技术分支名称            国际专利分类
+
+                 部分涉及：
+ 5.1.2.3   加氢催化                                  C07C29/151,C07C29/153,C07C29/154
+
+                 部分涉及：
+ 5.1.2.4   食品                                  C12C,C12F3/00,C12G3/00,A23L
+
+                 部分涉及：
+ 5.1.2.5   消防                                 A62C13/00
+
+                 部分涉及：
+ 5.1.2.6   制冷                                   F25B,F25D3/12,F25J1/00
+ 5.1.3    碳封存
+
+                 部分涉及：
+ 5.1.3.1   地下封存技术                                   B65G5/00,E21B41/00,E21B43/00,E21F15/08,E21F17/16
+
+                 部分涉及：
+ 5.1.3.2   容器封存技术                                  F17C1/00
+
+                 部分涉及：
+ 5.1.3.3   封存监测技术                             G01M,G01N
+
+                 部分涉及：
+ 5.1.3.4   其他封存技术                                  C01B31/20,C01B32/50
+ 5.2     其它温室气体减排
+
+                 部分涉及：
+ 5.2.1    甲烷减排技术                                  B01D15/00,B01D46/00,B01D53/00,B01J20/00,G01N30/00
+
+                 部分涉及：
+ 5.2.2    氧化亚氮减排技术                                  B01D15/00,B01D46/00,B01D53/00,B01J20/00,G01N30/00
+
+                 部分涉及：
+ 5.2.3    含氟气体减排技术                                  B01D15/00,B01D46/00,B01D53/00,B01J20/00,G01N30/00
+
+
+
+
+
+ — 12 —
+
+七、绿色低碳技术专利分类体系参考检索式
+
+  绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+
+1 化石能源降碳技术
+1.1 煤炭清洁高效利用
+1.1.1 煤炭低碳开采
+1.1.1.1 保水开采技术       E02D17/20,E02D19/06 (煤OR COAL) (2N) (采    IPC=(E02D17/20 OR E02D19/06)  无
+                                 OR 矿OR 井OR      AND TIABC=((煤OR COAL) (2N)
+                                   EXCAVAT* OR MINE OR (采OR 矿OR 井OR
+                                     MINING OR          EXCAVAT* OR MINE OR MINING
+                                     PRODUCTING)        OR PRODUCTING))
+                          E21C41/16,E21F15/00 (煤OR COAL) AND (((水  IPC=(E21C41/16 OR E21F15/00)
+                                 OR WATER) (2N)      AND TIABC=((煤OR COAL) AND
+                                       PRESERV*) OR 保水OR (((水OR WATER) (2N)
+                                    WATER-PRESERVED OR  PRESERV*) OR 保水OR
+                                      AQUIFER-PROTECTIVE  WATER-PRESERVED OR
+                                 OR (AQUIFER (2N)      AQUIFER-PROTECTIVE OR
+                                         PROTECT*))           (AQUIFER (2N) PROTECT*)))
+1.1.1.2 褐煤开采           E21C41/18,E21C41/28, 无                      IPC=(E21C41/18 OR E21C41/28 OR 无
+                         E21C47/02                                    E21C47/02)
+1.1.1.3 资源综合利用技术   B01D21/01,C02F1/48,C (煤OR COAL) (2N) (采    IPC=(B01D21/01 OR C02F1/48 OR 无
+                           02F1/52,C02F9/12    OR 矿OR 井OR        C02F1/52 OR C02F9/12) AND
+                                   EXCAVAT* OR MINE OR TIABC=((煤OR COAL) (2N) (采
+                                     MINING OR          OR 矿OR 井OR EXCAVAT* OR
+                                     PRODUCTING)        MINE OR MINING OR
+                                                           PRODUCTING))
+                          C02F103/10,E21B21/01 煤OR COAL             IPC=(C02F103/10 OR E21B21/01
+                           ,E21F5/00,E21F7/00                    OR E21F5/00 OR E21F7/00) AND
+                                                    TIABC=(煤OR COAL)
+1.1.1.4 地下气化技术       E21B43/295     煤OR COAL             IPC=(E21B43/295) AND TIABC=(煤 无
+                                                   OR COAL)
+                         E21C41/16       (煤OR COAL) (S) (气化   IPC=(E21C41/16) AND TIABC=((煤
+                                         — 13 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                 OR GAS OR          OR COAL) (S) (气化OR GAS OR
+                                       GASIFICATION OR      GASIFICATION OR GASIFYING
+                                      GASIFYING OR       OR GASIFIED))
+                                          GASIFIED)
+1.1.1.5 井下处理技术       E21B43/24,E21F15/00 煤OR COAL             IPC=(E21B43/24 OR E21F15/00)  无
+                                                 AND TIABC=(煤OR COAL)
+1.1.1.6 智能控制技术       E21B21/08,E21B44/00, 煤OR COAL             IPC=(E21B21/08 OR E21B44/00 OR 无
+                          E21F17/18                                      E21F17/18) AND TIABC=(煤OR
+                                                          COAL)
+1.1.1.7 先进绿色选煤技术   B03,B07B,B07C5/00  (煤OR COAL) AND (控制 IPC=(B03 OR B07B OR B07C5/00) 无
+                                 OR 监控OR 智能OR   AND TIABC=((煤OR COAL) AND
+                                   CONTROL* OR      (控制OR 监控OR 智能OR
+                                         INTELLIGENT*)       CONTROL* OR INTELLIGENT*))
+                         B03B13/00,B07B13/04 煤OR COAL            IPC=(B03B13/00 OR B07B13/04)
+                                                 AND TIABC=((煤OR COAL))
+1.1.1.8 水源热泵技术       F24D3/18,F24D12/02,F (煤OR COAL) (2N) (采    IPC=(F24D3/18 OR F24D12/02 OR 无
+                          24H4/00,F25B30/06   OR 矿OR 井OR        F24H4/00 OR F25B30/06) AND
+                                   EXCAVAT* OR MINE OR TIABC=((煤OR COAL) (2N) (采
+                                     MINING OR          OR 矿OR 井OR EXCAVAT* OR
+                                     PRODUCTING)        MINE OR MINING OR
+                                                           PRODUCTING))
+1.1.1.9 设备节能改造技术   E21B43/12,E21B43/16, ((煤OR COAL) (2N)(采    IPC=(E21B43/12 OR E21B43/16 OR 无
+                          E21B43/25,E21C25/00, OR 矿OR 井OR        E21B43/25 OR E21C25/00 OR
+                          E21C27/00,E21C29/00, EXCAVAT* OR MINE OR  E21C27/00 OR E21C29/00 OR
+                          E21C31/00,E21C35/00, MINING OR             E21C31/00 OR E21C35/00 OR
+                          E21C39/00,E21F1/00,E PRODUCTING)) AND (节  E21C39/00 OR E21F1/00 OR
+                           21F13/00,E21F17/00,E9 能OR 节碳OR 节约OR E21F13/00 OR E21F17/00 OR E99)
+                         9          绿色OR 低碳OR SAV*  AND TIABC=(((煤OR COAL)
+                                 OR ENERGY OR        (2N)(采OR 矿OR 井OR
+                                    ECONOMIZ* OR       EXCAVAT* OR MINE OR MINING
+                                    RETRENCH* OR       OR PRODUCTING)) AND (节能
+— 14 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                    RECYCL* OR CLEAN* OR OR 节碳OR 节约OR 绿色OR
+                                       SUBSTITUT* OR     低碳OR SAV* OR ENERGY OR
+                                    ALTERNATIVE OR      ECONOMIZ* OR RETRENCH* OR
+                                  GREEN OR (减排OR 减  RECYCL* OR CLEAN* OR
+                        碳OR (LOW* OR       SUBSTITUT* OR ALTERNATIVE
+                                      REDUC*) (2N) CARBON)) OR GREEN OR (减排OR 减碳OR
+                                                         (LOW* OR REDUC*) (2N)
+                                                             CARBON)))
+1.1.2 煤炭发电
+1.1.2.1 整体煤气化联合循环 F01D15/10,F01K23/02, 整体气化联合循环OR 联  IPC=(F01D15/10 OR F01K23/02 OR 无
+发电系统                 F02C6/00      合循环发电OR IGCC OR  F02C6/00) AND TIABC=(整体气化
+                                      (INTEGRATED      联合循环OR 联合循环发电OR
+                                       GASIFICATION         IGCC OR (INTEGRATED
+                                  COMBINED CYCLE) OR  GASIFICATION COMBINED
+                                      ((COMBINED CYCLE)    CYCLE) OR ((COMBINED CYCLE)
+                                                (2N) (POWER OR          (2N) (POWER OR GENERATION)))
+                                       GENERATION))
+1.1.2.2 超临界发电技术     F01K7/32,F22B3/08,F2 无                      IPC=(F01K7/32 OR F22B3/08 OR  无
+                          2B35/12                                       F22B35/12)
+                         F01K25/10      超临界发电OR 超临界机  IPC=(F01K25/10) AND TIABC=(超
+                        组OR (SUPER (1W)   临界发电OR 超临界机组OR
+                                        CRITICAL (2W) (POWER  (SUPER (1W) CRITICAL (2W)
+                                 OR GENERAT*)) OR     (POWER OR GENERAT*)) OR
+                                        (SUPERCRITICAL (2W)   (SUPERCRITICAL (2W) (POWER
+                                    (POWER OR GENERAT*)) OR GENERAT*)))
+1.1.2.3 热电联产           F01K9/00,F01K13/00,F 热电联产OR 热电联供    IPC=(F01K9/00 OR F01K13/00 OR  Y02E20/14,Y02E20/16
+                          01K17/00,F01K19/00,F OR 多联产OR 多联供    F01K17/00 OR F01K19/00 OR       ,Y02E20/18,Y02E20/1
+                          02G5/02,F25B27/02   OR COGENERATION OR  F02G5/02 OR F25B27/02) AND     85
+                                   POLYGENERATION    TIABC=(热电联产OR 热电联供
+                                                   OR 多联产OR 多联供OR
+                                                      COGENERATION OR
+                                         — 15 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                                        POLYGENERATION)
+1.1.2.4 分布式发电         H02J3/38       节能OR 节碳OR 节约   IPC=(H02J3/38) AND TIABC=(节能 无
+                                 OR 减排OR 减碳OR 绿 OR 节碳OR 节约OR 减排OR
+                        色OR 低碳OR SAV* OR 减碳OR 绿色OR 低碳OR SAV*
+                                  ENERGY OR ECONOMIZ* OR ENERGY OR ECONOMIZ* OR
+                                 OR RETRENCH* OR     RETRENCH* OR RECYCL* OR
+                                    RECYCL* OR CLEAN* OR CLEAN* OR SUBSTITUT* OR
+                                       SUBSTITUT* OR       ALTERNATIVE OR GREEN OR
+                                    ALTERNATIVE OR      ((LOW* OR REDUC*) (2N)
+                                  GREEN OR ((LOW* OR   CARBON))
+                                      REDUC*) (2N) CARBON)
+1.1.3 工业用煤
+1.1.3.1 煤粉制备技术       F23K1/00      节能OR 节碳OR 节约   IPC=(F23K1/00) AND TIABC=(节能 无
+                                 OR 减排OR 减碳OR 绿 OR 节碳OR 节约OR 减排OR
+                        色OR 低碳OR SAV* OR 减碳OR 绿色OR 低碳OR SAV*
+                                  ENERGY OR ECONOMIZ* OR ENERGY OR ECONOMIZ* OR
+                                 OR RETRENCH* OR     RETRENCH* OR RECYCL* OR
+                                    RECYCL* OR CLEAN* OR CLEAN* OR SUBSTITUT* OR
+                                       SUBSTITUT* OR       ALTERNATIVE OR GREEN OR
+                                    ALTERNATIVE OR      ((LOW* OR REDUC*) (2N)
+                                  GREEN OR ((LOW* OR   CARBON))
+                                      REDUC*) (2N) CARBON)
+                          C10J3/00,C10L9/00,C1 煤OR COAL             IPC=(C10J3/00 OR C10L9/00 OR
+                          0L10/00                                       C10L10/00) AND TIABC=(煤OR
+                                                          COAL)
+1.1.3.2 高效燃烧技术       F02B45/02      无                       IPC=(F02B45/02)                 Y02E20/30,Y02E20/32
+                          F23D14/26,F23D14/32, 煤OR COAL             IPC=(F23D14/26 OR F23D14/32 OR  ,Y02E20/34
+                          F23D14/58,F23D14/66,                         F23D14/58 OR F23D14/66 OR
+                          F23D23/00,F23L7/00,F                         F23D23/00 OR F23L7/00 OR
+                           23L15/00,F23R3/28,F24                         F23L15/00 OR F23R3/28 OR
+                          V30/00,F27B1/26,F27B                         24V30/00 OR F27B1/26 OR
+— 16 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                           1/28,F27B3/28,F27B5/1                         F27B1/28 OR F27B3/28 OR
+                           8,F27B7/42,F27B9/40,F                         F27B5/18 OR F27B7/42 OR
+                           27B13/14,F27B14/20,F                          F27B9/40 OR F27B13/14 OR
+                          27D19/00,F27D21/00                           F27B14/20 OR F27D19/00 OR
+                                                                        F27D21/00) AND TIABC=(煤OR
+                                                          COAL)
+                          F23B10/00,F23B70/00, NOT: 生物质OR 秸秆    IPC=(F23B10/00 OR F23B70/00 OR
+                          F23C6/00,F23K3/00,F2 OR 甘蔗OR 蔗渣OR 废 F23C6/00 OR F23K3/00 OR F23N
+                        3N,F23R       弃物OR 固废or 废物   OR F23R) NOT TI=(生物质OR 秸
+                                 OR 垃圾OR STRAW OR 秆OR 甘蔗OR 蔗渣OR 废弃物
+                                    BIOMASS OR (SOLID    OR 固废or 废物OR 垃圾OR
+                                           (1W) WASTE) OR      STRAW OR BIOMASS OR (SOLID
+                                 GARBAGE OR REFUSE   (1W) WASTE) OR GARBAGE OR
+                                 OR RUBBISH          REFUSE OR RUBBISH)
+1.1.3.3 干熄焦技术        C10B53/04      无                       IPC=(C10B53/04)        无
+                          C10B21/00,C10B39/00, (煤OR COAL) AND (节能 IPC=(C10B21/00 OR C10B39/00 OR
+                          C10B41/00,C10B47/00, OR 节碳OR 节约OR 减 C10B41/00 OR C10B47/00 OR
+                          C10B49/00,C10B55/00, 排OR 减碳OR 绿色OR C10B49/00 OR C10B55/00 OR
+                         C10B57/00      低碳OR SAV* OR        C10B57/00) AND TIABC=((煤OR
+                                  ENERGY OR ECONOMIZ* COAL) AND (节能OR 节碳OR
+                                 OR RETRENCH* OR   节约OR 减排OR 减碳OR 绿色
+                                    RECYCL* OR CLEAN* OR OR 低碳OR SAV* OR ENERGY
+                                       SUBSTITUT* OR       OR ECONOMIZ* OR RETRENCH*
+                                    ALTERNATIVE OR     OR RECYCL* OR CLEAN* OR
+                                  GREEN OR ((LOW* OR   SUBSTITUT* OR ALTERNATIVE
+                                      REDUC*) (2N) CARBON)) OR GREEN OR ((LOW* OR
+                                                          REDUC*) (2N) CARBON)))
+1.1.3.4 烟气处理技术       B01D53/48,B01D53/60, 煤OR COAL            IPC=(B01D53/48 OR B01D53/60 OR 无
+                          B01D53/62,F23J15/02                          B01D53/62 OR F23J15/02) AND
+                                                    TIABC=(煤OR COAL)
+                         C21C5/38      节能OR 节碳OR 节约   IPC=(C21C5/38) AND TIABC=(节能
+                                         — 17 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                 OR 减排OR 减碳OR 绿 OR 节碳OR 节约OR 减排OR
+                        色OR 低碳OR SAV* OR 减碳OR 绿色OR 低碳OR SAV*
+                                  ENERGY OR ECONOMIZ* OR ENERGY OR ECONOMIZ* OR
+                                 OR RETRENCH* OR     RETRENCH* OR RECYCLl* OR
+                                       RECYCLl* OR CLEAN*   CLEAN* OR SUBSTITUT* OR
+                                 OR SUBSTITUT* OR     ALTERNATIVE OR GREEN OR
+                                    ALTERNATIVE OR      ((LOW* OR REDUC*) (2N)
+                                  GREEN OR ((LOW* OR   CARBON))
+                                      REDUC*) (2N) CARBON)
+1.1.3.5 工业炉节能改造     C21B13/08,C22B1/216, 节能OR 节碳OR 节约   IPC=(C21B13/08 OR C22B1/216 OR 无
+                          C22B15/06,F23C9/00,F OR 减排OR 减碳OR 绿 C22B15/06 OR F23C9/00 OR
+                           23C99/00,F25B27/02,F 色OR 低碳OR SAV* OR F23C99/00 OR F25B27/02 OR
+                          25B29/00         ENERGY OR ECONOMIZ* F25B29/00) AND TIABC=(节能OR
+                                 OR RETRENCH* OR   节碳OR 节约OR 减排OR 减碳
+                                       RECYCLl* OR CLEAN*  OR 绿色OR 低碳OR SAV* OR
+                                 OR SUBSTITUT* OR    ENERGY OR ECONOMIZ* OR
+                                    ALTERNATIVE OR      RETRENCH* OR RECYCLl* OR
+                                  GREEN OR ((LOW* OR   CLEAN* OR SUBSTITUT* OR
+                                      REDUC*) (2N) CARBON)  ALTERNATIVE OR GREEN OR
+                                                             ((LOW* OR REDUC*) (2N)
+                                                          CARBON))
+1.1.4 煤化工（气化，液化和
+焦化）
+1.1.4.1 煤制燃料           C10L1/00        (煤OR COAL) AND (节能 IPC=(C10L1/00) AND TIABC=((煤 无
+                                 OR 节碳OR 节约OR 绿 OR COAL) AND ((煤OR COAL)
+                        色OR 低碳OR 减排OR AND (节能OR 节碳OR 节约OR
+                        减碳OR SAV* OR    绿色OR 低碳OR 减排OR 减碳
+                                  ENERGY OR ECONOMIZ* OR SAV* OR ENERGY OR
+                                 OR RETRENCH* OR     ECONOMIZ* OR RETRENCH* OR
+                                    RECYCL* OR CLEAN* OR RECYCL* OR CLEAN* OR
+                                       SUBSTITUT* OR        SUBSTITUT* OR ALTERNATIVE
+
+— 18 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                    ALTERNATIVE OR     OR GREEN OR ((DECREAS* OR
+                                  GREEN OR ((DECREAS*  LOW* OR REDUC*) (2N)
+                                 OR LOW* OR REDUC*)   CARBON)))
+                                                (2N) CARBON))
+1.1.4.2 煤制化学品（包括煤 C07C2/06,C07C2/40,C0 煤OR COAL            IPC=(C07C2/06 OR C07C2/40 OR  无
+制甲醇，煤制烯烃，煤制芳 7C2/44,C07C2/54,C07C                        C07C2/44 OR C07C2/54 OR
+烃）                      2/74,C07C11/02,C07C1                         C07C2/74 OR C07C11/02 OR
+                          1/12,C07C11/21,C07C1                         C07C11/12 OR C07C11/21 OR
+                          5/00,C07C25/00,C07C3                         C07C15/00 OR C07C25/00 OR
+                          1/04,C10G45/00,C10G4                        C07C31/04 OR C10G45/00 OR
+                          7/00,C10G49/00,C10G6                        C10G47/00 OR C10G49/00 OR
+                          5/00,C10G67/00,C10G6                        C10G65/00 OR C10G67/00 OR
+                            9/00                                         C10G69/00) AND TIABC=(煤OR
+                                                          COAL)
+                      C07C          (煤OR COAL) AND (节能 IPC=(C07C) AND TIABC=((煤OR
+                                 OR 节碳OR 节约OR 绿 COAL) AND (节能OR 节碳OR
+                        色OR 低碳OR 减排OR 节约OR 绿色OR 低碳OR 减排
+                        减碳OR SAV* OR      OR 减碳OR SAV* OR ENERGY
+                                  ENERGY OR ECONOMIZ* OR ECONOMIZ* OR RETRENCH*
+                                 OR RETRENCH* OR    OR RECYCL* OR CLEAN* OR
+                                    RECYCL* OR CLEAN* OR SUBSTITUT* OR ALTERNATIVE
+                                       SUBSTITUT* OR       OR GREEN OR ((DECREAS* OR
+                                    ALTERNATIVE OR     LOW* OR REDUC*) (2N)
+                                  GREEN OR ((DECREAS*  CARBON)))
+                                 OR LOW* OR REDUC*)
+                                                (2N) CARBON))
+1.1.4.3 煤气化             C10B,C10L3/00,C10J3/ (煤OR COAL) AND (节能 IPC=(C10B OR C10L3/00 OR   无
+                         00             OR 节碳OR 节约OR 绿 C10J3/00) AND TIABC=((煤OR
+                        色OR 低碳OR 减排OR COAL) AND (节能OR 节碳OR
+                        减碳OR SAV* OR    节约OR 绿色OR 低碳OR 减排
+                                  ENERGY OR ECONOMIZ* OR 减碳OR SAV* OR ENERGY
+
+                                         — 19 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                 OR RETRENCH* OR    OR ECONOMIZ* OR RETRENCH*
+                                    RECYCL* OR CLEAN* OR OR RECYCL* OR CLEAN* OR
+                                       SUBSTITUT* OR        SUBSTITUT* OR ALTERNATIVE
+                                    ALTERNATIVE OR     OR GREEN OR ((DECREAS* OR
+                                  GREEN OR ((DECREAS*  LOW* OR REDUC*) (2N)
+                                 OR LOW* OR REDUC*)   CARBON)))
+                                                (2N) CARBON))
+1.2 石油及天然气清洁化
+1.2.1 石油低碳开采
+1.2.1.1 油田高效开采技术   E21B43/12,E21B43/24, 石油OR 原油OR 页岩油 IPC=(E21B43/12 OR E21B43/24 OR 无
+                          E21B43/25,E21B43/34, OR 油页岩OR 油井OR  E21B43/25 OR E21B43/34 OR
+                          E21F15/00         PETROLEUM OR PETRO  E21F15/00) AND TIABC=(石油OR
+                                  CRUDE OR OIL OR    原油OR 页岩油OR 油页岩OR
+                                       (SHALE (1N) OIL)    油井OR PETROLEUM OR PETRO
+                                                    CRUDE OR OIL OR (SHALE (1N)
+                                                                           OIL))
+1.2.1.2 CO2驱油技术       E21B43/16       (石油OR 原油OR 页岩  IPC=(E21B43/16) AND TIABC=((石 无
+                        油OR 油页岩OR 油井 油OR 原油OR 页岩油OR 油页
+                                 OR PETROLEUM OR   岩OR 油井OR PETROLEUM OR
+                                    PETRO CRUDE OR OIL   PETRO CRUDE OR OIL OR
+                                 OR (SHALE (1N) OIL))    (SHALE (1N) OIL)) AND ("CO2"
+                                AND ("CO2" OR 二氧化碳 OR 二氧化碳OR (CARBON
+                                 OR (CARBON DIOXIDE))  DIOXIDE)))
+                         E21B43/22      二氧化碳OR "CO2" OR   IPC=(E21B43/22) AND TIABC=(二
+                                    (CARBON DIOXIDE)   氧化碳OR "CO2" OR (CARBON
+                                                                 DIOXIDE))
+1.2.1.3 瓦斯利用技术       E21F7/00      石油OR 原油OR 页岩油 IPC=(E21F7/00) AND TIABC=(石油 无
+                                 OR 油页岩OR 油井OR OR 原油OR 页岩油OR 油页岩
+                                  PETROLEUM OR PETRO  OR 油井OR PETROLEUM OR
+                                  CRUDE OR OIL OR      PETRO CRUDE OR OIL OR
+                                       (SHALE (1N) OIL)       (SHALE (1N) OIL))
+— 20 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+1.2.1.4 智能控制技术       E21F17/18      石油OR 原油OR 页岩油 IPC=(E21F17/18) AND TIABC=(石 无
+                                 OR 油页岩OR 油井OR 油OR 原油OR 页岩油OR 油页
+                                  PETROLEUM OR PETRO 岩OR 油井OR PETROLEUM OR
+                                  CRUDE OR OIL OR      PETRO CRUDE OR OIL OR
+                                       (SHALE (1N) OIL)       (SHALE (1N) OIL))
+1.2.1.5 其他低碳开采技术   E21          (石油OR 原油OR 页岩  IPC=(E21) AND TIABC=((石油OR 无
+                        油OR 油页岩OR 油井 原油OR 页岩油OR 油页岩OR
+                                 OR PETROLEUM OR   油井OR PETROLEUM OR PETRO
+                                    PETRO CRUDE OR OIL   CRUDE OR OIL OR (SHALE (1N)
+                                 OR (SHALE (1N) OIL))     OIL)) (3N) (开采OR 采油OR
+                                                (3N) (开采OR 采油OR  EXPLOIT* OR MINING OR DRIV*
+                                       EXPLOIT* OR MINING   OR DISPLAC*) AND (节能OR 节
+                                 OR DRIV* OR DISPLAC*) 碳OR 节约OR 减排OR 减碳
+                                AND (节能OR 节碳OR  OR 绿色OR 低碳OR SAV* OR
+                        节约OR 减排OR 减碳  ENERGY OR ECONOMIZ* OR
+                                 OR 绿色OR 低碳OR   RETRENCH* OR RECYCL* OR
+                                     SAV* OR ENERGY OR   CLEAN* OR SUBSTITUT* OR
+                                    ECONOMIZ* OR        ALTERNATIVE OR GREEN OR
+                                    RETRENCH* OR        ((LOW* OR REDUC*) (2N)
+                                    RECYCL* OR CLEAN* OR CARBON)))
+                                       SUBSTITUT* OR
+                                    ALTERNATIVE OR
+                                  GREEN OR ((LOW* OR
+                                      REDUC*) (2N) CARBON))
+1.2.2 清洁石油化工及转化
+1.2.2.1 加氢技术          C07C7/163      石油OR 原油OR        IPC=(C07C7/163) AND TIABC=(石 无
+                                  PETROLEUM OR CRUDE 油OR 原油OR PETROLEUM OR
+                                 OR OIL             CRUDE OR OIL)
+                          C10G1/06,C10G45/00, 无                      IPC=(C10G1/06 OR C10G45/00 OR
+                          C10G47/00,C10G65/00,                        C10G47/00 OR C10G65/00 OR
+                         C10G67/00,C10G69/00                         C10G67/00 OR C10G69/00)
+                                         — 21 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+1.2.2.2 炼化制氢          C01B3/00      石油OR 原油OR        IPC=(C01B3/00) AND TIABC=(石油 无
+                                  PETROLEUM OR CRUDE OR 原油OR PETROLEUM OR
+                                 OR OIL             CRUDE OR OIL)
+1.2.2.3 先进炼油技术（包括 C10G11/05,C10G11/14 无                      IPC=(C10G11/05 OR C10G11/14)  无
+组分炼油，分子炼油）     C07C7/04,C07C11/02,F 石油OR 原油OR        IPC=(C07C7/04 OR C07C11/02 OR
+                            25J3/02           PETROLEUM OR CRUDE  F25J3/02) AND TIABC=(石油OR
+                                 OR OIL         原油OR PETROLEUM OR CRUDE
+                                                   OR OIL)
+                       C10         节能OR 节碳OR 节约   IPC=(C10) AND TIABC=(节能OR
+                                 OR 减排OR 减碳OR 绿 节碳OR 节约OR 减排OR 减碳
+                        色OR 低碳OR SAV* OR OR 绿色OR 低碳OR SAV* OR
+                                  ENERGY OR ECONOMIZ* ENERGY OR ECONOMIZ* OR
+                                 OR RETRENCH* OR     RETRENCH* OR RECYCL* OR
+                                    RECYCL* OR CLEAN* OR CLEAN* OR SUBSTITUT* OR
+                                       SUBSTITUT* OR       ALTERNATIVE OR GREEN OR
+                                    ALTERNATIVE OR      ((LOW* OR REDUC*) (2N)
+                                  GREEN OR ((LOW* OR   CARBON))
+                                      REDUC*) (2N) CARBON)
+1.2.3 天然气开采与转化
+1.2.3.1 天然气低碳开采技术E21B43/12,E21B43/14, 天然气OR 甲烷OR      IPC=(E21B43/12 OR E21B43/14 OR 无
+                          E21B43/16,E21B43/25, (NATURAL (1W) GAS) OR E21B43/16 OR E21B43/25 OR
+                          E21B43/34,E21F7/00,E 页岩气OR (SHALE (1W)  E21B43/34 OR E21F7/00 OR
+                          21F17/18           GAS)                     E21F17/18) AND TIABC=(天然气
+                                                   OR 甲烷OR (NATURAL (1W)
+                                                            GAS) OR 页岩气OR (SHALE
+                                                                   (1W) GAS))
+                        E21          (天然气OR 甲烷OR 页  IPC=(E21) AND TIABC=(天然气
+                        岩气OR (NATURAL (1W) OR 甲烷OR 页岩气OR
+                                       GAS) OR (SHALE (1W)   (NATURAL (1W) GAS) OR (SHALE
+                                           GAS)) AND (节能OR 节  (1W) GAS)) AND (节能OR 节碳
+                        碳OR 节约OR 绿色OR OR 节约OR 绿色OR 低碳OR
+— 22 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                        低碳OR 减排OR 减碳 减排OR 减碳OR SAV* OR
+                                 OR SAV* OR ENERGY OR ENERGY OR ECONOMIZ* OR
+                                    ECONOMIZ* OR       RETRENCH* OR RECYCL* OR
+                                    RETRENCH* OR       CLEAN* OR SUBSTITUT* OR
+                                    RECYCL* OR CLEAN* OR ALTERNATIVE OR GREEN OR
+                                       SUBSTITUT* OR        ((LOW* OR REDUC*) (2N)
+                                    ALTERNATIVE OR      CARBON))
+                                  GREEN OR ((LOW* OR
+                                      REDUC*) (2N) CARBON))
+1.2.3.2 天然气制液体燃料   C01B3/32,C07C2/00,C0 天然气OR 甲烷OR 页岩 IPC=(C01B3/32 OR C07C2/00 OR  无
+                          7C7/00,C07C11/02,C07 气OR (NATURAL (1W)   C07C7/00 OR C07C11/02 OR
+                          C11/24,C07C29/151   GAS) OR (SHALE (1W)    C07C11/24 OR C07C29/151) AND
+                                       GAS)             TIABC=(天然气OR 甲烷OR 页
+                                    岩气OR (NATURAL (1W) GAS)
+                                                   OR (SHALE (1W) GAS))
+1.2.3.3 天然气制甲醇       C07C31/04      天然气OR 甲烷OR 页岩 IPC=(C07C31/04) AND TIABC=(天 无
+                        气OR (NATURAL (1W)  然气OR 甲烷OR 页岩气OR
+                                       GAS) OR (SHALE (1W)   (NATURAL (1W) GAS) OR (SHALE
+                                       GAS)                   (1W) GAS))
+                         C10L3/06      甲醇OR 绿色OR 低碳   IPC=(C10L3/06) AND TIABC=(甲醇
+                                 OR 减排OR 减碳OR   OR 绿色OR 低碳OR 减排OR
+                                 METHANOLOR     减碳OR METHANOLOR
+                                     ACTIVAT* OR GREEN OR ACTIVAT* OR GREEN OR ((LOW*
+                                        ((LOW* OR REDUC*) (2N) OR REDUC*) (2N) CARBON))
+                                    CARBON)
+2 节能与能量回收利用
+2.1 节油技术
+2.1.1 燃烧发动机怠速控制  F02D17/00      无                       IPC=(F02D17/00)         无
+2.1.2 气体燃料内燃机      F02B43/02      无                       IPC=(F02B43/02)         无
+2.1.3 燃料控制技术         F02C9/32,F02C9/36,F0 无                      IPC=(F02C9/32 OR F02C9/36 OR  无
+                          2C9/38                                        F02C9/38)
+                                         — 23 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+2.1.4 电气控制技术        F02D43/00      无                       IPC=(F02D43/00)         无
+2.1.5 燃料回收技术        F02M33/02      无                      IPC=(F02M33/02)        无
+2.1.6 燃烧优化技术        F02D41/00      无                       IPC=(F02D41/00)         无
+2.2 节气技术
+2.2.1 气体燃烧器           F02B69/04,F02C3/22,F 无                      IPC=(F02B69/04 OR F02C3/22 OR 无
+                          02C3/28,F02M21/00,F2                         F02C3/28 OR F02M21/00 OR
+                          3D14/02,F23D14/20,F2                         F23D14/02 OR F23D14/20 OR
+                          3D14/28,F23D14/32,F2                         F23D14/28 OR F23D14/32 OR
+                          3D14/34,F23D14/60,F2                         F23D14/34 OR F23D14/60 OR
+                          3Q2/16,F23Q7/10,F23R                         F23Q2/16 OR F23Q7/10 OR
+                           3/00,F24C3/00                                 F23R3/00 OR F24C3/00)
+2.2.2 燃料预混技术         F02B1/00,F02B11/00,F 无                      IPC=(F02B1/00 OR F02B11/00 OR 无
+                          02B13/02,F02B13/06                           F02B13/02 OR F02B13/06)
+2.2.3 燃烧优化技术         F02B3/00,F02B7/00,F0 无                      IPC=(F02B3 OR F02B7 OR F02B9 无
+                           2B9/00,F02B23/10,F02                   OR F02B23/10 OR F02B51 OR
+                           B51/00,F02B57/02,F02                          F02B57/02 OR F02D19 OR F02D21
+                          D19/00,F02D21/00,F02                  OR F02M13/08 OR F23D14/22 OR
+                          M13/08,F23D14/22,F23                       F23D17 OR F23G5/12 OR F23N5/18
+                          D17/00,F23G5/12,F23N                  OR F23Q1/04)
+                           5/18,F23Q1/04
+2.2.4 燃料预热技术        F23D14/66      无                       IPC=(F23D14/66)         无
+2.3 节电技术
+2.3.1 新型照明            F21K9/00,F21Y115/00 无                      IPC=(F21K9/00 OR F21Y115/00)  无
+2.3.2 用电控制             F15B9/03,F15B9/17,F1 无                      IPC=(F15B9/03 OR F15B9/17 OR  无
+                          6D27/00,F16D28/00,H0                         F16D27/00 OR F16D28/00 OR
+                        4W52/02                                   H04W52/02)
+2.3.3 智能电网            G01R31/00,G05B19/02, 电网OR (POWER GRID)  IPC=(G01R31/00 OR G05B19/02 OR Y02E40/60,Y02E40/70
+                          G06Q50/06,H02J3/00,H                        G06Q50/06 OR H02J3/00 OR       ,Y04S
+                           02J13/00                                        H02J13/00) AND TIABC=(电网OR
+                                                       (POWER GRID))
+                       H02B,H02J,H02M   智能电网OR 节能OR 节IPC=(H02B OR H02J OR H02M)
+— 24 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                      碳OR 节约OR 减排OR AND TIABC=(智能电网OR 节能
+                     减碳OR 绿色OR 低碳  OR 节碳OR 节约OR 减排OR
+                              OR (SMART GRID) OR  减碳OR 绿色OR 低碳OR
+                                 (POWER GRID) OR SAV* (SMART GRID) OR (POWER
+                              OR ENERGY OR         GRID) OR SAV* OR ENERGY OR
+                                ECONOMIZ* OR       ECONOMIZ* OR RETRENCH* OR
+                                RETRENCH* OR       RECYCL* OR CLEAN* OR
+                                 RECYCL* OR CLEAN* OR SUBSTITUT* OR ALTERNATIVE
+                                   SUBSTITUT* OR       OR GREEN OR ((LOW* OR
+                                 ALTERNATIVE OR      REDUC*) (2N) CARBON))
+                               GREEN OR ((LOW* OR
+                                  REDUC*) (2N) CARBON)
+                      H02J1/00,H02J7/35  绿色OR 新能源OR 可再 IPC=(H02J1/00 OR H02J7/35) AND
+                     生能源OR 清洁能源OR TIABC=(绿色OR 新能源OR 可
+                     太阳能OR 光伏OR 风能 再生能源OR 清洁能源OR 太阳
+                              OR 再热OR 冷热电OR 能OR 光伏OR 风能OR 再热
+                     分布式OR 网络OR    OR 冷热电OR 分布式OR 网络
+                               GREEN OR (NEW (3W)   OR GREEN OR (NEW (3W)
+                                 ENERGY) OR          ENERGY) OR (RENEWABLE (3W)
+                                (RENEWABLE (3W)     ENERGY) OR (CLEAN (3W)
+                                 ENERGY) OR (CLEAN    ENERGY) OR SOLAR OR
+                                       (3W) ENERGY) OR      PHOTOVOLTAIC OR (WIND (3W)
+                                SOLAR OR            ENERGY) OR (AFTER (3W) HEAT)
+                                PHOTOVOLTAIC OR    OR (COOL (3W) HEAT (3W)
+                                  (WIND (3W) ENERGY) OR ELECTRICITY) OR (DISTRIBUT*
+                                    (AFTER (3W) HEAT) OR   (3W) GENERATION) OR
+                                  (COOL (3W) HEAT (3W)   (DISTRIBUT*(3W) ENERGY OR
+                                     ELECTRICITY) OR       (DISTRIBUT* (3W) POWER) OR
+                                      (DISTRIBUT* (3W)      NETWORK*)
+                                  GENERATION) OR
+                                      (DISTRIBUT*(3W)
+
+                                       — 25 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                  ENERGY OR
+                                          (DISTRIBUT* (3W)
+                                    POWER) OR NETWORK*
+2.4 能量回收利用
+2.4.1 能量回收利用        B60L7/10,B60T1/10,D2 无                      IPC=(B60L7/10 OR B60T1/10 OR  无
+                           1F5/20,F01K17/02,F01                          D21F5/20 OR F01K17/02 OR
+                          K17/06,F01K27/02,F02                         F01K17/06 OR F01K27/02 OR
+                          C7/10,F02G5,F15B21/1                         F02C7/10 OR F02G5 OR F15B21/14
+                          4,F16D61,F17C9/04,F2                   OR F16D61 OR F17C9/04 OR
+                          2B1/16,F22B1/18,F22D                         F22B1/16 OR F22B1/18 OR
+                           1/40,F22G1/02,F22G1/1                         F22D1/40 OR F22G1/02 OR
+                           2,F22G5/06,F23G5/46,F                         F22G1/12 OR F22G5/06 OR
+                          24F3/147,F24F12,F27D                         F23G5/46 OR F24F3/147 OR F24F12
+                          17,F24H8/00,F28C1/08                   OR F24H8/00 OR F27D17 OR
+                                                                         F28C1/08)
+3 清洁能源
+3.1 水能
+3.1.1 水力发电
+3.1.1.1 流体发动机       H02K        水力OR 水轮OR       IPC=(H02K) AND TIABC=(水力    Y02E10/22,Y02E10/22
+                                   (WATER (3W) POWER)   OR 水轮OR (WATER (3W)       3,Y02E10/226
+                                 OR (WATER (3W)       POWER) OR (WATER (3W)
+                                     WHEEL*)             WHEEL*))
+                          F03B1/00,F03B3/00,F0 无                      IPC=(F03B1/00 OR F03B3/00 OR
+                           3B13/06,F03B13/08,F0                          F03B13/06 OR F03B13/08 OR
+                          3B13/10,F03B15/20,H0                         F03B13/10 OR F03B15/20 OR
+                          2P101/10                                      H02P101/10)
+3.1.1.2 水力发电站        E02B9/00(NOT:E02B9/ 无                      IPC=(E02B9/00 NOT E02B9/08)  无
+                            08)
+3.1.2 水力机械            F03B7/00,F03B17/02(N 无                      IPC=(F03B7/00 OR F03B17/02 NOT 无
+                         OT:F03B17/04),F03B17                          F03B17/04) OR F03B17/06)
+                              /06
+— 26 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+3.2 太阳能
+3.2.1 光热转换             F02C1/05,F24C9/00,F2 无                      IPC=(F02C1/05 OR F24C9/00 OR    Y02E10/41,Y02E10/42
+                           4D101/40,F24J2/00,F24                         F24D101/40 OR F24J2/00 OR F24S)  ,Y02E10/44,Y02E10/4
+                       S                                                                            5
+3.2.2 光伏转换
+3.2.2.1 染料敏化太阳能电池H01G9/20,H01M14/00 光伏OR 太阳能OR 染料 IPC=(H01G9/20 OR H01M14/00)    Y02E10/52,Y02E10/54
+                        敏化OR SOLAR OR    AND TIABC=(光伏OR 太阳能
+                                    PHOTOVOLTAIC OR    OR 染料敏化OR SOLAR OR
+                                        DYE-SENSITIZED      PHOTOVOLTAIC OR
+                                                               DYE-SENSITIZED)
+3.2.2.2 有机化合物太阳能电 H01L51/42      NOT：探测器OR         IPC=(H01L51/42) NOT TIABC=(探
+池                                 PHOTODETECTOR    测器OR PHOTODETECTOR)
+3.2.2.3 硅太阳能电池       H01L31/00      NOT：探测器OR         IPC=(H01L31/00) NOT TIABC=(探
+                                   PHOTODETECTOR    测器OR PHOTODETECTOR)
+3.2.2.4 多元化合物太阳能电 H01L31/00      NOT：探测器OR         IPC=(H01L31/00) NOT TIABC=(探
+池                                 PHOTODETECTOR    测器OR PHOTODETECTOR)
+3.2.2.5 太阳能电池封装、模 E04D13/18,H01L31/00 NOT：探测器OR        IPC=(E04D13/18 OR H01L31/00)
+块、零部件等                          PHOTODETECTOR     NOT TIABC=(探测器OR
+                                                       PHOTODETECTOR)
+3.2.2.6 光伏系统         H02S        无                      IPC=(H02S)
+3.2.3 太阳能机械          F03G6/00      无                       IPC=(F03G6/00)         无
+3.3 风能
+3.3.1 风力发电            F03D,H02P101/15   无                     IPC=(F03D OR H02P101/15)        Y02E10/70,Y02E10/72
+                                                                                                        ,Y02E10/74
+3.3.2 风力机械            F04B17/02      无                       IPC=(F04B17/02)         无
+3.4 海洋能
+3.4.1 潮汐能或波能
+3.4.1.1 潮汐能或波能发动机F03B13/12      无                       IPC=(F03B13/12)                 Y02E10/28,Y02E10/38
+3.4.1.2 潮汐能或波能发电站E02B9/08      无                       IPC=(E02B9/08)
+3.4.2 海洋热能转换（OTEC）F03G7/05      无                       IPC=(F03G7/05)                  Y02E10/34
+
+                                         — 27 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+3.5 地热能
+3.5.1 地热直接利用         F24J3/08,F24T    无                       IPC=(F24J3/08 OR F24T)          Y02E10/10
+3.5.2 地热产生机械能      F03G4/00      无                       IPC=(F03G4/00)
+3.6 氢能
+3.6.1 制氢技术             B01J27/24,C12P3/00,C 氢OR HYDROGEN OR    IPC=(B01J27/24 OR C12P3/00 OR   Y02E60/36
+                          25B1/00,C25B9/00,C25 "H2"                    C25B1/00 OR C25B9/00 OR
+                          B15/00                                       C25B15/00) AND TIABC=(氢OR
+                                                  HYDROGEN OR "H2")
+                         C01B3/00      无                       IPC=(C01B3/00)
+3.6.2 储氢技术
+3.6.2.1 液化储氢          F17C        氢OR HYDROGEN OR    IPC=(F17C) AND TIABC=(氢OR   C22C2202/04,Y02E60/
+                                             "H2"              HYDROGEN OR "H2")            32
+3.6.2.2 合金储氢           B22F,B82Y,C01B6/00, 储氢OR 贮氢OR (氢    IPC=(B22F OR B82Y OR C01B6/00
+                      C22C               (1W) 吸收) OR        OR C22C) AND TIABC=(储氢OR
+                                 HYDROGEN (3N)     贮氢OR (氢(1W) 吸收) OR
+                                     (STORAGE OR ABSORB*) HYDROGEN (3N) (STORAGE OR
+                                                      ABSORB*)）
+3.6.2.3 无机储氢           F25B17/12      无                      IPC=F25B17/12
+                           B01J20/00,C01B31/00, 储氢OR 贮氢OR (氢     IPC=(B01J20/00 OR C01B31/00 OR
+                         C01B32/00           (1W) 吸收) OR           C01B32/00) AND TIABC=(储氢OR
+                                 HYDROGEN (3N)     贮氢OR (氢(1W) 吸收) OR
+                                     (STORAGE OR ABSORB*) HYDROGEN (3N) (STORAGE OR
+                                                      ABSORB*)）
+3.6.2.4 有机储氢           C08G18/00,C08G59/00, 储氢OR 贮氢OR (氢    IPC=(C08G18/00 OR C08G59/00 OR
+                          C08G77/00,C08K3/00,  (1W) 吸收) OR           C08G77/00 OR C08K3/00 OR
+                         C08K5/00,C08L63/00,C HYDROGEN (3N)        C08K5/00 OR C08L63/00 OR
+                          08L83/00,C08L101/00  (STORAGE OR ABSORB*) C08L83/00 OR C08L101/00) AND
+                                                 TIABC=(储氢OR 贮氢OR (氢
+                                                                   (1W) 吸收) OR HYDROGEN (3N)
+                                                         (STORAGE OR ABSORB*)）
+3.6.3 氢燃料电池          H01M4/86,H01M8/00, 质子交换膜OR 氢OR    IPC=(H01M4/86 OR H01M8/00 OR  Y02E60/521
+— 28 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                       H01M12/00        HYDROGEN OR PEMFC   H01M12/00) AND TIABC=(质子交
+                                 OR "PROTON EXCHANGE 换膜OR 氢OR HYDROGEN OR
+                                 MEMBRANE" OR "H2"   PEMFC OR "PROTON EXCHANGE
+                                                   MEMBRANE" OR "H2")
+3.6.4 氢制冷               F25J1/02       无                        IPC=(F25J1/02)         无
+3.7 生物质能
+3.7.1 生物燃料           C10G1/00(NOT:C10G1 无                      IPC=(C10G1/00 OR C10L1/02 OR   Y02E50/13,Y02E50/14
+                           /10),C10L1/02,C10L3/0                         C10L3/00 OR C10L5/40 OR         ,Y02E50/16,Y02E50/1
+                        0(NOT:C10L3/02 OR                           C12P7/06 NOT (C10G1/10 OR      7,Y02E50/18
+                         C10L3/04 OR                                 C10L3/02 OR C10L3/04 OR
+                         C10L3/06 OR                                 C10L3/06 OR C10L3/10 OR
+                         C10L3/10 OR                                   C10L3/12))
+                          C10L3/12),C10L5/40,C
+                          12P7/06
+3.7.2 生物发酵或厌氧处理  C02F11/04,C12M1/107 无                      IPC=(C02F11/04 OR C12M1/107)    Y02E50/343
+3.7.3 生物质高温分解或气  C10B53/00,C10J3/00  无                      IPC=(C10B53/00 OR C10J3/00)     Y02E50/14,Y02E50/15
+化
+3.8 核能
+3.8.1 核聚变            G21B        无                      IPC=(G21B)           无
+3.8.2 核裂变            G21C        无                      IPC=(G21C)           无
+3.8.3 核动力              G21H,G21J3/00    无                     IPC=(G21H OR G21J3/00)     无
+3.8.4 核能发电          G21D        无                     IPC=(G21D)           无
+4 储能技术
+4.1 机械储能
+4.1.1 压缩空气            F02C6/16      无                       IPC=(F02C6/16)                  Y02E60/15
+4.1.2 动能存储             H02J1/16,H02J3/28,H0 无                       IPC=(H02J1/16 OR H02J3/28 OR    Y02E60/16,Y02E60/17
+                           2J3/30,H02J15/00,H02                           H02J3/30 OR H02J15/00 OR
+                          K7/02,F03D9/12,F03G7                        H02K7/02 OR F03D9/12 OR
+                           /08,F04B41/02,B60K6/1                         F03G7/08 OR F04B41/02 OR
+                          0,B60K6/12,B60K6/30,                         B60K6/10 OR B60K6/12 OR
+
+                                         — 29 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                         B60L50/30                                  B60K6/30 OR B60L50/30)
+4.2 热储能
+4.2.1 储热设备            F24H7/00,F28D20/00 无                     IPC= (F24H7/00 OR F28D20/00)    Y02E60/14
+4.2.2 储热材料            C09K5/00,F22B1/06  无                      IPC=(C09K5/00 OR F22B1/06)
+4.3 电化学储能
+4.3.1 二次电池            H01M10/00,H01M50/0 无                     IPC=(H01M10/00 OR H01M50/00   Y02E60/12
+                        0,H01M4/02(NOT:H01                   OR H01M4/02 NOT (H01M4/06 OR
+                         M4/06,H01M4/86)                             H01M4/86))
+4.3.2 电容器              H01G11/00      无                      IPC=(H01G11/00)                Y02E60/13
+4.3.3 车用电池或电容器    B60K1/04,B60K6/28,B 无                      IPC=(B60K1/04 OR B60K6/28 OR  无
+                          60L50/40,B60L50/50,B                         B60L50/40 OR B60L50/50 OR
+                          60L58/00,B60R16/04,B                         B60L58/00 OR B60R16/04 OR
+                        60W10/26                                   B60W10/26)
+5 温室气体捕集利用封存
+5.1 CO2的捕集利用封存
+5.1.1 碳捕集
+5.1.1.1 吸附分离           B01D15/00,B01D53/02, 二氧化碳OR 一氧化碳   IPC=(B01D15/00 OR B01D53/02 OR Y02C10/08
+                          B01J20/00         OR "CO2" OR "CO" OR    B01J20/00) AND TIABC=(二氧化碳
+                                    (CARBON MONOXIDE)  OR 一氧化碳OR "CO2" OR "CO"
+                                 OR (CARBON DIOXIDE)  OR (CARBON MONOXIDE) OR
+                                                       (CARBON DIOXIDE))
+5.1.1.2 吸收分离          B01D53/14      二氧化碳OR 一氧化碳    IPC=(B01D53/14) AND TIABC=(二  Y02C10/06
+                                 OR "CO2" OR "CO" OR  氧化碳OR 一氧化碳OR "CO2"
+                                    (CARBON MONOXIDE)  OR "CO" OR (CARBON
+                                 OR (CARBON DIOXIDE)  MONOXIDE) OR (CARBON
+                                                                 DIOXIDE))
+5.1.1.3 液化/固化分离       F25J3/00       二氧化碳OR 一氧化碳    IPC=(F25J3/00) AND TIABC=(二氧 Y02C10/12
+                                 OR "CO2" OR "CO" OR  化碳OR 一氧化碳OR "CO2" OR
+                                    (CARBON MONOXIDE)   "CO" OR (CARBON MONOXIDE)
+                                 OR (CARBON DIOXIDE)  OR (CARBON DIOXIDE))
+
+— 30 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+5.1.1.4 化学净化          B01D53/34      二氧化碳OR 一氧化碳    (IPC=(B01D53/34 NOT B01D53/84)  Y02C10/04
+                         (NOT:B01D53/84)    OR "CO2" OR "CO" OR   AND TIABC=(二氧化碳OR 一氧
+                                    (CARBON MONOXIDE)  化碳OR "CO2" OR "CO" OR
+                                 OR (CARBON DIOXIDE)  (CARBON MONOXIDE) OR
+                                                       (CARBON DIOXIDE))
+5.1.1.5 生物捕集          B01D53/84      二氧化碳OR 一氧化碳    IPC=(B01D53/84) AND TIABC=(二  Y02C10/02
+                                 OR "CO2" OR "CO" OR  氧化碳OR 一氧化碳OR "CO2"
+                                    (CARBON MONOXIDE)  OR "CO" OR (CARBON
+                                 OR (CARBON DIOXIDE)  MONOXIDE) OR (CARBON
+                                                                 DIOXIDE))
+5.1.1.6 其他碳捕集技术     B01D53/22,B01D53/24, 二氧化碳OR 一氧化碳   IPC=(B01D53/22 OR B01D53/24 OR Y02C10/10,Y02C20/40
+                          B01D53/26,B01D53/30, OR "CO2" OR "CO" OR    B01D53/26 OR B01D53/30 OR
+                         B01D53/32,C12M1/00  (CARBON MONOXIDE)   B01D53/32 OR C12M1/00) AND
+                                 OR (CARBON DIOXIDE)  TIABC=(二氧化碳OR 一氧化碳
+                                                   OR "CO2" OR "CO" OR (CARBON
+                                                       MONOXIDE) OR (CARBON
+                                                                 DIOXIDE))
+                         C01B31/20,C01B32/50 捕获OR 捕集OR 纯化   IPC=(C01B31/20 OR C01B32/50)
+                                 OR 回收OR 净化OR   AND TIABC=(捕获OR 捕集OR
+                                   CAPTURE OR PURIFYING 纯化OR 回收OR 净化OR
+                                 OR RECYCLE OR       CAPTURE OR PURIFYING OR
+                                    REGENERATION OR    RECYCLE OR REGENERATION
+                                        PURIFICATION        OR PURIFICATION)
+5.1.2 碳利用
+5.1.2.1 CO2化学品         B29,C01B32/60,C07C2 二氧化碳OR 一氧化碳   IPC=(B29 OR C01B32/60 OR    无
+                          63/04,C07C265/00,C07 OR "CO2" OR "CO" OR    C07C263/04 OR C07C265/00 OR
+                          C269/04,C07C271/00,C (CARBON MONOXIDE)   C07C269/04 OR C07C271/00 OR
+                          07C69/96,C07D317/34, OR (CARBON DIOXIDE)  C07C69/96 OR C07D317/34 OR C08
+                         C08,C10B53/07,C25B3/                  OR C10B53/07 OR C25B3/04 OR
+                          04,C25B3/26                                  C25B3/26) AND TIABC=(二氧化碳
+                                                   OR 一氧化碳OR "CO2" OR "CO"
+                                         — 31 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                                   OR (CARBON MONOXIDE) OR
+                                                       (CARBON DIOXIDE))
+                          C01B31/22,C01B32/55, 无                      IPC=(C01B31/22 OR C01B32/55 OR
+                          C07C1/12,C07C273/04,                         C07C1/12 OR C07C273/04 OR
+                         C07C51/15,C07C68/04                         C07C51/15 OR C07C68/04)
+5.1.2.2 混凝土建材等       B28B11/24,C04    二氧化碳OR 一氧化碳   IPC=(B28B11/24 OR C04) AND  无
+                                 OR "CO2" OR "CO" OR   TIABC=(二氧化碳OR 一氧化碳
+                                    (CARBON MONOXIDE)  OR "CO2" OR "CO" OR (CARBON
+                                 OR (CARBON DIOXIDE)  MONOXIDE) OR (CARBON
+                                                                 DIOXIDE))
+5.1.2.3 加氢催化           C07C29/151,C07C29/1 二氧化碳OR 一氧化碳   IPC=(C07C29/151 OR C07C29/153 无
+                          53,C07C29/154      OR "CO2" OR "CO" OR   OR C07C29/154) AND TIABC=(二
+                                    (CARBON MONOXIDE)  氧化碳OR 一氧化碳OR "CO2"
+                                 OR (CARBON DIOXIDE)  OR "CO" OR (CARBON
+                                                       MONOXIDE) OR (CARBON
+                                                                 DIOXIDE))
+5.1.2.4 食品              C12C,C12F3/00,C12G3 二氧化碳OR 一氧化碳   IPC=(C12C OR C12F3/00 OR    无
+                          /00,A23L         OR "CO2" OR "CO" OR    C12G3/00 OR A23L) AND
+                                    (CARBON MONOXIDE)  TIABC=(二氧化碳OR 一氧化碳
+                                 OR (CARBON DIOXIDE)  OR "CO2" OR "CO" OR (CARBON
+                                                       MONOXIDE) OR (CARBON
+                                                                 DIOXIDE))
+5.1.2.5 消防              A62C13/00      二氧化碳OR 一氧化碳    IPC=(A62C13/00) AND TIABC=(二 无
+                                 OR "CO2" OR "CO" OR  氧化碳OR 一氧化碳OR "CO2"
+                                    (CARBON MONOXIDE)  OR "CO" OR (CARBON
+                                 OR (CARBON DIOXIDE)  MONOXIDE) OR (CARBON
+                                                                 DIOXIDE))
+5.1.2.6 制冷               F25B,F25D3/12,F25J1/ 二氧化碳OR 一氧化碳   IPC=(F25B OR F25D3/12 OR    无
+                         00             OR "CO2" OR "CO" OR     F25J1/00) AND TIABC=(二氧化碳
+                                    (CARBON MONOXIDE)  OR 一氧化碳OR "CO2" OR "CO"
+                                 OR (CARBON DIOXIDE)  OR (CARBON MONOXIDE) OR
+— 32 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                                       (CARBON DIOXIDE))
+5.1.3 碳封存
+5.1.3.1 地下封存技术       B65G5/00,E21B41/00,E 二氧化碳OR 一氧化碳   IPC=(B65G5/00 OR E21B41/00 OR  Y02C10/14
+                           21B43/00,E21F15/08,E OR "CO2" OR "CO" OR    E21B43/00 OR E21F15/08 OR
+                          21F17/16          (CARBON MONOXIDE)   E21F17/16) AND TIABC=(二氧化碳
+                                 OR (CARBON DIOXIDE)  OR 一氧化碳OR "CO2" OR "CO"
+                                                   OR (CARBON MONOXIDE) OR
+                                                       (CARBON DIOXIDE))
+5.1.3.2 容器封存技术       F17C1/00      二氧化碳OR 一氧化碳    IPC=(F17C1/00) AND TIABC=(二氧
+                                 OR "CO2" OR "CO" OR  化碳OR 一氧化碳OR "CO2" OR
+                                    (CARBON MONOXIDE)   "CO" OR (CARBON MONOXIDE)
+                                 OR (CARBON DIOXIDE)  OR (CARBON DIOXIDE))
+5.1.3.3 封存监测技术      G01M,G01N     二氧化碳OR 一氧化碳   IPC=(G01N OR G01M) AND
+                                 OR "CO2" OR "CO" OR   TIABC=(二氧化碳OR 一氧化碳
+                                    (CARBON MONOXIDE)  OR "CO2" OR "CO" OR (CARBON
+                                 OR (CARBON DIOXIDE)  MONOXIDE) OR (CARBON
+                                                                 DIOXIDE))
+5.1.3.4 其他封存技术       C01B31/20,C01B32/50 封存OR 储存OR 储库   IPC=(C01B31/20 OR C01B32/50)
+                                 OR SEQUESTRATION OR AND TIABC=(封存OR 储存OR
+                                     SEQUESTERING     储库OR SEQUESTRATION OR
+                                                           SEQUESTERING)
+5.2 其它温室气体减排
+5.2.1 甲烷减排技术        B01D15/00,B01D46/00, 甲烷OR 沼气OR "CH4"  IPC=(B01D15/00 OR B01D46/00 OR Y02C20/20
+                          B01D53/00,B01J20/00, OR FIREDAMP OR       B01D53/00 OR B01J20/00 OR
+                        G01N30/00        METHANE              G01N30/00) AND TIABC=(甲烷OR
+                                    沼气OR "CH4" OR FIREDAMP OR
+                                                      METHANE)
+5.2.2 氧化亚氮减排技术    B01D15/00,B01D46/00, 氧化亚氮OR 一氧化二氮 IPC=(B01D15/00 OR B01D46/00 OR Y02C20/10
+                          B01D53/00,B01J20/00, OR "N2O" OR (NITROUS  B01D53/00 OR B01J20/00 OR
+                        G01N30/00          OXIDE)                 G01N30/00) AND TIABC=(氧化亚
+                                    氮OR 一氧化二氮OR "N2O" OR
+                                         — 33 —
+
+绿色低碳技术分支        IPC分类       参考关键词         参考检索式        补充检索用CPC
+                                                            (NITROUS OXIDE))
+5.2.3 含氟气体减排技术    B01D15/00,B01D46/00, 氟碳化物OR 六氟化硫   IPC=(B01D15/00 OR B01D46/00 OR Y02C20/30
+                          B01D53/00,B01J20/00, OR 三氟化氮OR "SF6"   B01D53/00 OR B01J20/00 OR
+                        G01N30/00        OR                     G01N30/00) AND TIABC=(氟碳化
+                                  HYDROFLUOCARBONS 物OR 六氟化硫OR 三氟化氮
+                                 OR PERFLUOCARBONS  OR "SF6" OR
+                                 OR (SULFUR         HYDROFLUOCARBONS OR
+                                     HEXAFLUORIDE) OR    PERFLUOCARBONS OR (SULFUR
+                                      (NITROGEN           HEXAFLUORIDE) OR (NITROGEN
+                                        TRIFLUORIDE) OR "NF3" TRIFLUORIDE) OR "NF3")
+
+
+
+
+
+— 34 —
