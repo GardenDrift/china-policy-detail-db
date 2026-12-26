@@ -1,0 +1,2865 @@
+关于调整进出境铁路列车及其所载货物、物品舱单电子数据申报传输有关事项的公告
+
+公告〔2020〕68号
+
+为进一步加强海关对进出境铁路列车及其所载货物、物品的管理，规范有关数据申报传输，根据《中华人民共和国海关进出境运输工具监管办法》（海关总署令第196号公布，根据海关总署令第240号修改，以下简称《运输工具监管办法》）及《中华人民共和国海关进出境运输工具舱单管理办法》（海关总署令第172号公布，根据海关总署令第235号、第240号修改，以下简称《舱单管理办法》），现就进出境铁路列车及其所载货物、物品舱单电子数据申报传输的有关事项公告如下：
+
+一、进出境铁路列车负责人、海关监管作业场所经营人等相关铁路物流企业，应当按照《运输工具监管办法》《舱单管理办法》，在经营业务所在地的直属海关或者经直属海关授权的隶属海关办理相关备案手续，完成备案后，企业即可向海关申报传输电子数据。
+
+二、相关铁路物流企业应当按照《运输工具监管办法》《舱单管理办法》以及本公告关于申报传输时限、数据项、填制规范的规定，向海关申报传输进出境铁路列车的动态信息和申报单证、舱单及舱单相关电子数据。
+
+三、进出境铁路列车未装载货物、物品的，海关不要求申报传输舱单及舱单相关电子数据，相关铁路物流企业只需申报传输进出境铁路列车的动态信息和申报单证。
+
+四、进出境铁路列车负责人或货运代理企业可根据需要，向海关申请舱单归并和舱单分票。
+
+申请归并的舱单应当为同一进出境口岸、同一进出境日期、同一车次、同一境内收发货人、同一合同、同一品名。
+
+五、进境铁路列车载有过境货物的，铁路货运代理企业应当在原始舱单其他数据传输时限前告知进境铁路列车负责人，并由进境铁路列车负责人按照规定向海关传输原始舱单其他数据。
+
+六、启用铁路舱单后，报关单、转关单有关栏目的填制规范要求变更如下，其他栏目填制规范要求不变：
+
+（一）出口货物报关单中的“运输工具名称”免于填报。
+
+（二）报关单、转关单中的“提运单号”填报运单号。
+
+七、本公告自2020年7月1日起施行。海关总署公告2018年第160号同时废止。
+
+特此公告。
+
+附件：1. 海关总署关于进出境铁路列车申报传输时限的规定.doc
+
+2. 原始舱单数据项.xls
+
+3. 预配舱单数据项.xls
+
+4. 装载舱单数据项.xls
+
+5. 理货报告数据项.xls
+
+6. 运抵报告数据项.xls
+
+7. 舱单归并申请数据项.xls
+
+8. 舱单分票申请数据项.xls
+
+9. 中华人民共和国海关进出境铁路舱单数据项填制规范.doc
+
+10. 铁路列车进境计划表数据项.xls
+
+11. 铁路列车进出境确报动态数据项.xls
+
+12. 铁路列车进境申报单数据项.xls
+
+13. 铁路列车出境申报单数据项.xls
+
+14. 中华人民共和国海关进出境铁路列车数据项填制规范.doc
+
+海关总署
+
+2020年5月19日
+
+附件1
+
+                         海关总署关于进出境铁路列车
+
+                             申报传输时限的规定
+
+     一、进出境铁路列车负责人应当按照下列时限，以电子数据形式向海关申报运输工
+
+具动态
+
+     （一）铁路列车进境计划表。
+
+     载有货物、物品的进境铁路列车，在原始舱单主要数据传输以前；未装载货物、物
+
+品的进境铁路列车，在预计进境的2小时以前。
+
+     （二）铁路列车进境确报动态。
+
+     在铁路列车进境后1小时以内。
+
+     （三）铁路列车出境确报动态。
+
+     在铁路列车离境后1小时以内。
+
+     二、进出境铁路列车负责人应当按照下列时限，以电子数据形式向海关申报运输工
+
+具申报单
+
+     （一）《中华人民共和国海关铁路列车进境申报单》电子数据。
+
+     在进境铁路列车进境后1小时以内。
+
+     铁路列车负责人也可以在列车进境前提前向海关办理申报手续。
+
+     （二）《中华人民共和国海关铁路列车出境申报单》电子数据。
+
+     在出境铁路列车预计离境前4小时以内。
+
+附件9
+
+               中华人民共和国海关进出境铁路舱单数据项填制规范
+
+                          第一部分：数据项填制要求
+
+     一、原始舱单、预配舱单有电子数据申报、修改和删除报文
+
+     （一）数据项之间存在关联关系的，其中一个数据项填写，另外的数据项必须也要
+
+填写。
+
+     1.件数，包装种类；
+
+     2.通讯方式类别代码，联系号码；
+
+     3.托运货物价值，金额类型代码；
+
+     4.变更原因代码，变更原因描述，变更申请联系人姓名，变更申请联系人电话。
+
+     （二）舱单及相关电子数据传输人应当以运单为单元，按照时限要求分别传输原始
+
+舱单的主要数据和其他数据；舱单电子数据传输人应当以运单为单元，按照时限要求一
+
+次性传输预配舱单的主要数据和其他数据。
+
+     （三）修改报文。
+
+     舱单传输人代码、运输方式代码、运单号、车号（仅原始舱单）、进境/出境关区代
+
+码、变更原因代码、变更原因描述、变更申请联系人姓名、变更申请联系人电话必填。
+
+原始/预配舱单的传输人代码、运单号、车号（仅原始舱单）、舱单的进境/出境口岸代
+
+码、进境/出境关区代码、货物海关状态代码、中欧班列标识、运输方式代码不允许修改
+
+。
+
+     （四）删除报文。
+
+     舱单传输人代码、进境/出境口岸代码、进境/出境关区代码、车号（仅原始舱单）
+
+、运单号、变更原因代码、变更原因描述、变更申请联系人姓名、变更申请联系人电话
+
+必填，其余不填写。
+
+     （五）变更原因代码、变更原因描述、变更申请联系人姓名、变更申请联系人电话
+
+只有在修改和删除报文中填写，其他不填写。
+
+     二、运抵报告只有申报和删除报文，不提供修改报文。
+
+     （一）申报报文。
+
+     集装箱货物和裸装散货填写不同的数据段，集装箱货物只填写集装箱信息数据段，
+
+裸装散货只填写托运货物件数和货物总毛重等信息。
+
+     （二）删除报文。
+
+     只填写运单号、出境关区代码、运输方式代码、变更原因描述、变更申请联系人姓
+
+名、变更申请联系人电话，其余不填写。
+
+     三、理货报告只有申报和删除报文，没有修改报文。
+
+     （一）申报报文。
+
+     集装箱货物和裸装散货填写不同的数据段，集装箱货物只填写集装箱信息数据段，
+
+裸装散货只填写托运货物件数和货物总毛重信息。
+
+     （二）删除报文。
+
+     只填写车号（仅原始舱单）、运单号、关区代码、运输方式代码、变更原因描述、
+
+变更申请联系人姓名、变更申请联系人电话，其余不填写。
+
+     四、舱单归并只有申报和删除报文，没有修改报文。
+
+     （一）申报报文。
+
+     只有同一进/出境口岸、同一进/出境日期、同一车次、同一境内收/发货人、同一合
+
+同、同一海关货物状态代码的舱单可以归并。海关接收归并申请人提交的舱单归并申请
+
+后，向申请人反馈归并后运单号、归并后车号（仅原始舱单）。
+
+     （二）删除报文。
+
+     只填写归并申请人代码、归并后车号（仅原始舱单）、归并后运单号、关区代码、
+
+运输方式代码、变更原因描述、变更申请联系人姓名、变更申请联系人电话，其余不填
+
+写。
+
+     五、舱单分票只有申报和删除报文，没有修改报文。
+
+     （一）申报报文。
+
+     舱单分票申报报文以运单为单位，向海关传输数据。
+
+     （二）删除报文。
+
+     只填写分票申请人代码、车号（仅原始舱单）、运单号、关区代码、变更原因描述
+
+、变更申请联系人姓名、变更申请联系人电话，其余不填写。
+
+     六、所有填制项中不得出现“<”、“&”符号，如有实际需要，请填写对应的转义符“&
+
+lt;”、“&amp;”。
+
+                            第二部分：数据项填制规范
+
+模板说明：
+
+        数据项号
+
+|（数据项名称）                    |（WCO数据模型序号、名称）     |
+
+|（WCO数据项描述）                                                 |
+
+|（填制要求）                                                      |
+
+|（公告对应数据项）                                                |
+
+        0001
+
+|舱单传输人代码                    |R006 Representative person    |
+
+|归并申请人代码                    |name                          |
+
+|分票申请人代码                    |                              |
+
+|传输人代码                        |                              |
+
+|Name of the representative of the party making the declaration.   |
+
+|舱单传输人代码、归并申请人代码、分票申请人代码、传输人代码填写经海|
+
+|关备案的企业海关备案代码（4位海关关区号＋9位组织机构代码），组织机|
+
+|构代码不得出现“-”、“*”等特殊符号。                                |
+
+|最大长度：70位字符。                                              |
+
+|原始舱单1、预配舱单1、装载舱单1、运抵报告1、舱单归并1、舱单分票1  |
+
+        0002
+
+|进境口岸代码                      |085 First port of arrival, coded |
+
+|出境口岸代码                      |                                 |
+
+|To identify the first arrival location. This would be a port for    |
+
+|sea, airport for air and border post for land crossing.             |
+
+|进境口岸代码：填写进境列车抵达中国关境的铁路口岸代码。              |
+
+|出境口岸代码：填写出境列车驶离中国关境的铁路口岸代码。              |
+
+|格式为5位国内口岸代码（代码表编号：CN003）。                        |
+
+|最大长度：17位字符。                                                |
+
+|原始舱单2、预配舱单2、装载舱单2                                     |
+
+        0003
+
+|进境关区代码                      |065 Office of                 |
+
+|出境关区代码                      |declaration,coded             |
+
+|关区代码                          |                              |
+
+|进出境关区代码                    |                              |
+
+|To identify a location at which a declaration is lodged.          |
+
+|进境关区代码：填写进境列车抵达中国关境的四位中国海关关区代码。    |
+
+|出境关区代码：填写出境列车驶离中国关境的四位中国海关关区代码。    |
+
+|格式为4位关区代码（代码表编号：CC011）。                          |
+
+|最大长度：4位字符。                                               |
+
+|原始舱单3、预配舱单3、理货报告1、装载舱单3、运抵报告2、舱单归并2、|
+
+|舱单分票2                                                         |
+
+        0004
+
+|预计抵达时间                      |172 Date and time of arrival  |
+
+|预计出境时间                      |at first port of arrival in   |
+
+|                                  |Customs territory             |
+
+|Date and time / scheduled date and time of arrival of means of    |
+
+|transport at (for air) first airport, (land) arrival at first     |
+
+|border post and (sea) arrival at first port, coded.               |
+
+|预计抵达时间：填写运输工具预计到达中国关境内第一个目的站时间（CCYY|
+
+|MMDDhhmmss）（北京时间）。                                        |
+
+|预计出境时间：填写运输工具预计驶离中国关境时间（CCYYMMDDhhmmss）（|
+
+|北京时间）。                                                      |
+
+|最大长度：日期格式。                                              |
+
+|原始舱单4、预配舱单4                                              |
+
+        0005
+
+|运输工具代理企业代码              |061 Agent, coded              |
+
+|Identification of a party authorised to act on behalf of another  |
+
+|party.                                                            |
+
+|填写企业统一社会信用代码；暂无统一社会信用代码的，填写已备案的运输|
+
+|工具代理企业编码（4位关区号+9位组织机构代码）                     |
+
+|最大长度：17位字符。                                              |
+
+|原始舱单5、预配舱单5、装载舱单5                                   |
+
+        0006
+
+|承运人代码                        |050 Carrier identification.   |
+
+|To identify a party providing the transport of goods between named|
+
+|points.                                                           |
+
+|填写承运企业的海关备案号或该企业的国际通用代码。允许字母与数字组合|
+
+|，不得出现除“-”、“/”、“_”及半角空格之外的符号。                   |
+
+|最大长度：17位字符。                                              |
+
+|原始舱单6、预配舱单6、装载舱单6                                   |
+
+        0007
+
+|车次号                            |149 Conveyance reference      |
+
+|                                  |number                        |
+
+|To identify a journey of a means of transport, for example voyage |
+
+|number, flight number, trip number.                               |
+
+|填写运输工具进出境车次号。                                        |
+
+|最大长度：17位字符。                                              |
+
+|原始舱单7、理货报告4                                              |
+
+        0008
+
+|运单号                            |015 Transport document number |
+
+|Reference number to identify a document evidencing a transport    |
+
+|contract.                                                         |
+
+|原始舱单、预配舱单、理货报告、运抵报告填写铁路运单实际记载的运单号|
+
+|。                                                                |
+
+|铁路列车载运货物没有运单的，按照进出境关区代码+年月日+顺序号编写运|
+
+|单号。                                                            |
+
+|舱单归并：归并后运单号格式由海关系统确定并反馈。                  |
+
+|舱单分票：分票后的子运单格式由海关系统确定并反馈。                |
+
+|最大长度：35位字符。                                              |
+
+|原始舱单10、预配舱单9、装载舱单8、理货报告3、运抵报告4、舱单归并8 |
+
+|、舱单分票4                                                       |
+
+        0009
+
+|运输方式代码                      |183 Mode/type of means of     |
+
+|                                  |transport crossing the border,|
+
+|                                  |coded                         |
+
+|Means and mode of transport used for crossing the border, coded.  |
+
+|填写进出境运输方式代码（代码表编号：CN012）。                     |
+
+|最大长度：4位字符，由字母与数字组成。                             |
+
+|原始舱单11、预配舱单10、装载舱单4、理货报告2、运抵报告3、舱单归并3|
+
+|、舱单分票3                                                       |
+
+        0010
+
+|备注                              |105 Free text                 |
+
+|Free text field available to the message sender for information.  |
+
+|填写报文发送方自由填写信息的字段。                                |
+
+|最大长度：512位字符。                                             |
+
+|原始舱单12、预配舱单37、装载舱单10、理货报告20、运抵报告10、舱单归|
+
+|并14、舱单分票9、舱单分票20                                       |
+
+        0011
+
+|车号                              |160 Identification of means of|
+
+|进出境车号                        |transport crossing the border |
+
+|Name to identify the means of transport used in crossing the      |
+
+|border.                                                           |
+
+|车号、进出境车号：填写进出境列车单节车厢（节）编号。              |
+
+|最大长度：35位字符。                                              |
+
+|原始舱单9、预配舱单8、装载舱单7、理货报告5、舱单归并9、舱单分票5  |
+
+        0012
+
+|途经的国家代码                    |064 Country(ies) of           |
+
+|                                  |routing,coded                 |
+
+|Identification of a country through which goods or passengers are |
+
+|routed between the country of original departure and final        |
+
+|destination.                                                      |
+
+|填写货物自托运地至交货地所有途经国家或地区代码（代码表编号：CN001 |
+
+|）。                                                              |
+
+|最大长度：2位字符，由大写字母和数字组成。                         |
+
+|原始舱单13、预配舱单11                                            |
+
+        0013
+
+|货物体积                          |134 Cube                      |
+
+|Measurement normally arrived at by multiplying the maximum length,|
+
+|width and height of pieces no package or transport equipment. Also|
+
+|known as cube.                                                    |
+
+|填写货物实际体积，不包括包装和运输设备，单位为立方米。            |
+
+|最大长度：10位整数。                                              |
+
+|原始舱单14、预配舱单12、运抵报告7                                 |
+
+        0014
+
+|托运货物件数                      |146 Total number of packages  |
+
+|货物件数                          |                              |
+
+|归并货物总件数                    |                              |
+
+|Count of total number of packages of the entire declaration/      |
+
+|consignment.                                                      |
+
+|托运货物件数：填写运单托运货物的包装总件数。                      |
+
+|货物件数：填写单项商品的件数。                                    |
+
+|无法填报件数的裸装散货填“1”。                                     |
+
+|理货报告、运抵报告填写实际载运运单件数。                          |
+
+|归并货物总件数：填写被归并运单货物件数的累加总和。                |
+
+|裸装散货填“1”。                                                   |
+
+|舱单分票的件数填写被拆分运单货物件数。                            |
+
+|最大长度：8位整数。                                               |
+
+|原始舱单15、原始舱单45、预配舱单13、预配舱单44、理货报告13、运抵报|
+
+|告8、舱单归并5、舱单归并11、舱单分票7、舱单分票10、舱单分票24     |
+
+        0015
+
+|包装种类                          |141 Type of packages          |
+
+|归并货物包装种类                  |identification                |
+
+|Code specifying the type of package of an item.                   |
+
+|货物包装种类：按照不同的货物类型填写包装种类代码（代码表编号：CN00|
+
+|5）。                                                             |
+
+|最大长度：2位字符，由大写字母与数字组成。                         |
+
+|原始舱单16、原始舱单44、预配舱单14、预配舱单43、理货报告14、舱单归|
+
+|并7、舱单归并12、舱单分票8、舱单分票23                            |
+
+        0016
+
+|货物总毛重                        |131 Total gross weight        |
+
+|货物毛重                          |                              |
+
+|归并货物总毛重                    |                              |
+
+|Weight (mass) of goods including packaging but excluding the      |
+
+|carrier's equipment for a declaration.                            |
+
+|货物总毛重：原始舱单、预配舱单填写运单货物总毛重，包括货物包装但不|
+
+|包括承运人设备重量。                                              |
+
+|理货报告、运抵报告填写实际载运重量。                              |
+
+|舱单归并填写被归并运单货物毛重累加总和。                          |
+
+|舱单分票填写被拆分运单货物毛重。                                  |
+
+|货物毛重：填写铁路运单实际记载商品项的毛重。                      |
+
+|单位：KG                                                          |
+
+|最大长度：8位整数，并可精确到小数点后3位。                        |
+
+|原始舱单17、原始舱单48、预配舱单15、预配舱单47、理货报告15、运抵报|
+
+|告9、舱单归并6、舱单归并13、舱单分票6、舱单分票11、舱单分票29     |
+
+        0017
+
+|卸货地代码                        |080 Place of discharge, coded |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are unloaded from the means of         |
+
+|transport having been used for their carriage.                    |
+
+|原始舱单：卸货地是指进境货物从进境运输工具卸载的境内铁路站代码。  |
+
+|预配舱单：卸货地是指出境货物从出境运输工具卸载的境外铁路站代码。  |
+
+|运抵报告、理货报告填写监管作业场所代码，没有监管作业场所的填写关区|
+
+|代码。                                                            |
+
+|运抵报告：卸货地是指货物运抵的海关辖区监管作业场所代码或4位关区代 |
+
+|码（代码表编号：CC011）。                                         |
+
+|理货报告：卸货地是指进出境货物从运输工具卸载的海关辖区监管作业场所|
+
+|代码或4位海关关区代码（代码表编号：CC011）。                      |
+
+|最大长度：17位字符。                                              |
+
+|原始舱单18、预配舱单25、理货报告12、运抵报告5                     |
+
+        0018
+
+|到达卸货地日期                    |173 Date of arrival at place  |
+
+|                                  |of discharge                  |
+
+|Date of arrival at port or airport with intent to unload.         |
+
+|填写预计到达卸货地的日期（CCYYMMDD）（北京时间）。                |
+
+|最大长度：日期格式。                                              |
+
+|原始舱单19、运抵报告6                                             |
+
+        0019
+
+|托运货物价值                      |110 Consignment value         |
+
+|Amount declared for customs purposes of those goods in a          |
+
+|consignment whether or not they are subject to the same customs   |
+
+|procedure, tariff/statistical heading, country information and    |
+
+|duty regime.                                                      |
+
+|填写金额数值，该数值是发货人向海关申报的货物价格。                |
+
+|最大长度：14位整数位，并可精确到小数点后两位。                    |
+
+|原始舱单20、预配舱单17                                            |
+
+        0020
+
+|金额类型代码                      |135 Currency, coded           |
+
+|Code specifying a monetary unit or currency.                      |
+
+|填写“托运货物价值”数据项填写的金额数值对应的货币代码（代码表编号：|
+
+|CN025）。                                                         |
+
+|最大长度：3位字符。                                               |
+
+|原始舱单21、预配舱单18                                            |
+
+        0021
+
+|货物托运的地点或者国家代码        |202 Place or country whence   |
+
+|                                  |consigned, coded              |
+
+|Identification of the place in country or country from which the  |
+
+|goods were initially despatched to the importing country.         |
+
+|货物托运的地点是指货物交付给承运人的地点，填写货物托运地点或国家、|
+
+|地区代码。                                                        |
+
+|原始舱单填写国外铁路站代码，预配舱单填写省份（地区）代码（代码表编|
+
+|号：UN001）。                                                     |
+
+|最大长度：11位字符。                                              |
+
+|原始舱单22、预配舱单19                                            |
+
+        0022
+
+|变更原因代码                      |099 Amendment code            |
+
+|Code specifying the reason for a change.                          |
+
+|填写变更原因代码（代码表编号：CC001）。                           |
+
+|最大长度：3位字符，由大写字母与数字组成。                         |
+
+|原始舱单23、预配舱单20                                            |
+
+        0023
+
+|变更原因描述                      |中国海关标准                  |
+
+|Change reason description                                         |
+
+|填写舱单或舱单相关电子数据的变更原因及需要说明的情况，使用中文表述|
+
+|。                                                                |
+
+|最大长度：512位字符。                                             |
+
+|原始舱单24、预配舱单21、理货报告21、运抵报告12、舱单归并15、舱单分|
+
+|票31                                                              |
+
+        0024
+
+|变更申请联系人姓名                |中国海关标准                  |
+
+|Change reason contact name                                        |
+
+|填写提交变更申请的企业联系人姓名，使用中文或英文表述。            |
+
+|最大长度：50位字符。                                              |
+
+|原始舱单25、预配舱单22、理货报告22、运抵报告13、舱单归并16、舱单分|
+
+|票32                                                              |
+
+        0025
+
+|变更申请联系人电话                |中国海关标准                  |
+
+|Change reason contact number                                      |
+
+|填写变更申请联系人的联系电话。                                    |
+
+|最大长度：50位字符。                                              |
+
+|原始舱单26、预配舱单23、理货报告23、运抵报告14、舱单归并17、舱单分|
+
+|票33                                                              |
+
+        0026
+
+|货物海关状态代码                  |094 Goods status code         |
+
+|Status of goods as identified by customs for regulation purposes. |
+
+|填写中国海关规定的货物状态代码（代码表编号：CC007）。             |
+
+|最大长度：3位字符。                                               |
+
+|原始舱单27、预配舱单24                                            |
+
+        0027
+
+|装货地代码                        |070 Place of loading, coded   |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are loaded onto the means of transport |
+
+|being used for their carriage.                                    |
+
+|原始舱单：装货地是指进境货物装载运输工具的国外铁路始发站代码。    |
+
+|预配舱单：装货地是指出境货物装载出境运输工具的国内铁路始发站代码。|
+
+|理货报告：装货地是指进出境货物装载出境运输工具的海关4位关区代码（ |
+
+|代码表编号：CC011）。                                             |
+
+|最大长度：17位字符。                                              |
+
+|原始舱单28、预配舱单16、理货报告11                                |
+
+        0028
+
+|收货人名称                        |051 Consignee name            |
+
+|Name [and address] of party to which goods are consigned.         |
+
+|填写境内外收货人名称。如为自然人，填写收货人具体人名或填写“××公司+|
+
+|收货人具体人名”。                                                 |
+
+|最大长度：70位字符。                                              |
+
+|原始舱单29、预配舱单26、舱单分票12                                |
+
+        0029
+
+|发货人名称                        |071 consignor-name            |
+
+|Name [and address] of the party consigning goods as stipulated in |
+
+|the transport contract by the party ordering transport.           |
+
+|填写境内外发货人名称。如为自然人，填写发货人具体人名或填写“××公司+|
+
+|发货人具体人名”。                                                 |
+
+|最大长度：70位字符。                                              |
+
+|原始舱单33、预配舱单30、舱单分票16                                |
+
+        0030
+
+|理货责任人名称                    |246 Department or employee    |
+
+|                                  |contact name                  |
+
+|Name [and address] of the party consigning goods as stipulated in |
+
+|the transport contract by the party ordering transport.           |
+
+|填写理货责任人名称。                                              |
+
+|最大长度：70位字符。                                              |
+
+|理货报告10                                                        |
+
+        0031
+
+|收货人地址                        |239 Street and number/P.O.Box |
+
+|发货人地址                        |                              |
+
+|Specification of the postal delivery point such as street and     |
+
+|number or post office box.                                        |
+
+|填写境内外发货人、收货人详细地址（街道和门牌号）或者邮箱。        |
+
+|最大长度：70位字符。                                              |
+
+|原始舱单30、原始舱单34、预配舱单27、预配舱单31、舱单分票13、舱单分|
+
+|票17                                                              |
+
+        0032
+
+|发货人联系号码                    |20 Communication number       |
+
+|收货人联系号码                    |                              |
+
+|To identify a communication address.                              |
+
+|填写发货人、收货人、通知人联系电话号码或传真号码。                |
+
+|最大长度：50位字符。                                              |
+
+|原始舱单31、原始舱单35、预配舱单28、预配舱单32、舱单分票14、舱单分|
+
+|票18                                                              |
+
+        0033
+
+|通讯方式类别代码                  |253 Communication number Type |
+
+|To identify the type of communication address.                    |
+
+|填写通讯方式类别代码（代码表编号：CN011）。                       |
+
+|最大长度：2位字符，由大写字母和数字组成。                         |
+
+|原始舱单32、原始舱单36、预配舱单29、预配舱单33、舱单分票15、舱单分|
+
+|票19                                                              |
+
+        0034
+
+|运费支付方式                      |098 Transport charges method  |
+
+|                                  |of payment code               |
+
+|Code specifying the payment method for transport charges.         |
+
+|填写运费支付方式代码（代码表编号：CN004）。                       |
+
+|最大长度：3位字符，由大写字母与数字组成。                         |
+
+|原始舱单37、预配舱单34                                            |
+
+        0035
+
+|运输条款代码                      |091 Contract and carriage     |
+
+|                                  |condition,coded               |
+
+|Code to identify the conditions of contract and carriage.         |
+
+|填写运输条款代码（代码表编号：CN014）。                           |
+
+|最大长度：3位字符，由大写字母与数字组成。                         |
+
+|预配舱单35                                                        |
+
+        0036
+
+|承运人货物分批到/发货标识         |011 Carrier split  consignment|
+
+|                                  |indicator                     |
+
+|Indication assigned by the carrier for each load of a split       |
+
+|consignment.                                                      |
+
+|分批到货填写“1”，不分批到货填写“0”。                              |
+
+|最大长度：1位字符。0代表不分批，1代表分批。                       |
+
+|原始舱单38、预配舱单36                                            |
+
+        0037
+
+|商品项序号                        |006 Sequence number           |
+
+|Number indicating the position in a sequence.                     |
+
+|填写运单中的商品项顺序号，每票运单中的不同商品从“1”开始按顺序填写 |
+
+|。                                                                |
+
+|最大长度：5位自然数。                                             |
+
+|原始舱单43、预配舱单42、舱单分票22                                |
+
+        0038
+
+|集装箱（器）编号                  |159 Equipment identification  |
+
+|                                  |number                        |
+
+|Marks (letters and/or numbers) which identify equipment e.g. unit |
+
+|load device.                                                      |
+
+|填写集装箱（器）编号。                                            |
+
+|最大长度：17位字符。                                              |
+
+|原始舱单39、预配舱单38、装载舱单9、理货报告16、运抵报告11、舱单分 |
+
+|票21                                                              |
+
+        0039
+
+|尺寸和类型                        |152 Equipment size and type   |
+
+|                                  |identification                |
+
+|Code specifying the characteristics, i.e. size and type of a piece|
+
+|of transport equipment.                                           |
+
+|填写集装箱类型代码，集装箱货物必须填写（代码表编号：CN007）。     |
+
+|最大长度：4位字符，由大写字母与数字组成。                         |
+
+|原始舱单40、预配舱单39、理货报告17                                |
+
+        0040
+
+|海关手续代码                      |166 Customs procedure, coded  |
+
+|Code specifying a procedure performed by Customs on goods which   |
+
+|are subject to Customs control.                                   |
+
+|填写货物处于海关监管之下的海关手续代码（代码表编号：CC003）。     |
+
+|最大长度：7位字符，由大写字母与数字组成。                         |
+
+|原始舱单51、预配舱单50、舱单分票30                                |
+
+        0041
+
+|唛头                              |142 Shipping marks            |
+
+|Free form description of the marks and numbers on a transport unit|
+
+|or package.                                                       |
+
+|填写运输包装的标志及代码（唛头）。                                |
+
+|最大长度：512位字符。                                             |
+
+|原始舱单50、预配舱单49、舱单分票29                                |
+
+        0042
+
+|海关6位税则编号                   |145 Tariff code number        |
+
+|                                  |(Customs)                     |
+
+|Code specifying a type of goods for Customs, transport,           |
+
+|statistical or other regulatory purposes (generic term).          |
+
+|填写6位HS商品编码（代码表编号：UN008）。                          |
+
+|最大长度：18位字符。                                              |
+
+|原始舱单49、预配舱单48、舱单分票28                                |
+
+        0043
+
+|危险品编号                        |143 UNDG Number(Dangerous     |
+
+|                                  |Goods Code)                   |
+
+|United Nations Dangerous Goods Identifier (UNDG) is the unique    |
+
+|serial number assigned within the United Nations to substances and|
+
+|articles contained in a list of the dangerous goods most commonly |
+
+|carried.                                                          |
+
+|填写联合国危险品标志代码（代码表编号：CN032）。                   |
+
+|最大长度：18位字符。                                              |
+
+|原始舱单52、预配舱单51                                            |
+
+        0044
+
+|货物简要描述                      |138 Brief cargo description   |
+
+|Plain language description of the cargo of a means of transport,  |
+
+|in general terms only.                                            |
+
+|按照《国际铁路货物联运协定》要求，根据《铁路合作组织通用货物品名表》规|
+
+|定，填写货物完整、准确的商品品名，及足以鉴别货物性质的简明描述，各|
+
+|项货物、物品名称应当逐一规范填写。                                |
+
+|最大长度：256位字符。                                             |
+
+|原始舱单46、预配舱单45、舱单归并4、舱单分票25                     |
+
+        0045
+
+|货物描述补充信息                  |105 Free text                 |
+
+|Free text field available to the message sender for information.  |
+
+|填写商品项需向海关说明的其他信息。                                |
+
+|最大长度：512位字符。                                             |
+
+|原始舱单47、预配舱单46、舱单分票26                                |
+
+        0046
+
+|危险品标识                        |中国海关标准                  |
+
+|Dangerous good identification                                     |
+
+|填写是否为危险品。                                                |
+
+|最大长度： 1位字符。                                              |
+
+|原始舱单53、预配舱单52                                            |
+
+        0047
+
+|尸体骸骨                          |中国海关标准                  |
+
+|Corpse/Human bones                                                |
+
+|选择是否为尸体骸骨。                                              |
+
+|填写需向海关说明的其他信息。                                      |
+
+|最大长度：1位字符。                                               |
+
+|原始舱单54、预配舱单53                                            |
+
+        0048
+
+|重箱或者空箱标识代码              |154 Transport equipment loaded|
+
+|                                  |status                        |
+
+|Code specifying how full a piece of transport equipment is.       |
+
+|填写重箱或者空箱标识代码，集装箱货物必须填写（代码表编号：CN016） |
+
+|。                                                                |
+
+|最大长度：1位字符，由数字组成。                                   |
+
+|原始舱单41、预配舱单40、理货报告18                                |
+
+        0049
+
+|集装箱（器）封志类型（M|E）/封志号|165 Seal number               |
+
+|@施加封志人类型                   |                              |
+
+|The identification number of a seal affixed to a piece of         |
+
+|transport equipment.                                              |
+
+|填写集装箱（器）封志类型加封志号，中间以“/”分隔，重箱必须填写。   |
+
+|格式为：M（机械封志）或E（电子封志）+“/”+ 封志号码。              |
+
+|施加封志人类型：填写施加封志人类型（代码表编号：CN017）。         |
+
+|对于特种箱不能施封，但属于重箱的封志号码填写“0000”。              |
+
+|理货报告、到货信息不需填写施加封志人。                            |
+
+|最大长度：35位字符。                                              |
+
+|原始舱单42、预配舱单41、理货报告19                                |
+
+        0050
+
+|理货开始时间                      |355 Inspection start date     |
+
+|                                  |and/or time                   |
+
+|Date and or time at which a specified event becomes effective.    |
+
+|填写理货的开始时间（CCYYMMDDhhmm）（北京时间）。最大长度：日期格式|
+
+|。                                                                |
+
+|理货报告6                                                         |
+
+        0051
+
+|理货结束时间                      |356 Inspection end date and/or|
+
+|                                  |time                          |
+
+|Date and or time at which a specified event is completed.         |
+
+|填写理货的结束时间（CCYYMMDDhhmm）（北京时间）。最大长度：日期格式|
+
+|。                                                                |
+
+|理货报告7                                                         |
+
+        0052
+
+|理货部门代码                      |238 Party ID identification   |
+
+|Code specifying the identity of a party.                          |
+
+|填写理货公司统一社会信用代码，暂无统一社会信用代码的填写海关备案代|
+
+|码（4位海关关区号＋9位组织机构代码）。                            |
+
+|最大长度：17位字符。                                              |
+
+|理货报告9                                                         |
+
+        0053
+
+|中欧班列标志                      |中国海关标准                  |
+
+|Date and time of departure of the means of transport.             |
+
+|填写铁路进出境运输工具中欧班列标志。                              |
+
+|最大长度：1位字符。                                               |
+
+|原始舱单8、预配舱单7                                              |
+
+        0054
+
+|进出境日期和时|172 Date and time of arrival at first port of      |
+
+|间            |arrival in Customs territory                       |
+
+|Date and time / scheduled date and time of arrival of means of    |
+
+|transport at (for air) first airport, (land) arrival at first     |
+
+|border post and (sea) arrival at first port, coded.               |
+
+|进境：填写进境时间（CCYYMMDDhhmm）（北京时间）。                  |
+
+|出境：填写预计出境时间（CCYYMMDDhhmm）（北京时间）。              |
+
+|最大长度：日期格式。                                              |
+
+|理货报告8                                                         |
+
+        0055
+
+|合同号        |中国海关标准                                       |
+
+|Contract number                                                   |
+
+|填写进出境货物贸易合同号。                                        |
+
+|最大长度：128位字符。                                             |
+
+|舱单归并10                                                        |
+
+附件14
+
+                      中华人民共和国海关进出境铁路列车
+
+                               数据项填制规范
+
+模板说明：
+
+数据项号
+
+|（数据项名称）                 |（WCO数据模型序号、名称）         |
+
+|（WCO数据项描述）                                                 |
+
+|（填制要求）                                                      |
+
+|（公告对应数据项）                                                |
+
+铁路列车进境计划表申报数据项
+
+0001
+
+|申报企业编号  |R006 Representative person name                    |
+
+|Name of the representative of the party making the declaration.   |
+
+|填写经海关备案的企业海关备案代码（4位海关关区号＋9位组织机构代码）|
+
+|，组织机构代码不得出现“-”、“*”等特殊符号。                        |
+
+|最大长度：70位字符。                                              |
+
+|铁路列车进境计划表1                                               |
+
+0002
+
+|进境关区代码  |065 Office of declaration,coded                    |
+
+|To identify a location at which a declaration is lodged.          |
+
+|填写运输工具进境地海关4位关区代码（代码表编号：CC011）。          |
+
+|最大长度：4位数字。                                               |
+
+|铁路列车进境计划表2                                               |
+
+0003
+
+|进境口岸代码  |L087 Place of departure of transit, coded          |
+
+|Identification of the place at which the goods depart under       |
+
+|Customs control of transit procedure.                             |
+
+|填写进境列车抵达中国关境的铁路口岸代码。格式为5位国内口岸代码（代 |
+
+|码表编号：CN003）。                                               |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进境计划表3                                               |
+
+0004
+
+|车次号        |149 Conveyance reference number                    |
+
+|To identify a journey of a means of transport, for example voyage |
+
+|number, flight number, trip number.                               |
+
+|填写进境铁路列车车次号。                                          |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进境计划表4                                               |
+
+0005
+
+|预计进境时间  |172 Date and time of arrival at first port of      |
+
+|              |arrival in Customs territory                       |
+
+|Date and time / scheduled date and time of arrival of means of    |
+
+|transport at (for air) first airport, (land) arrival at first     |
+
+|border post and (sea) arrival at first port, coded.               |
+
+|填写运输工具预计到达中国关境内第一个目的站时间（CCYYMMDDhhmm）（北|
+
+|京时间）。                                                        |
+
+|最大长度：日期格式。                                              |
+
+|铁路列车进境计划表5                                               |
+
+0006
+
+|机车序号      |006 Sequence number                                |
+
+|Number indicating the position in a sequence.                     |
+
+|填写单节机车在整列中的编组顺序号，从1开始填写，不得重复。         |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车进境计划表6                                               |
+
+0007
+
+|机车编号      |167 Identification of means of transport crossing  |
+
+|              |the border, coded                                  |
+
+|Identifier to identify the means of transport used in crossing the|
+
+|border.                                                           |
+
+|填写进境列车牵引车头编号。                                        |
+
+|最大长度：128位字符。                                             |
+
+|铁路列车进境计划表7                                               |
+
+0008
+
+|机车国籍/地区 |T015 Nationality of means of transport used for    |
+
+|              |transit, coded                                     |
+
+|Nationality of the active means of transport used for transit,    |
+
+|coded.                                                            |
+
+|填写进境列车所属国籍/地区代码（代码表编号：CN001）。              |
+
+|最大长度：2位字符。                                               |
+
+|铁路列车进境计划表8                                               |
+
+0009
+
+|启运地        |L010 Place of loading,coded                        |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are loaded onto the means of transport |
+
+|being used for their carriage.                                    |
+
+|填写进境列车的国外始发站代码。                                    |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进境计划表9                                               |
+
+0010
+
+|到达地        |L013 Place of discharge,coded                      |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are unloaded from the means of         |
+
+|transport having been used for their carriage.                    |
+
+|填写进境列车终到站的国内铁路站代码。                              |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进境计划表10                                              |
+
+0011
+
+|经停国境站    |中国海关标准                                       |
+
+|RoutingCountryCode                                                |
+
+|填写进境列车所经停国的国境铁路站代码。                            |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进境计划表11                                              |
+
+0012
+
+|备注          |105 Free text                                      |
+
+|Free text field available to the message sender for information.  |
+
+|填写报文发送方自由填写信息的字段。                                |
+
+|最大长度：512位字符。                                             |
+
+|铁路列车进境计划表12                                              |
+
+0013
+
+|车辆序号      |006 Sequence number                                |
+
+|Number indicating the position in a sequence.                     |
+
+|填写进境列车车节序号，从1开始填写，不得重复。                     |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车进境计划表13                                              |
+
+0014
+
+|车号          |T005 Identification of means of transport crossing |
+
+|              |the border                                         |
+
+|Name to identify the means of transport used in crossing the      |
+
+|border.                                                           |
+
+|填写进境列车单节车厢（节）编号。                                  |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车进境计划表14                                              |
+
+铁路列车进出境确报动态申报数据项
+
+0001
+
+|申报企业编号  |R006 Representative person name                    |
+
+|Name of the representative of the party making the declaration.   |
+
+|填写经海关备案的企业海关备案代码（4位海关关区号＋9位组织机构代码）|
+
+|，组织机构代码不得出现“-”、“*”等特殊符号。                        |
+
+|最大长度：70位字符。                                              |
+
+|铁路列车进出境确报表1                                             |
+
+0002
+
+|进出境关区代码|065 Office of declaration,coded                    |
+
+|To identify a location at which a declaration is lodged.          |
+
+|填写运输工具进出境地海关4位关区代码（代码表编号：CC011）。        |
+
+|最大长度：4位字符。                                               |
+
+|铁路列车进出境确报表2                                             |
+
+0003
+
+|进出境口岸代码|L087 Place of departure of transit, coded          |
+
+|Identification of the place at which the goods depart under       |
+
+|Customs control of transit procedure.                             |
+
+|填写进出境列车抵达中国关境的铁路口岸代码。格式为5位国内口岸代码（ |
+
+|代码表编号：CN003)。                                              |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进出境确报表3                                             |
+
+0004
+
+|车次号        |149 Conveyance reference number                    |
+
+|To identify a journey of a means of transport, for example voyage |
+
+|number, flight number, trip number.                               |
+
+|填写进出境铁路列车车次号。                                        |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进出境确报表4                                             |
+
+0005
+
+|进出境日期和时|172 Date and time of arrival at first port of      |
+
+|间            |arrival in Customs territory                       |
+
+|Date and time / scheduled date and time of arrival of means of    |
+
+|transport at (for air) first airport, (land) arrival at first     |
+
+|border post and (sea) arrival at first port, coded.               |
+
+|填写进出境列车实际到达/驶离中国关境内第一个口岸站时间（CCYYMMDDhhm|
+
+|m）（北京时间）。                                                 |
+
+|最大长度：日期格式。                                              |
+
+|铁路列车进出境确报表5                                             |
+
+0006
+
+|机车序号      |006 Sequence number                                |
+
+|Number indicating the position in a sequence.                     |
+
+|填写进出境列车机车序号，从1开始填写，不得重复。                   |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车进出境确报表6                                             |
+
+0007
+
+|机车编号      |167 Identification of means of transport crossing  |
+
+|              |the border, coded                                  |
+
+|Identifier to identify the means of transport used in crossing the|
+
+|border.                                                           |
+
+|填写进出境列车牵引机车编号。                                      |
+
+|最大长度：128位字符。                                             |
+
+|铁路列车进出境确报表7                                             |
+
+0008
+
+|机车国籍/地区 |T015 Nationality of means of transport used for    |
+
+|              |transit, coded                                     |
+
+|Nationality of the active means of transport used for transit,    |
+
+|coded.                                                            |
+
+|填写进出境机车所属国籍/地区代码（代码表编号：CN001）。            |
+
+|最大长度：2位字符。                                               |
+
+|铁路列车进出境确报表8                                             |
+
+0009
+
+|启运地        |L010 Place of loading,coded                        |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are loaded onto the means of transport |
+
+|being used for their carriage.                                    |
+
+|填写进出境列车的国际铁路始发站代码。                              |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进出境确报表9                                             |
+
+0010
+
+|到达地        |L013 Place of discharge,coded                      |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are unloaded from the means of         |
+
+|transport having been used for their carriage.                    |
+
+|填写进出境列车终到站的国际铁路站代码。                            |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进出境确报表10                                            |
+
+0011
+
+|经停国境站    |中国海关标准                                       |
+
+|RoutingCountryCode                                                |
+
+|填写进出境列车所经停国的国境铁路站代码。                          |
+
+|最大长度： 17位字符。                                             |
+
+|铁路列车进出境确报表11                                            |
+
+0012
+
+|备注          |105 Free text                                      |
+
+|Free text field available to the message sender for information.  |
+
+|填写报文发送方自由填写信息的字段。                                |
+
+|最大长度：512位字符。                                             |
+
+|铁路列车进出境确报表12                                            |
+
+0013
+
+|车辆序号      |006 Sequence number                                |
+
+|Number indicating the position in a sequence.                     |
+
+|填写单节车厢（节）在整列中的编组顺序号，从1开始填写，不得重复。   |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车进出境确报表13                                            |
+
+0014
+
+|车号          |T005 Identification of means of transport crossing |
+
+|              |the border                                         |
+
+|Name to identify the means of transport used in crossing the      |
+
+|border.                                                           |
+
+|填写进出境列车单节车厢（节）编号。                                |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车进出境确报表14                                            |
+
+0015
+
+|运单号        |D023 Transport document number                     |
+
+|Reference number to identify a document evidencing a transport    |
+
+|contract.                                                         |
+
+|填写进出境列车原始运单记载的运单号。                              |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车进出境确报表15                                            |
+
+铁路列车进境申报单数据项
+
+0001
+
+|申报企业编号  |R006 Representative person name                    |
+
+|Name of the representative of the party making the declaration.   |
+
+|填写经海关备案的企业海关备案代码（4位海关关区号＋9位组织机构代码）|
+
+|，组织机构代码不得出现“-”、“*”等特殊符号。                        |
+
+|最大长度：70位字符。                                              |
+
+|铁路列车进境申报单1                                               |
+
+0002
+
+|进境关区代码  |065 Office of declaration,coded                    |
+
+|To identify a location at which a declaration is lodged.          |
+
+|填写运输工具进境地海关4位关区代码（代码表编号：CC011）。          |
+
+|最大长度：4位字符。                                               |
+
+|铁路列车进境申报单2                                               |
+
+0003
+
+|进境口岸代码  |L087 Place of departure of transit, coded          |
+
+|Identification of the place at which the goods depart under       |
+
+|Customs control of transit procedure.                             |
+
+|填写进境列车抵达中国关境的铁路口岸代码。格式为5位国内口岸代码（代 |
+
+|码表编号：CN003)。                                                |
+
+|最大长度： 17位字符。                                             |
+
+|铁路列车进境申报单3                                               |
+
+0004
+
+|车次号        |149 Conveyance reference number                    |
+
+|To identify a journey of a means of transport, for example voyage |
+
+|number, flight number, trip number.                               |
+
+|填写进境铁路列车车次号。                                          |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进境申报单4                                               |
+
+0005
+
+|进境日期和时间|172 Date and time of arrival at first port of      |
+
+|              |arrival in Customs territory                       |
+
+|Date and time / scheduled date and time of arrival of means of    |
+
+|transport at (for air) first airport, (land) arrival at first     |
+
+|border post and (sea) arrival at first port, coded.               |
+
+|填写运输工具实际到达中国关境内第一个目的站时间（CCYYMMDDhhmm）（北|
+
+|京时间）。                                                        |
+
+|最大长度：日期格式。                                              |
+
+|铁路列车进境申报单5                                               |
+
+0006
+
+|货/客运类型   |中国海关标准                                       |
+
+|PassengerCargoType                                                |
+
+|G代表货运，P代表客运。                                            |
+
+|最大长度：7位字符。                                               |
+
+|铁路列车进境申报单6                                               |
+
+0007
+
+|机车序号      |006 Sequence number                                |
+
+|Number indicating the position in a sequence.                     |
+
+|填写进出境列车机车序号，从1开始填写，不得重复。                   |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车进境申报单7                                               |
+
+0008
+
+|机车编号      |167 Identification of means of transport crossing  |
+
+|              |the border, coded                                  |
+
+|Identifier to identify the means of transport used in crossing the|
+
+|border.                                                           |
+
+|填写进出境列车牵引机车编号。                                      |
+
+|最大长度：128位字符。                                             |
+
+|铁路列车进境申报单8                                               |
+
+0009
+
+|机车国籍/地区 |T015 Nationality of means of transport used for    |
+
+|              |transit, coded                                     |
+
+|Nationality of the active means of transport used for transit,    |
+
+|coded.                                                            |
+
+|填写进出境列车所属国籍/地区代码（代码表编号：CN001）。            |
+
+|最大长度：2位字符。                                               |
+
+|铁路列车进境申报单9                                               |
+
+0010
+
+|重车数        |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写进境列车装载货物、物品及空集装箱的列车总节数。                |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车进境申报单10                                              |
+
+0011
+
+|空车数        |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写进境列车空车总节数。                                          |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车进境申报单11                                              |
+
+0012
+
+|客车数        |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写进境列车中载有旅客的列车总节数。                              |
+
+|最大长度：4位整数。                                               |
+
+|铁路列车进境申报单12                                              |
+
+0013
+
+|餐车数        |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写进境列车的餐车总节数。                                        |
+
+|最大长度：4位整数。                                               |
+
+|铁路列车进境申报单13                                              |
+
+0014
+
+|行李车数      |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写进境列车的行李车总节数。                                      |
+
+|最大长度：4位整数。                                               |
+
+|铁路列车进境申报单14                                              |
+
+0015
+
+|其他车辆数    |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写进境列车的工程车、轨道修理车等车辆总节数。                    |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车进境申报单15                                              |
+
+0016
+
+|重箱数        |150 Number of containers                           |
+
+|Total number of freight containers or similar unit load devices.  |
+
+|填写进境列车中装载货物、物品的集装箱总数。                        |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车进境申报单16                                              |
+
+0017
+
+|空箱数        |150 Number of containers                           |
+
+|Total number of freight containers or similar unit load devices.  |
+
+|填写进境列车中空集装箱总数。                                      |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车进境申报单17                                              |
+
+0018
+
+|工作人员数    |119 Number of crew                                 |
+
+|Total number of the members of the crew, including the            |
+
+|captain/master, of a means of a transport.                        |
+
+|填写进境列车工作人员总数。                                        |
+
+|最大长度：4位整数。                                               |
+
+|铁路列车进境申报单18                                              |
+
+0019
+
+|旅客人数      |140 Number of passengers                           |
+
+|Total number of the passengers on board, embarking, or            |
+
+|disembarking a means of transport.                                |
+
+|填写进境客运列车乘载旅客总人数。                                  |
+
+|最大长度：4位整数                                                 |
+
+|铁路列车进境申报单19                                              |
+
+0020
+
+|启运地        |L010 Place of loading,coded                        |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are loaded onto the means of transport |
+
+|being used for their carriage.                                    |
+
+|填写进境列车的国外铁路始发站代码。                                |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进境申报单20                                              |
+
+0021
+
+|到达地        |L013 Place of discharge,coded                      |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are unloaded from the means of         |
+
+|transport having been used for their carriage.                    |
+
+|填写进境列车终到站的国内铁路站代码。                              |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进境申报单21                                              |
+
+0022
+
+|经停国境站    |中国海关标准                                       |
+
+|RoutingCountryCode                                                |
+
+|填写进境列车所经停国的国境铁路站代码。                            |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车进境申报单22                                              |
+
+0023
+
+|备注          |105 Free text                                      |
+
+|Free text field available to the message sender for information.  |
+
+|填写报文发送方自由填写信息的字段。                                |
+
+|最大长度：512位字符。                                             |
+
+|铁路列车进境申报单23                                              |
+
+0024
+
+|车辆序号      |006 Sequence number                                |
+
+|Number indicating the position in a sequence.                     |
+
+|填写单节车厢在整列中的编组顺序号，从1开始填写，不得重复。         |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车进境申报单24                                              |
+
+0025
+
+|车号          |T005 Identification of means of transport crossing |
+
+|              |the border                                         |
+
+|Name to identify the means of transport used in crossing the      |
+
+|border.                                                           |
+
+|填写进境列车单节车厢（节）编号。                                  |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车进境申报单25                                              |
+
+0026
+
+|车辆载货状态  |154 Transport equipment loaded status              |
+
+|Code specifying how full a piece of transport equipment is.       |
+
+|0代表空车，1代表重车。                                            |
+
+|最大长度：1位字符。                                               |
+
+|铁路列车进境申报单26                                              |
+
+0027
+
+|运单号        |D023 Transport document number                     |
+
+|Reference number to identify a document evidencing a transport    |
+
+|contract.                                                         |
+
+|填写进境列车原始运单记载的运单号。                                |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车进境申报单27                                              |
+
+0028
+
+|工作人员名单序号   |006 Sequence number                           |
+
+|Number indicating the position in a sequence.                     |
+
+|以自然数表示的流水号；按顺序逐个填写。                            |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车进境申报单28                                              |
+
+0029
+
+|姓名               |UNTDED 3404 Name of person                    |
+
+|Family name and given names of an individual.                     |
+
+|执行本车次的工作人员姓名。港、澳、台地区和中国籍必须填报中文姓名；|
+
+|外籍工作人员填报英文或英文译文姓名。                              |
+
+|最大长度：50位字符。                                              |
+
+|铁路列车进境申报单29                                              |
+
+0030
+
+|性别               |UNTDED 3499 Gender. Code                      |
+
+|Code giving the gender of a person, animal or plant.              |
+
+|执行本次车次任务的工作人员性别；                                  |
+
+|填写“M”或“F”；                                                    |
+
+|M代表“男”，F代表“女”。                                            |
+
+|最大长度：1位字符。                                               |
+
+|铁路列车进境申报单30                                              |
+
+0031
+
+|国籍/地区          |213 Nationality of the master/operator, coded |
+
+|Nationality of the master/operator of the vessel or other means of|
+
+|transport.                                                        |
+
+|列车工作人员所持有效身份证件标明的国籍/地区的2字代码（代码表编号：|
+
+|CN001）。                                                         |
+
+|最大长度：2位字符。                                               |
+
+|铁路列车进境申报单31                                              |
+
+0032
+
+|职务               |UNTDED 3480 Rank or rating of crew member     |
+
+|Name of a job title, such as rank or rating of crew member.       |
+
+|按照工作成员在执行本次任务中所担任的职务，单选数字代码“01、02、03 |
+
+|、04、05、06、07、08、09、10”；                                   |
+
+|01代表“司机”、02代表“列车长”、03代表“列车员（列车乘务员）”、04代表|
+
+|“列车行李员”、05代表“广播员”、06代表“餐茶供应人员”、07代表“检车员”|
+
+|、08代表“车电员”、09代表“乘警”、10代表“其他人员”                  |
+
+|最大长度：6位字符。                                               |
+
+|铁路列车进境申报单32                                              |
+
+0033
+
+|备注          |105 Free text                                      |
+
+|Free text field available to the message sender for information.  |
+
+|填写报文发送方自由填写信息的字段。                                |
+
+|最大长度：512位字符。                                             |
+
+|铁路列车出境申报单33                                              |
+
+0034
+
+|工作人员名单序号   |006 Sequence number                           |
+
+|Number indicating the position in a sequence.                     |
+
+|以自然数表示的流水号；按顺序逐个填写。                            |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车进境申报单34                                              |
+
+0035
+
+|工作人员物品序|006 Sequence number                                |
+
+|号            |                                                   |
+
+|Number indicating the position in a sequence.                     |
+
+|以自然数表示的流水号；按顺序逐个填写。                            |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车进境申报单35                                              |
+
+0036
+
+|物品类型      |UNTDED 7357 Commodity/rate identification          |
+
+|Code specifying a type of goods for Customs, transport or         |
+
+|statistical purposes (generic term).                              |
+
+|填报列车工作人员物品的种类，单选数字代码“01、02、03、04、05、06、0|
+
+|7、08、09、10”；                                                  |
+
+|01代表“货币”、02代表“日用品”、03代表“食品”、04代表“药品”、05代表“ |
+
+|金银制品”、06代表“电器”、07代表“文物”、08代表“列车零件”、09代表“油|
+
+|品”、10代表“其他”                                                 |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车进境申报单36                                              |
+
+0037
+
+|物品名称      |中国海关标准                                       |
+
+|Name of goods of crew                                             |
+
+|填报列车工作人员物品的具体名称。                                  |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车进境申报单37                                              |
+
+0038
+
+|物品数量      |139 Number of packages per commodity               |
+
+|Number of packages per consignment item packaged in such a way    |
+
+|that they cannot be divided without first undoing the package.    |
+
+|填报列车工作人员物品的具体数量。                                  |
+
+|最大长度：8位整数。                                               |
+
+|铁路列车进境申报单38                                              |
+
+0039
+
+|数量单位      |UNTDED 6411 Measure unit qualifier                 |
+
+|Indication of a unit of measurement in which weight (mass),       |
+
+|capacity, length, area, volume or other quantity or measurement is|
+
+|expressed.                                                        |
+
+|填报“物品数量”数据项对应的计量单位。（计量单位代码表）            |
+
+|最大长度：8位字符。                                               |
+
+|铁路列车进境申报单39                                              |
+
+0040
+
+|携带观赏植物数|中国海关标准                                       |
+
+|量            |                                                   |
+
+|Plant Num                                                         |
+
+|填写工作人员本次运输工具携带的观赏植物数量。单位为株              |
+
+|最大长度：8位整数。                                               |
+
+|铁路列车进境申报单40                                              |
+
+0041
+
+|携带宠物数量  |中国海关标准                                       |
+
+|Pet Num                                                           |
+
+|填写工作人员本次运输工具携带的宠物数量。单位为只/头               |
+
+|最大长度：8位整数。                                               |
+
+|铁路列车进境申报单41                                              |
+
+0042
+
+|特殊物品      |中国海关标准                                       |
+
+|Special goods                                                     |
+
+|填写尸体、骸骨或棺柩。                                            |
+
+|最大长度：512字符。                                               |
+
+|铁路列车进境申报单42                                              |
+
+0043
+
+|备注          |105 Free text                                      |
+
+|Free text field available to the message sender for information.  |
+
+|填写报文发送方自由填写信息的字段。                                |
+
+|最大长度：512位字符。                                             |
+
+|铁路列车进境申报单43                                              |
+
+铁路列车出境申报单表数据项
+
+0001
+
+|申报企业编号  |R006 Representative person name                    |
+
+|Name of the representative of the party making the declaration.   |
+
+|填写经海关备案的企业海关备案代码（4位海关关区号＋9位组织机构代码）|
+
+|，组织机构代码不得出现“-”、“*”等特殊符号。                        |
+
+|最大长度：70位字符。                                              |
+
+|铁路列车出境申报单1                                               |
+
+0002
+
+|出境关区代码  |065 Office of declaration,coded                    |
+
+|To identify a location at which a declaration is lodged.          |
+
+|填写出境列车驶离中国关境的四位中国海关关区代码（代码表编号：CC011 |
+
+|）。                                                              |
+
+|最大长度：4位字符。                                               |
+
+|铁路列车出境申报单2                                               |
+
+0003
+
+|出境口岸代码  |L087 Place of departure of transit, coded          |
+
+|Identification of the place at which the goods depart under       |
+
+|Customs control of transit procedure.                             |
+
+|填写出境列车驶离中国关境的铁路口岸代码。格式为5位国内口岸代码（代 |
+
+|码表编号：CN003)。                                                |
+
+|最大长度： 17位字符。                                             |
+
+|铁路列车出境申报单3                                               |
+
+0004
+
+|车次号        |149 Conveyance reference number                    |
+
+|To identify a journey of a means of transport, for example voyage |
+
+|number, flight number, trip number.                               |
+
+|填写出境铁路列车车次号。                                          |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车出境申报单4                                               |
+
+0005
+
+|出境日期和时间|172 Date and time of arrival at first port of      |
+
+|              |arrival in Customs territory                       |
+
+|Date and time / scheduled date and time of arrival of means of    |
+
+|transport at (for air) first airport, (land) arrival at first     |
+
+|border post and (sea) arrival at first port, coded.               |
+
+|填写出境列车预计驶离中国关境铁路口岸站时间（CCYYMMDDhhmm）（北京时|
+
+|间）。                                                            |
+
+|最大长度：日期格式。                                              |
+
+|铁路列车出境申报单5                                               |
+
+0006
+
+|货/客运类型   |中国海关标准                                       |
+
+|PassengerCargoType                                                |
+
+|G代表货运，P代表客运。                                            |
+
+|最大长度：7位字符。                                               |
+
+|铁路列车出境申报单6                                               |
+
+0007
+
+|机车序号      |006 Sequence number                                |
+
+|Number indicating the position in a sequence.                     |
+
+|填写单节机车在整列中的编组顺序号，从1开始填写，不得重复。         |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车出境申报单7                                               |
+
+0008
+
+|机车编号      |167 Identification of means of transport crossing  |
+
+|              |the border, coded                                  |
+
+|Identifier to identify the means of transport used in crossing the|
+
+|border.                                                           |
+
+|填写出境列车牵引机车编号。                                        |
+
+|最大长度：128位字符。                                             |
+
+|铁路列车出境申报单8                                               |
+
+0009
+
+|机车国籍/地区 |T015 Nationality of means of transport used for    |
+
+|              |transit, coded                                     |
+
+|Nationality of the active means of transport used for transit,    |
+
+|coded.                                                            |
+
+|填写出境列车所用机车国籍/地区代码（代码表编号：CN001）。          |
+
+|最大长度：2位字符，由大写字母组成。                               |
+
+|铁路列车出境申报单9                                               |
+
+0010
+
+|重车数        |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写出境列车装载货物、物品及空集装箱的列车总节数。                |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车出境申报单10                                              |
+
+0011
+
+|空车数        |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写出境列车空车总节数。                                          |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车出境申报单11                                              |
+
+0012
+
+|客车数        |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写进出境列车中载有旅客的列车总节数。                            |
+
+|最大长度：4位整数。                                               |
+
+|铁路列车出境申报单12                                              |
+
+0013
+
+|餐车数        |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写进出境列车的餐车总节数。                                      |
+
+|最大长度：4位整数。                                               |
+
+|铁路列车出境申报单13                                              |
+
+0014
+
+|行李车数      |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写进出境列车的行李车总节数。                                    |
+
+|最大长度：4位整数。                                               |
+
+|铁路列车出境申报单14                                              |
+
+0015
+
+|其他车辆数    |314 Boarded quantity                               |
+
+|Total number shown on Bill of Lading or on split shipment. It will|
+
+|be the actual number of pieces boarded on the conveyance. (Not    |
+
+|necessarily the smallest external packaging unit for the shipment)|
+
+|填写出境列车的其他车辆总节数，如：工程车、轨道修理车等。          |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车出境申报单15                                              |
+
+0016
+
+|重箱数        |150 Number of containers                           |
+
+|Total number of freight containers or similar unit load devices.  |
+
+|填写进出境列车中装载货物、物品的集装箱总数。                      |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车出境申报单16                                              |
+
+0017
+
+|空箱数        |150 Number of containers                           |
+
+|Total number of freight containers or similar unit load devices.  |
+
+|填写进出境列车中空集装箱总数。                                    |
+
+|最大长度：6位整数。                                               |
+
+|铁路列车出境申报单17                                              |
+
+0018
+
+|工作人员数    |119 Number of crew                                 |
+
+|Total number of the members of the crew, including the            |
+
+|captain/master, of a means of a transport.                        |
+
+|填写进出境列车工作人员总数。                                      |
+
+|最大长度：4位整数。                                               |
+
+|铁路列车出境申报单18                                              |
+
+0019
+
+|旅客人数      |140 Number of passengers                           |
+
+|Total number of the passengers on board, embarking, or            |
+
+|disembarking a means of transport.                                |
+
+|填写出境客运列车乘载旅客总人数。                                  |
+
+|最大长度：4位整数。                                               |
+
+|铁路列车出境申报单19                                              |
+
+0020
+
+|启运地        |L010 Place of loading,coded                        |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are loaded onto the means of transport |
+
+|being used for their carriage.                                    |
+
+|填写出境列车的铁路始发站代码。                                    |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车出境申报单20                                              |
+
+0021
+
+|到达地        |L013 Place of discharge,coded                      |
+
+|To identify a seaport, airport, freight terminal, rail station or |
+
+|other place at which goods are unloaded from the means of         |
+
+|transport having been used for their carriage.                    |
+
+|填写出境列车终到站的铁路站代码。                                  |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车出境申报单21                                              |
+
+0022
+
+|经停国境站    |中国海关标准                                       |
+
+|RoutingCountryCode                                                |
+
+|填写出境列车所经停国的国境铁路站代码。                            |
+
+|最大长度：17位字符。                                              |
+
+|铁路列车出境申报单22                                              |
+
+0023
+
+|备注          |105 Free text                                      |
+
+|Free text field available to the message sender for information.  |
+
+|填写报文发送方自由填写信息的字段。                                |
+
+|最大长度：512位字符。                                             |
+
+|铁路列车出境申报单23                                              |
+
+0024
+
+|车辆序号      |006 Sequence number                                |
+
+|Number indicating the position in a sequence.                     |
+
+|填写单节车厢在整列中的编组顺序号，从1开始填写，不得重复。         |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车出境申报单24                                              |
+
+0025
+
+|车号          |T005 Identification of means of transport crossing |
+
+|              |the border                                         |
+
+|Name to identify the means of transport used in crossing the      |
+
+|border.                                                           |
+
+|填写出境列车单节车厢（节）编号。                                  |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车出境申报单25                                              |
+
+0026
+
+|车辆载货状态  |154 Transport equipment loaded status              |
+
+|Code specifying how full a piece of transport equipment is.       |
+
+|0代表空车，1代表重车。                                            |
+
+|最大长度：1位字符。                                               |
+
+|铁路列车出境申报单26                                              |
+
+0027
+
+|运单号        |D023 Transport document number                     |
+
+|Reference number to identify a document evidencing a transport    |
+
+|contract.                                                         |
+
+|填写出境列车原始运单记载的运单号。                                |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车出境申报单27                                              |
+
+0028
+
+|工作人员名单序号   |006 Sequence number                           |
+
+|Number indicating the position in a sequence.                     |
+
+|以自然数表示的流水号；按顺序逐个填写。                            |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车出境申报单28                                              |
+
+0029
+
+|姓名               |UNTDED 3404 Name of person                    |
+
+|Family name and given names of an individual.                     |
+
+|执行本车次的工作人员姓名。港、澳、台地区和中国籍必须填报中文姓名；|
+
+|外籍工作人员填报英文或英文译文姓名。                              |
+
+|最大长度：50位字符。                                              |
+
+|铁路列车出境申报单29                                              |
+
+0030
+
+|性别               |UNTDED 3499 Gender. Code                      |
+
+|Code giving the gender of a person, animal or plant.              |
+
+|执行本次车次任务的工作人员性别。                                  |
+
+|填写“M”或“F”。                                                    |
+
+|M代表“男”，F代表“女”。                                            |
+
+|最大长度：1位字符。                                               |
+
+|铁路列车出境申报单30                                              |
+
+0031
+
+|国籍/地区          |213 Nationality of the master/operator, coded |
+
+|Nationality of the master/operator of the vessel or other means of|
+
+|transport.                                                        |
+
+|列车工作人员所持有效身份证件标明的国籍/地区的2字代码（代码表编号：|
+
+|CN001）。                                                         |
+
+|最大长度：2位字符。                                               |
+
+|铁路列车出境申报单31                                              |
+
+0032
+
+|职务               |UNTDED 3480 Rank or rating of crew member     |
+
+|Name of a job title, such as rank or rating of crew member.       |
+
+|按照工作成员在执行本次任务中所担任的职务，单选数字代码“01、02、03 |
+
+|、04、05、06、07、08、09、10”。                                   |
+
+|01代表“司机”、02代表“列车长”、03代表“列车员（列车乘务员）”、04代表|
+
+|“列车行李员”、05代表“广播员”、06代表“餐茶供应人员”、07代表“检车员”|
+
+|、08代表“车电员”、09代表“乘警”、10代表“其他人员”。                |
+
+|最大长度： 6位字符。                                              |
+
+|铁路列车出境申报单32                                              |
+
+0033
+
+|备注          |105 Free text                                      |
+
+|Free text field available to the message sender for information.  |
+
+|填写报文发送方自由填写信息的字段。                                |
+
+|最大长度：512位字符。                                             |
+
+|铁路列车出境申报单33                                              |
+
+0034
+
+|工作人员名单序号   |006 Sequence number                           |
+
+|Number indicating the position in a sequence.                     |
+
+|以自然数表示的流水号；按顺序逐个填写。                            |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车出境申报单34                                              |
+
+0035
+
+|工作人员物品序|006 Sequence number                                |
+
+|号            |                                                   |
+
+|Number indicating the position in a sequence.                     |
+
+|以自然数表示的流水号；按顺序逐个填写。                            |
+
+|最大长度：5位整数。                                               |
+
+|铁路列车出境申报单35                                              |
+
+0036
+
+|物品类型      |UNTDED 7357 Commodity/rate identification          |
+
+|Code specifying a type of goods for Customs, transport or         |
+
+|statistical purposes (generic term).                              |
+
+|填报列车工作人员物品的种类，单选数字代码“01、02、03、04、05、06、0|
+
+|7、08、09、10”。                                                  |
+
+|01代表“货币”、02代表“日用品”、03代表“食品”、04代表“药品”、05代表“ |
+
+|金银制品”、06代表“电器”、07代表“文物”、08代表“列车零件”、09代表“油|
+
+|品”、10代表“其他”。                                               |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车出境申报单36                                              |
+
+0037
+
+|物品名称      |中国海关标准                                       |
+
+|Name of goods of crew                                             |
+
+|填报列车工作人员物品的具体名称。                                  |
+
+|最大长度：35位字符。                                              |
+
+|铁路列车出境申报单37                                              |
+
+0038
+
+|物品数量      |139 Number of packages per commodity               |
+
+|Number of packages per consignment item packaged in such a way    |
+
+|that they cannot be divided without first undoing the package.    |
+
+|填报列车工作人员物品的具体数量。                                  |
+
+|最大长度：8位整数。                                               |
+
+|铁路列车出境申报单38                                              |
+
+0039
+
+|数量单位      |UNTDED 6411 Measure unit qualifier                 |
+
+|Indication of a unit of measurement in which weight (mass),       |
+
+|capacity, length, area, volume or other quantity or measurement is|
+
+|expressed.                                                        |
+
+|填报“物品数量”数据项对应的计量单位。（计量单位代码表）            |
+
+|最大长度：8位字符。                                               |
+
+|铁路列车出境申报单39                                              |
+
+0040
+
+|携带观赏植物数|中国海关标准                                       |
+
+|量            |                                                   |
+
+|Plant Num                                                         |
+
+|填写工作人员本次携带的观赏植物数量。单位为株。                    |
+
+|最大长度：8位整数。                                               |
+
+|铁路列车出境申报单40                                              |
+
+0041
+
+|携带宠物数量  |中国海关标准                                       |
+
+|Pet Num                                                           |
+
+|填写工作人员本次携带的宠物数量。单位为只/头。                     |
+
+|最大长度：8位整数。                                               |
+
+|铁路列车出境申报单41                                              |
+
+0042
+
+|特殊物品      |中国海关标准                                       |
+
+|Special goods                                                     |
+
+|填写尸体、骸骨或棺柩。                                            |
+
+|最大长度：512 字符                                                |
+
+|铁路列车出境申报单42                                              |
+
+0043
+
+|备注          |105 Free text                                      |
+
+|Free text field available to the message sender for information.  |
+
+|填写报文发送方自由填写信息的字段。                                |
+
+|最大长度：512位字符。                                             |
+
+|铁路列车出境申报单43                                              |
