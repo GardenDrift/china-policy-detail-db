@@ -1,0 +1,47 @@
+国家能源局公告
+
+2018年第1号
+
+依据《国家能源局关于印发<能源行业标准英文版翻译出版工作管理办法（试行）的通知》（国能科技〔2016〕44号）有关规定，经审查，国家能源局批准《Specification for Concrete Production System of Hydropower Engineering》（《水电工程混凝土生产系统设计规范》）等6项能源行业标准英文版，现予以发布。
+
+附件：行业标准英文版目录
+
+国家能源局
+
+2018年3月16日
+
+附件
+
+                             行业标准英文版目录
+
+|序号|标准编号        |行业标准名称                 |行业标准英文名称                  |出版机构          |
+
+|    |NB/T 35005-2013 |《水电工程混凝土生产系统设计规|Specification for Concrete        |中国水利水电出版社|
+
+|    |                |范》                          |Production System of Hydropower   |                  |
+
+|    |                |                             |Engineering                       |                  |
+
+|    |NB/T 35024-2014 |《水工建筑物抗冰冻设计规范》   |Design Code for Hydraulic         |中国水利水电出版社|
+
+|    |                |                             |Structures Against Ice and        |                  |
+
+|    |                |                             |Freezing Action                   |                  |
+
+|    |NB/T 35080-2016 |《水电站气垫式调压室设计规范》 |Design Code for Air Cushion Surge |中国水利水电出版社|
+
+|    |                |                             |Chamber of Hydropower Stations    |                  |
+
+|    |NB/T 35003-2013 |《水力发电厂自动化设计技术规范|Code for Design of Automation of  |中国水利水电出版社|
+
+|    |                |》                            |Hydropower Plants                 |                  |
+
+|    |NB/T 35076-2016 |《水力发电厂二次接线设计规范》 |Design Code for Secondary Circuit |中国水利水电出版社|
+
+|    |                |                             |of Hydropower Plants              |                  |
+
+|    |NB/T 35010-2013 |《水力发电厂继电保护设计规范》 |Specification for Design of       |中国水利水电出版社|
+
+|    |                |                             |Relaying Protection in Hydraulic  |                  |
+
+|    |                |                             |Power Plants                      |                  |

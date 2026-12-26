@@ -1,0 +1,85 @@
+国家能源局公告
+
+2018年第6号
+
+依据《国家能源局关于印发<能源行业标准英文版翻译出版工作管理办法（试行）的通知》（国能科技〔2016〕44号）有关规定，国家能源局批准《Technical code for electro-hydraulic regulating system and unit used in hydraulic turbines》（《水轮机电液调节系统及装置技术规程》）等14项能源行业标准英文版，现予以发布。
+
+附件：行业标准英文版目录
+
+国家能源局
+
+2018年5月9日
+
+附件
+
+                             行业标准英文版目录
+
+|序号|标准编号       |行业标准名称                 |行业标准英文名称                          |出版机构      |
+
+|    |DL/T 563-2016  |水轮机电液调节系统及装置技术 |Technical code for electro-hydraulic      |中国电力出版社|
+
+|    |               |规程                         |regulating system and unit used in        |              |
+
+|    |               |                             |hydraulic turbines                        |              |
+
+|    |DL/T 578-2008  |水电厂计算机监控系统基本技术 |Specification of computer supervision and |中国电力出版社|
+
+|    |               |条件                         |control system for hydraulic power plants |              |
+
+|    |DL/T 751-2014  |水轮发电机运行规程           |Specification of operation for hydraulic  |中国电力出版社|
+
+|    |               |                             |generators                                |              |
+
+|    |DL/T 1085-2008 |水情自动测报系统技术条件     |Specification for automatic hydrological  |中国电力出版社|
+
+|    |               |                             |telemetry system                          |              |
+
+|    |DL/T 1107-2009 |水电厂自动化元件基本技术条件 |Specification of automatic components for |中国电力出版社|
+
+|    |               |                             |hydraulic power plants                    |              |
+
+|    |DL/T 1391-2014 |数字式自动电压调节器涉网性能 |Test guidelines of digital automatic      |中国电力出版社|
+
+|    |               |检测导则                     |voltage regulator performance relate to   |              |
+
+|    |               |                             |power grid                                |              |
+
+|    |DL/T 5110-2013 |水电水利工程模板施工规范     |Construction specifications for formwork  |中国电力出版社|
+
+|    |               |                             |of hydropower and water conservancy       |              |
+
+|    |               |                             |projects                                  |              |
+
+|    |DL/T 5296-2013 |水工混凝土掺用氧化镁技术规范 |Technical specification for use of        |中国电力出版社|
+
+|    |               |                             |magnesium oxide in hydraulic concrete     |              |
+
+|    |DL/T 5311-2013 |水电水利工程砂石料开采及加工 |Specification for aggregate quarrying and |中国电力出版社|
+
+|    |               |系统运行规范                 |processing plant of the hydropower and    |              |
+
+|    |               |                             |water conservancy projects                |              |
+
+|    |DL/T 5387-2007 |水工混凝土掺用磷渣粉技术规范 |Technical specification for phosphorous   |中国电力出版社|
+
+|    |               |                             |slag powder use in hydraulic concrete     |              |
+
+|    |DL/T 5420-2009 |水轮发电机定子现场装配工艺导 |Technological guide for stator assembly in|中国电力出版社|
+
+|    |               |则                           |site of hydraulic generators              |              |
+
+|    |DL/T 583-2006  |大中型水轮发电机静止整流励磁 |Specification for static rectified        |中国电力出版社|
+
+|    |               |系统及装置技术条件           |excitation systems and devices for large  |              |
+
+|    |               |                             |and medium hydraulic generators           |              |
+
+|    |DL/T 680-2015  |电力行业耐磨管道技术条件     |Specification for electric power industry |中国电力出版社|
+
+|    |               |                             |wear-resistant pipes                      |              |
+
+|    |DL/T 1197-2012 |水轮发电机组状态在线监测系统 |Specifications of on-line condition       |中国电力出版社|
+
+|    |               |技术条件                     |monitoring system for hydraulic           |              |
+
+|    |               |                             |turbine-generator units                   |              |

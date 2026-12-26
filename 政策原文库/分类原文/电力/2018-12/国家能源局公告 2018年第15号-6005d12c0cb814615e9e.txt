@@ -1,0 +1,57 @@
+国家能源局公告
+
+2018年第15号
+
+依据《国家能源局关于印发<能源行业标准英文版翻译出版工作管理办法（试行）的通知》（国能科技〔2016〕44号）有关规定，国家能源局批准《Carbon steel and low alloy steel for pressurized water reactor nuclear power plants— Part 1: Class 1, 2 and 3 forgings》（《压水堆核电厂用碳钢和低合金钢 第1部分：1、2、3级锻件》）等5项能源行业核电标准英文版，现予以发布。
+
+附件：行业标准英文版目录
+
+国家能源局
+
+2018年12月10日
+
+附件
+
+                             行业标准英文版目录
+
+|序号|标准编号          |标准名称                |行业标准英文名称                     |出版机构     |
+
+|    |NB/T 20005.1－2010|压水堆核电厂用碳钢和低合|Carbon steel and low alloy steel for |原子能出版社 |
+
+|    |                  |金钢 第1部分：1、2、3级 |pressurized water reactor nuclear    |             |
+
+|    |                  |锻件                    |power plants— Part 1: Class 1, 2 and |             |
+
+|    |                  |                        |3 forgings                           |             |
+
+|    |NB/T 20007.1－2010|                        |Stainless steel for pressurized water|原子能出版社 |
+
+|    |                  |压水堆核电厂用不锈钢    |reactor nuclear power                |             |
+
+|    |                  |第1部分：1、2、3级奥氏体|plants—Part1：Class 1, 2 and 3       |             |
+
+|    |                  |不锈钢锻件              |austenitic stainless steel forgings  |             |
+
+|    |NB/T 20007.5－2010|                        |Stainless steel for pressureized     |原子能出版社 |
+
+|    |                  |压水堆核电厂用不锈钢    |water reactor nuclear power          |             |
+
+|    |                  |第5部分：1、2、3级奥氏体|plants—Part 5: Class 1,2 and 3       |             |
+
+|    |                  |不锈钢钢板              |austenitic stainless steel plates    |             |
+
+|    |NB/T              |                        |Stainless steel for pressurized water|原子能出版社 |
+
+|    |20007.14－2010    |压水堆核电厂用不锈钢    |reactor nuclear power plants—Part 14:|             |
+
+|    |                  |第14部分：1、2、3级奥氏 |Class 1, 2, 3 austenitic stainless   |             |
+
+|    |                  |体不锈钢锻、轧棒        |steel forged or rolled bars          |             |
+
+|    |NB/T              |                        |Other material for pressurized water |原子能出版社 |
+
+|    |20008.12－2010    |压水堆核电厂用其他材料  |reactor nuclear power plants—Part 12:|             |
+
+|    |                  |第12部分：1、2、3级设备 |forged or rolled bars for class 1, 2,|             |
+
+|    |                  |螺栓、螺母用锻、轧棒    |and 3 bolts and nuts                 |             |
