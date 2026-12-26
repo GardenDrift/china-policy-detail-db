@@ -1,0 +1,378 @@
+国家广播电视总局办公厅关于发布应急广播标准体系的通知
+
+广电办发〔2021〕38号
+
+各省、自治区、直辖市广播电视局，新疆生产建设兵团文化体育广电和旅游局，中国广播电视网络有限公司，广电总局无线局、监管中心、卫星直播中心、广科院、规划院、设计院，中央广播电视总台办公厅、电影频道节目中心，各有关单位：
+
+为发挥标准在应急广播体系建设中的引领和规范作用，推动广播电视和网络视听行业高质量创新性发展，国家广播电视总局组织研究建立了应急广播标准体系，现予发布。请结合自身实际，在标准化工作中贯彻执行。
+
+附件：应急广播标准体系.pdf
+
+国家广播电视总局办公厅
+
+2021年2月8日
+
+应急广播标准体系
+
+
+  应急广播标准体系以《全国应急广播体系建设总体规划》
+为指导，从应和急广播技术和应用发展实际出发，覆盖应急信
+息制作播发、调度控制、传输材盖、终端呈现等全过 程，保
+障应急广播系统标准化建设和规范化运行。
+
+  一、标准体系框架
+
+  应急广播标准体系分为系统通用、传输覆盖、安全运行、
+效果监测等四大类，共28 项标准，体系框架如下图所示。
+  1、系统通用类标准。该类标准涵盖了应和急广播系统所
+涉及的基本术语、概念、总体框架、总体技术要求等内容，
+包括总体技术、消息格式、资源分类、资源调度、平全接口、
+信息共享、空间网格编码等标准，是其他类型标准的基础。
+  2、传输覆盖类标准。该类标准涵盖了在传输卫星、卫
+星直播、有线数字电 视、地面数字电视、中波调幅、数字短
+波、模拟调频、应急广播大喇叭、数字音频、移动多媒体、
+IPTV 等各种传输覆盖通道中进行应急广播消息传输的技术
+要 求，包括接收处 理、适配封装和消息发送等环节。
+  3、安全运行类标准。该类标准涵盖了应急广播系统和
+信息安全要求等内容, 包括签名保护、密码应 用、运行维护、
+网络安全等方面，是应急广播系统安全可靠运行的技术基础。
+  4、效果监测类标准。该类标准涵盖了应急广播效果监
+
+测 、设备测试测量等方面的技术要 求，包括效果监测、平全
+软件、适配器、终端等标准，是应急广播安全可靠、稳定运
+行的技术保障。
+
+
+
+
+
+                                          2
+
+SBS MRR a  se ed
+
+                     REEEERH
+     2DRAEN KS
+
+                     x
+                     a  2K BK RR BH
+                     R
+
+                   RMS
+                              ICL  SBR age RI AS
+
+             IEI
+      SOARBL RUE
+
+             BieSMSLS  ee
+
+                     四    AL ENGRGR CR
+                                                  re
+                    <    ET                          Lp  YEN  SNEED BIR CR
+
+                            2d SK                                                                                                                                                                                                                                                                                                                                                                                                                     ,
+
+                      IPIVe}S!sik 4 RH2
+
+                                          Set RST RD
+
+                   RRR        RK
+                BGK RSM RRR     iI
+                                                                  tee
+
+
+
+
+           amastie                  bf       RORBOLcuemie cate}  yioH
+                                          ie                     m
+                                                BI           |                                                                                               Ta                                                                       wad           é                                                                                                     ra           4            SE MpT BL eR    ie
+           时     zB    ET    二                                                                                                                                                                                                                                                                                                         .                   PY     TH PERK      ib
+                                          ORS REIRKIE| ght EIA  Rael     12
+
+     SNEwil Seca
+
+
+                      ERPS RL  Kee
+
+                           aeLeimeenkae  —        |-
+
+
+
+         区刚直Se
+
+                           THIEL SINR   A
+
+                                ISL SOME EHR
+
+                                                                                .                    gz2        ie  ee aeka Bed
+                      4
+                  eleSENSEIS
+
+;       GLENUE RR TR
+
+                 2 Saree2a
+
+             QOLRRORe
+
+其| &                                                                                 e  2           Hs                              ag    ™
+                                             ie                                                    at
+
+         ap  ns   28   as
+                    B a   asS
+              5       3            es
+          z           ws                                 me        ts             we         点     a   sf
+                   we     % a
+                                           ,      >   eS
+                BS              &     过      ys   a     x        ®
+
+
+                                                                                         °
+      xB
+                     4 «  x
+     西                             =         re      23   a         这          He  ae      Pe            2                             xb
+        站as,      eg         ean           ee                * i             i:
+      ee生 x       着&          e      gis
+                   ne      =e a ME=  ne
+
+
+                =               =
+                             5     eo
+                                                               v
+                            a 汉                                            46    此  二         a §Pal 中&
+         _                                             we                         =                  ae
+                        &   me     |                 &                              = 冰                                           ue 怪  "ELE       加    ei):       a 二  |          i  |           :     S
+                                                  或  re                        .    =                             AN           eae     eae):me                                                           Kwmt4                                                         ‘ai   TEE       )         aanh                                             mR       % z
+                                      XX                                                   #8 aEailmg3eRWe       机     =      “ &                     2
+                 ve  轰es                   sf a     = 2i    e    i    4             1 里a      au                         ~ AR         ue       eR                 ae”we                                al
+  7                    _—=**
+  {    *
+     &
+
+Ke    eee                                 ;   wie                      ;
+
+
+
+           2                   2
+
+®1                 Co  cn@                   08
+
+
+   EFF LK,         ny                          。    本RK,
+  Baw 并站    &     RK,     RX  mg 4
+     wmVCwe.，  岂 二，.          ing地         wy,  4)证   aHf4weOR
+
+   S    FEF N  RX       aA         RR OK   水  AK ORK
+m| *X  VNao   «&&  ER wtFE          cul;     £ 到     HR  «@g|  2 & BE      二         WeS&S8WK  | RX山KX K  a
+下|  =<  &  #   Wy 8       ax         we  tc  we.
+w| =  4. #  R &    =      1  WR  wh R
+  fwbr 2 KR¢ w w       WeS&S          WwBQ tbEF LLWw & &&
+   wesLe  KBR,we  a   BY]。|  RK8      xmn 3汉Ww  ay吗由RL
+ wsPwa +! 亚   an     EF  Fr   Ww
+
+      th wi  Ww  BS Wl He.   >  RP,
+   ©Ww  NV&  Wp<2  wm+ Lk]ww  EF] weS£& SB     EeWw &县 长RA&ah 路
+    N  L BR                          q   Cl     ®
+    a  up up a8   e138               “44
+       we  <n  <n        =   x =      县
+   oe  #8 @      并  |   gw 家     8
+    m 1 LR             My     ay  BK     =
+        mw wiwin                              。                   ,   aH     寅
+   Ya  a  w&      &     ze R          ae
+x   Bo.  .,      £  te           aez   %       mw  兴      2   长BK           gE
+Bk      ae  NY ON B                dub  wR     =a4   Aw  <i en申&  o躺           AKwy   gS.z 8          a8Ke
+     =   WF AE           <n      we  Oo           AN
+   ai k F           Ss    we 山          Ww
+         Bb ww oN           We     LK &          4a
+     w BOK  踏      i      ay  WK           ed
+
+      wiht & w           Ww      RX  4K       。      mS
+    oo, PL  次        we      w% £  类     Rm  Ww
+        RR mw  ww           ES     Rm H   WR  oR
+*             <na                    amgaK         bsNe     ze区
+ ay            BES                                            Palingys                  4Lg    me%
+4g             1. ag     eK | BK    Pai        a  mR       2  ps    & a8         ay ae
+      an        2  种       ok 将       i  站
+
+ aK&
+
+ xp                 wv                    ~
+ tt
+
+&    也         Sie =        号ie =     Sie =
+*/    =      nee1    a     yee1    7  ae}    让
+
+
+            2&        28       2&8时                   2                                  end          2
+&           Bo            B +        B wb                     3             8          3
+
+      He ou                ul                 Sw  和扶                ade
+      xa  慑                                       。          een          RE
+
+  ay         =          水oy           RX    &   ap        &         eg      §
+   多  如               we          RQ!   we
+     We mY               bs               We 重         we 和
+a             an                  ew       ，     Los
+4pme ||  oP® HR8  tb           aya       Lowa     AoWa引
+   mo.R&B  奖    Bh            we  oak   K下     we SKhb           wePP &几        we,LK     4.                            Ss,     we 上®Wp oo           wRRog册            3SREOORR   ae     eB oH  sk          ec  朴               +t 至   cete坦
+  i,  ww         He 臣        中”以   由本
+      wy OR  路    wa                ye}  ks     ww蚂
+        ay     Yo, ROR OR       ag  <n  举    F &
+    tp,  £B  RK  €&  YL                     ,   WR  Be                                                            |  HBL
+   qa  wR  A    县 H    =  BR Le|     MM ®            ©
+        mYPlehjak  | iodo.we a a  BK® & eo您, wBa wl.wl  ® &A
+     x £亚     zkS&S io&mFk&  4K#   wetep)xk   R  她*                                                           KR  S|] RRz   x  油     we  We Rom  ww    2  FP  © wl eX
+ eK   ake  Som  £  «A    4      BR &] 下K “Hy     mgBu燥   wLL EA.,   & LFB® av“2  we  HR     |   £  去    =                              2  £| F  RK       2  AR   SB w   xX      zk      .   &  mw] uw
+   oRLoe   B&B K AE wRmw  el) ww         ag   Pe KK  B®   Ls  £  @|  2 =       。              RX     te  <<  aR  aR OA    2 REL] RRR
+   oS     aR  mK i   te w   Mdiw|   &   FE  RK
+         myBA oRBS   xj<   <~@ iPr££ R  世  .| BRwweal)&   £€ A R|  KXB® BFR& R
+    §  we wy   FP     | KBRK |  RK BE
+
+ «|   =           a    a      A
+ wl     Tyap      mea       ER2            weBo
+ x,  FR         wes              2 并    eR wl  Lx      we                 i  允    ag
+ie      wy a            cane       Ba           3S x
+    A  每               fe ow       tw       ak果
+
+                                        48
+ KK                                     ES
+&每
+ Y
+
+ ap                    o                          rt人          x te                   1                一
+
+#|    &  Se | &         Ke    eee
+党    中  Se    中         de    wie
+#|      <              Co       S                                     Co
+     3&8    S&  | SS          28
+
+             Oo             eo       N                                     oS
+
+    we  RS         XS                   Bx  aH              ir
+ 4         ES           举  路             Bg
+      ay  <a         WN          Bou                              ,
+  ak         eS       县&      x
+     eS  Ry     A       S&                 ww,        ww
+      we OR         Ww                   We  Th ax                  ,
+      32  鉴          ae                   ay GRR  be            arg
+      fz  +o     4                    ex OK         EN
+a|    = 2   eo                 。   ww) 如    &
+e| 2%   me    的   |   最        -  起        SI
+由]    4 ®   Be     |   a om    z
+      ae oA,         we  iy     4   计  # &    时
+  BW         we  县        Ra   R R&R        *K
+ 2              A.   =            Ba 4  ay        ee
+ ol      my  ke XX] Rw    * | L  a x .     AY  okRk  RS坚     Wwte,A          nesRN      wwBAe, 路    w &      Ht +   Be     tr       由      Ht  RX a   a招      zw                           th挟         WwW  ££«  WW&   yeeKe,        ig2     ey& oe= 2扑   rywok
+                          。        mm 要      eR 立& 三
+           Ar       Rm ®                       °                  ,  下       om  RM  OR
+      二     将  三          ae     4g 3 a             é
+     4               .  吕          BK   2  邓        me      .
+          aeik       Kkzm旺      。      aRge     tkz 2Ww a岂闭          ae         3屿*%          m 池异   4  mR       az  &€ &到          ARS    =  Ss BK      Ww 4  Zn
+ek    w  wig      ae      we   ORK    K   ER  路aH         ayA    a4  aeOw2k      NS&     az4. 3sAK       weSB KK£  慑
+              ‘aia8   ake]       ow | Be  KEa          We       WP<rmwa  闭   过4.     me1  有路§       =eK 4RS &好
+
+      a    x   HP   SS        BSN      Am  ak    4 £  系
+      到        \s  如  节        nes 让                    ,|    Ww        .
+           PRWw    2nh  mxi ®名   Ww     Rw LR!) BR*K          EN    R 2          RR   wRRK)Se tmBi]  RRKR  wefw i ®BS.
+
+
+   mR    me    1 &            z加                                  时:
+ix | weBl BK4g            th2og  ee|«s     K32    EK长BK  ae
+aeye} | ASamw   Re  Wo             Aor yt           A. aS fy      PY eeoe    ®=aw  RwQR  we  waKw  2ka & ay
+
+ aK&
+
+
+nip        Sm         <        w                 “oo                 CC
+Ling        mm               re                 Cen        一                 re
+
+的|  K4       aK       ie|Re®迭           aaiW           am || 和2     她      地     woke”         =z     =   =
+
+
+
+                                                 Co
+中              +5
+a              ai
+次                       %
+
+  Bu    a ok    4       期
+     ae 慑                    ax  a                  。
+    *  al    2 £     =       H 4     和
+  ie       zs  啤    +e       we a     a
+   a      van   聊城     i &          <i
+   & ®      oe      =             ae  ow         aK            2
+   &  思   ee                      ,    aR        xe   a
+w| we  Mb    a =     <  主   县H     区      aeg |  #8RHRK  KR]。| oeeH&        mm“oRay    we,im     =把   &ie
+=||  BR8 2  *K]hel  geow x         qma  <H4g        fkBeak         xfi       1gx
+     te   ~~ BI  YF  &          |  Bs    Tr,     &   &
+   2 ek) 8   Foe+| # ® a     |   路       BPS   ere Ki 4M   Le     1      iL
+ wa册   wl & >  ww) ww         ay   05          wy      wy    划家| 日生| AB    aoa         ce      oe
+      tbkb|yy  SX,   WWmg]He] thw& gfak]Ak.  wk!|    EFWwE中好，        vekrip 2宣            vp)ipre      8)下tp
+    BS,                        ,          aK    * _   Hl
+   wg       ag         <       et 如&
+       YbaHBk   Sd  wy Eek。                    aK  BK   Me, Fw& 沿                   ©
+    K. &      tz 山     £_el| Be"2  疏         坚      Zz &    eS.)      2  wa   Kk wl 村
+   ey    @  8     i. ak             -  ak S  Bl] 司              。
+    R      x  me      we  <q | fom. wl  和和      tk
+®  qe    @  滨    aoe)     kK eRRK] 张      ae&   Hou    i #               -  ww]  BR   Be  BR BK]  tt   和
+ wk)   m   wy    wih x| ©  & EK;  水      aH
+   OK                 & «oeaH   £2    a_ &                 Kt]    2  g Bel   e | &   Lg    a 区  “4|) #Bw> PR)BH!   SFFE       sy=
+   aR        wm OS      wo og |  Ne  gt one]   聊      We
+    ae!   fa    wow]  Bt Ral 巍      bs
+   we      &  2       a             a 2   三   4
+        teKM元   oR    we@e|  ee   ~e  B Bl w   a    说  a   a  ex|  2  x   @  WT)  2]   &
+        Rm  WwXX   MERo   也eB)mot | wR.wl]R  a  RK        ENBP   2EA
+*   A      并     i            te 氏          Es      Wy x|  3sw           cc&           te«=|   wHkSk    |ekleSeB) 8
+ gw)  Rx      2  加   Lk  Eo   fh  Ph’
+Xe     Rr +      =  Rm       wy  se   Sa   4       wy ik  | az ae
+     a  路    mK   ay   WWE  Wak| Ae
+
+&                                                                            <aa
+
+ap        Co                aN       一                 ci        N       on
+
+4X    a      |           ax           pl42     aS              a a          ix      +         XK    =    =     好                      isu)          ae
+
+nip                             8
+tt                          2&8
+                   oR
+                                                             Oo
+
+    县      和          a8          as     如
+      Ea             ie     4     x                         ,
+   4                 1K)                 ap}            pag          BR
+
+
+    =                                ;          4W     @           ax
+西| &          RX                          :     A     &
+yp | 中          ay      本   Wa      We
+iE  a      &          RX       we  BS   4
+9  法          He              pag        we 燥   |
+      we           fa           3E     A OR      Be
+    4            8)     x     & 如      RK
+      wy               wea          ca     加   YW      Ls
+       4a      A          二、       Roo,  4.
+       SSah          Bi          WW         Rm &   wBB      te       9      Fe     a     ® &   Pea      gk  38      th          Hy     ro,  hr       ye}   alas聚         cid|          beIE        wyre a间      rRwoiW
+        At          x  aH         Bk           BK
+    =   a         Ke          wR
+
+
+        <n      类       2           4H          ok
+       tt             。    4  Lo     =          aa
+  Eb           ats   w  亚          Be     R
+  ow   R       aw        aoe。|  4     县
+&         dy    &       fe  Kw  as     ax  a
+xz     42xX    aay      aReK  wf4K okiia   aA                    Es:  邯 ml                                   BeHS 4A)  Be      4g   =   Me 刘      wy         Re  AR    ome a      Ed   x   Kk £     oe     aKa
+  eB,  BK       ae  we  ag     ae   最虚                             hid   人    wp    OA   mR
+                   ,  at      wy  wee   «      。   = &
+    ，®       AL      Rm  ye A      wa 4     qLo*«
+    ®  BK      aw   a    悔      -   ual     aw  aK
+
+  wR       Ww      4‘  BH ORK   ®  4p   让”起
+       mR  aK      aR      mR  x 8      Rm         Rm   ek
+¥ B®       aXe 出       ag dk       We 路ul        zs   | <0 BK   &        ae  al  La        BE
+wy  K uy   ea  里    x E   eR ER       FR so
+ atx |.|BRyjp WKya | BE    a  we 异   oeml ee  we)|LK|we Kaz]  OLae BK       ky 二BK    Aad Ae ARH) AKHK |BRRR|Rwkewa | wxAEB
+ KK                                               F=4a
+&                                            BKa
+
+ ap    <          LU             oO               C-            Ce
+th       CN           cN             CN              CN            CN
