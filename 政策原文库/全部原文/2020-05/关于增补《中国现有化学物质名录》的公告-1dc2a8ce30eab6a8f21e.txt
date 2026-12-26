@@ -1,0 +1,1007 @@
+关于增补《中国现有化学物质名录》的公告
+
+生态环境部公告2020年第27号
+
+根据《新化学物质环境管理办法》（环境保护部令第7号）相关要求，按照《关于增补完善〈中国现有化学物质名录〉工作的通知》（环办固体函〔2019〕575号）规定的增补程序，我部组织对相关化学物质生产、进口、使用企业、相关行业协会及其他单位提交的申请材料进行了审核和公示。现将符合要求的第1批156种化学物质增补列入《中国现有化学物质名录》。
+
+特此公告。
+
+附件：列入《中国现有化学物质名录》的156种符合增补要求的化学物质
+
+生态环境部
+
+2020年5月1日
+
+附件
+
+
+   列入《中国现有化学物质名录》的156 种符合增补要求的化学物质
+
+
+
+
+                                                                                                        CAS 号或
+ 序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                    流水号
+
+    1  氧化镥                  Lutetium oxide                                                         12032-20-1       Lu2O3
+
+    2  氯化钇                  Yttrium chloride                                                       10361-92-9       YCl3
+
+                                                                                 1,4-Dithiane-2,5-
+                                                                                 diol;
+                                2,5-Dihydroxy-1,4-       1,4-二噻烷-2,5-二醇;
+    3   2,5-二羟基-1,4-二噻烷                                                    Mercaptoacetaldehyd   40018-26-6      C4H8O2S2
+                                dithiane            2,5-二羟基噻二烷
+                                                                                 e dimer;
+                                                                                 p-Dithiane-2,5-diol
+
+
+                                2-Chloro-1,1,1-                                  Chlorotrifluoroetha
+    4   2-氯-1,1,1-三氟乙烷                                HCFC-133a                                     75-88-7       C2H2ClF3
+                                trifluoroethane                                  ne
+
+
+                                                                                 Sodium
+    5  苯乙酸钠                Sodium phenylacetate    2-苯基乙酸钠                                 114-70-5       C8H7NaO2
+                                                                                 benzeneacetate
+
+
+
+    6  苯乙酸钾                Potassium phenylacetate  苯醋酸钾              Benzeneaceticacid     13005-36-2      C8H7KO2
+
+
+                      —  3 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                                                                               Bromoxynil
+                                                                               octanoate EC; 2,6-
+    3,5-二溴-4-辛酰氧基苄  3,5-Dibromo-4-        辛酰溴苯腈;3,5-二溴-
+ 7                                                                             Dibromo-4-            1689-99-2     C15H17Br2NO2
+   腈                      octanoyloxybenzonitrile  4-辛酰氧苯甲腈
+                                                                               cyanophenyl
+                                                                               octanoate
+
+                                                                               4-Methylpyridin-2-
+ 8  2-氨基-4-甲基吡啶       2-Amino-4-methylpyridine  4-甲基吡啶-2-胺       amine ；2-Amino-4-    695-34-1         C6H8N2
+                                                                               picoline
+
+ 9  吡啶溴化氢盐            Pyridine hydrobromide                                                  18820-82-1   C5H5N·HBr
+
+                                                                               Piperidine,    3,5-
+ 10  3,5-二甲基哌啶          3,5-Dimethylpiperidine                                                 35794-11-7       C7H15N
+                                                                               dimethyl
+                                                                               1,1-Dimethoxy
+                              Pyruvic          aldehyde 1,1-二甲氧基丙酮;甲  acetone     ；
+ 11  丙酮醛缩二甲醇                                                                                 6342-56-9        C5H10O3
+                              dimethyl acetal      基乙二醛二甲缩醛      Methylglyoxal
+                                                                               dimethylacetal
+                                                                               Pullulan   6-alpha-
+                                普鲁兰多糖6-α -葡聚
+ 12  普鲁兰酶                Pullulanase                                      glucanohydrolase ；   9075-68-7
+                            糖水解酶；支链淀粉酶
+                                                                               Promozyme
+                                                                               4-Phytase ；   6-
+ 13  植酸酶                  Phytase            4-植酸酶；6-植酸酶    Phytase ；Bio-Feed   9001-89-2
+                                                                               Phytase
+
+                              1,4,5,8-Naphthalene
+ 14  1,4,5,8-萘四甲酸                                                                                128-92-7         C14H8O8
+                              tetraformic acid
+
+                              1,4,5,8-Tetrahydroxy
+    1,4,5,8-四羟基蒽醌隐
+ 15                           anthraquinone                                                           81-59-4         C14H10O6
+   色体
+                              leucocompound
+
+                     —  4 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+
+                              5-Chloro-2-                                      4-Chlor-2-
+ 16  5-氯-2-苯氧基苯胺                      4-氯-2-氨基二苯醚                             93-67-4       C12H10ClNO
+                              phenoxyaniline                                   aminodiphenylether
+
+                          β -Alanine,   N-[4-[(3,5-
+      N-[4-[(3,5- 二硝基-2-
+                              dinitro-2-
+    噻吩基)偶氮]苯基]-N-
+ 17                           thienyl)azo]phenyl]-N-   分散蓝HXF             Disperse Blue HXF        9558         C18H19N5O8S
+      (3- 甲氧基-3- 氧代丙
+                              (3-methoxy-3-oxopropyl)-
+    基)-氨基丙酸甲酯
+                              , methyl ester
+                              4-Bromo-1,8-naphthalic
+ 18  4-溴-1,8-萘二甲酸酐                                                                            21563-29-1     C12H5BrO3
+                              anhydride
+
+ 19  C.I.分散蓝148          Disperse Blue 148      分散蓝3RT                                  61968-29-4     C19H19N5O4S
+
+                              Ferrate(4-),                                     Tetrasodium
+     十水合(OC-6-11)-六(氰  hexakis(cyano-κ C)-,   亚铁氰化钠十水合物;  hexacyanoferrate                    C6FeN6·
+ 20                                                                                                  14434-22-1
+     合-κ C)亚铁酸(4-)四钠   sodium,           hydrate 黄血盐钠              decahydrate; Sodium               4Na·10H2O
+                              (1:4:10), (OC-6-11)-                             ferrocyanide
+
+    1,4,7,10-四氮杂环十二  1,4,7,10-
+ 21                           轮环藤宁              Cyclen                 294-90-6         C8H20N4
+   烷                      Tetraazacyclododecane
+                             N,N'-
+    N,N'-二苄基乙二胺二乙                 N,N'-二苄基乙二胺二                                             C16H20N2·
+ 22                           Dibenzylethylenediamine                                                 122-75-8
+   酸盐                       醋酸                                                                2(C2H4O2)
+                              diacetate
+                              4-Hydroxy-2-           2-(4-羟基-2-氧代-1-
+    4-羟基-2-氧代吡咯烷-
+ 23                           oxopyrrolidine-N-     吡咯烷基)乙酰胺；奥  Oxiracetam            62613-82-5      C6H10N2O3
+    N-乙酰胺
+                              acetamide         拉西坦
+                                                                               2,2'-
+                              Cystamine                                        Diaminodiethyldisul
+ 24  胱胺二盐酸盐                                                                                    56-17-7      C4H14Cl2N2S2
+                              dihydrochloride                                  fide
+                                                                               dihydrochloride
+
+                     —  5 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                              Aromatic    hydrocarbons,
+          C10-13 芳香烃与支链壬烯   C10-13,  reaction  products                                              1258274-08-
+ 25
+   反应产物的磺酸钠盐      with   branched   nonene,                                                  6
+                              sulfonated, sodium salts
+                              Phosphonic          acid,
+ 26  亚磷酸二氢钾                                                                                   13977-65-6      KH2PO3
+                              potassium salt (1:1)
+                              Potassium              3-
+   3-乙黄原酸基丙烷磺酸
+ 27                           [(ethoxythioxomethyl)thi                                               93841-14-6     C6H11KO4S3
+   钾
+                              o]propane sulphonate
+
+                                                                               Poly(oxy-1,2-
+                              Oligomerisation  products                        ethanediyl),                               C4H6O2(C2
+    2-丁炔-1,4-二醇与环氧
+ 28                           of     but-2-yne-1,4-diol                     α ,α '-2-butyne-                           H4O)n
+   乙烷的低聚产物                                                                                 32167-31-0
+                              and ethylene oxide                              1,4-diylbis[ω -                     1<n<4.5
+                                                                               hydroxy
+
+                              2-Butyne-1,4-diol,
+    2-丁炔-1,4-二醇与环氧
+ 29                           polymer              with                                              61596-96-1
+   丙烷的聚合物
+                              methyloxirane
+    2-丙炔-1-醇与环氧乙烷  2-Propyn-1-ol,    polymer
+ 30                                                                                                  25749-64-8
+   的聚合物                with ethylene oxide
+   N,N-二乙基丙炔胺硫酸  2-Propyn-1-amine,    N,N-                                                                C7H13N·
+ 31                                                                                                  84779-61-3
+   盐                      diethyl-, sulfate (1:?)                                                                           xH2O4S
+
+ 32  过氧辛酸                Peroxyoctanoic acid                              Peroctanoic acid      33734-57-5       C8H16O3
+
+                              Propanoic   acid,   3,3'-
+    3,3'-硫代双丙酸二C16
+ 33                           thiobis-,  di-C16-branched                                                 9559          C38H74O4S
+   支链烷基酯
+                              alkyl ester
+
+                     —  6 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+
+                              Cuprate(5-),    [2-[[[[3-
+      [2-[[[[3-[[4- 氯  -6-
+                              [[4-chloro-6-[(3,6,8-
+      [(3,6,8- 三磺基-1- 萘
+                              trisulfo-1-
+    基)氨基]-1,3,5-三嗪-
+                              naphthalenyl)amino]-
+      2- 基] 氨基]-2-( 羟基-
+                              1,3,5-triazin-2-                                                                                     C33H17ClCuN9
+ 34   κ O)-5- 磺苯基] 偶氮-                                                                        259748-83-9
+                              yl]amino]-2-(hydroxy-                                                                   O18S5·5Na
+      κ N2] 苯甲基] 偶氮-
+                              κ O)-5-sulfophenyl]azo-
+      κ N1]-4- 磺基苯甲酸根
+                              κ N2]phenylmethyl]azo-
+      (7-)-κ O]合铜酸(5-)五
+                              κ N1]-4-sulfobenzoato(7-
+   钠盐
+                              )-κ O]-, pentasodium
+
+
+                              2H-Naphth[2,3-
+                              f]isoindole-2-
+     4,11-二氨基-1,3,5,10-
+                              propanaminium,      4,11-
+     四氢-N,N,N- 三甲基-
+                              diamino-1,3,5,10-                                                                                 C22H23N4O4·
+ 35   1,3,5,10- 四氧-2H- 萘                                                                         65059-99-6
+                              tetrahydro-N,N,N-                                                                                  CH3O4S
+    [2,3-f]异吲哚-2-丙铵
+                              trimethyl-1,3,5,10-
+    甲基硫酸盐(1:1)
+                              tetraoxo-,         methyl
+                              sulfate (1:1)
+
+
+                                                                               Ammonium  beryllium
+ 36  氟铍酸铵                Ammonium fluoroberyllate 氟化铍铵                                    14874-86-3     BeF4H8N2
+                                                                               fluoride
+
+
+
+ 37  氢氧化铍                Beryllium  hydroxide                             Berylliumhydrate      13327-32-7     Be(OH)2
+
+
+                     —  7 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+
+                                                                               2-Pyridinethiol  1-
+                                                                               oxide; N-Hydroxy-2-
+                                                                               thiopyridone;    2-
+                                                                               Mercaptopyridine N-
+                                  2-巯基吡啶氧化物；2-  oxide;           1-
+                              2-Mercaptopyridine     N- 硫代-1-氧化吡啶；吡  Hydroxypyridine-2-
+ 38  2-巯基吡啶-N-氧化物                                                                            1121-31-9      C5H5NOS
+                              oxide           啶硫酮；2-巯基吡啶  thione;          2-
+                                   N-氧化物              Pyridinethiol    N-
+                                                                               oxide;  Pyridine-2-
+                                                                               thiol-1-oxide;
+                                                                               Pyridine-2-thiol 1-
+                                                                               oxide
+
+
+                                                                               Tetrafluoroethanesu
+                                       四氟磺内酯;3,3,4,4-  ltone;3,3,4,4-
+                              Tetrafluoroethane    β -
+ 39  四氟乙烷-β -磺内酯                   四氟-1,2-氧硫杂环丁  Tetrafluoro-1,2-       697-18-7        C2F4O3S
+                              sultone
+                                   烷2,2-二氧化物        oxathietane-2,2-
+                                                                               dioxide
+
+
+                              O,O-Diethyl-O-(2-chloro-                         O,O-Diethyl-O-(2-
+     O,O-二乙基-O-(2-氯-4-  4-                 硫代磷酸[O-(2-氯-4-  chloro-4-                                C10H13BrClO3
+ 40                                                                                                  60731-55-7
+   溴苯基)硫代磷酸酯       bromophenyl)thiophosphat  溴苯基)O,O-二乙基]酯  bromopheny)thiophos                    PS
+                              e                                                phate
+
+
+                              2-(3-
+    2-(3-苯甲酰基苯基)-丙
+ 41                           Benzoylphenyl)propionitr                                               42872-30-0      C16H13NO
+   腈
+                              ile
+
+                     —  8 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+
+                                                                               1-[4-(2-Hydroxy-3-
+                             (±)-(2-(4-(3-Ethoxy-2-                          ethoxypropoxy)pheny
+     (±)-[2-[4-(3-乙氧基-
+                              hydroxypropoxy)phenylcar                         lcarbamoyl]ethyldim
+   2-羟基丙氧基)苯基氨基
+ 42                           bamoyl)ethyl)dimethylsul 甲磺司特              ethylsulfonium   4-   94055-76-2     C23H33NO7S2
+   甲酰基]乙基]二甲基锍
+                              fonium                p-                        methylbenzenesulfon
+   对甲苯磺酸盐
+                              toluenesulfonate                                 ate;
+                                                                               SuplatastTosilate
+
+
+ 43  乳酸锌                  Zinc lactate                                                           16039-53-5     C6H10O6Zn
+
+
+                                                                             di-n-
+     2,2-二辛基-1,3,2-氧杂  2,2-Dioctyl-1,3,2-
+ 44                           二辛基锡巯基醋酸盐    Octyltinmercaptoace   15535-79-2    C18H36O2SSn
+    硫杂锡杂环-5-酮         oxathiastannolan-5-one
+                                                                               tate; DOTTG
+
+                              1-Octadecanaminium,  N,N-                        Octadecylaminodimet
+     N,N-二甲基-N-[3-(三羟
+                              dimethyl-N-[3-                                   hyl trihydroxysilyl
+ 45  基硅)丙基]-1-十八烷基                                                                        199111-50-7    C23H52ClNO3Si
+                              (trihydroxysilyl)propyl]                         propyl     ammonium
+   铵盐酸盐
+                              -, chloride                                      chloride
+                                                                               Methyl           4-
+                              对醛基苯甲酸甲酯; 4-
+                                                                               formylbenzoate;  4-
+ 46  对甲酰基苯甲酸甲酯      Methyl p-formylbenzoate  甲酸-苯甲酸甲酯; 4-                        1571-08-0        C9H8O3
+                                                                               Formyl-2-
+                            甲酰基苯甲酸甲酯
+                                                                               methylbenzoate
+
+ 47  2-溴-4-氟甲苯           2-Bromo-4-fluorotoluene                                                1422-53-3      C7H6BrF
+
+                                                                               1-
+                              1-Fluoro-4-
+ 48  对氟三氟甲苯                       4-氟三氟甲苯          (Trifluoromethyl)-     402-44-8         C7H4F4
+                              (trifluoromethyl)benzene
+                                                                               4-fluorobenzene
+
+                     —  9 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+
+
+                                                                               2-Bromo-5-fluoro-1-
+                                       5-氟-2-溴甲苯；1-溴-  methylbenzene ；1-
+ 49  2-溴-5-氟甲苯           2-Bromo-5-fluorotoluene                                                 452-63-1       C7H6BrF
+                                         4-氟-2-甲苯           Bromo-2-methyl-4-
+                                                                               fluorobenzene
+
+
+
+ 50  二C12-15醇富马酸酯         Di-C12-15alkyl fumarate                            MARRIX SF            142104-11-8     C28-34H52-64O4
+
+
+ 51  柠檬酸三辛酯            Trioctyl citrate                                 Bernel ester TCC      16502-99-1       C30H56O7
+
+   甘油三乙酰基蓖麻醇酸  Glyceryl        triacetyl
+ 52                                                                            Dermol GTR             101-34-8        C63H110O12
+   酯                      ricinoleate
+                              Pyridinium,  1-[(4-amino- 安普罗林;
+     1-[(4-氨基-2-丙基-5-                                                                                                        C14H19N4·Cl；
+                              2-propyl-5-           氯化1-[(4-氨基-2-丙
+ 53  嘧啶基)甲基]-2-甲基吡                                                   Amprolium              121-25-5    或
+                              pyrimidinyl)methyl]-2-   基-5-嘧啶基)甲基]-2-
+    啶鎓氯化物(1:1)                                                                                                                           C14H19ClN4
+                              methyl-, chloride (1:1)   甲基吡啶鎓盐(1:1)
+                              Benzenesulfonamide,    4-
+    4-氨基-N-(2,6-二甲氧
+ 54                           amino-N-(2,6-dimethoxy-                                                 122-11-2      C12H14N4O4S
+    基-4-嘧啶基)苯磺酰胺
+                              4-pyrimidinyl)-
+                              Benzenesulfonamide,    N-
+    N-[[(六氢环戊并[c]吡  [[(hexahydrocyclopenta[c]
+ 55   咯-2(1H)- 基) 氨基] 羰  pyrrol-2(1H)-       格列齐特              Gliclazide            21187-98-4     C15H21N3O3S
+    基]-4-甲基苯磺酰胺      yl)amino]carbonyl]-4-
+                              methyl-
+    3-苯甲酰基-α -甲基苯  3-Benzoyl-α -methyl- ，
+ 56                                                                                                  22071-15-4       C16H14O3
+   乙酸                    benzeneacetic acid
+
+                     —  10 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+    N,N-二甲基-N,N-二苯基  N,N-Dimethyl-N,N-
+ 57                                                                                                   611-92-7       C15H16N2O
+   脲                      Diphenylurea
+
+                              5-[Acetyl(2,3-
+     N,N '-双(2,3-二羟基丙
+                              dihydroxypropyl)amino]-
+      基)-5-[N-(2,3- 二羟基                                             Iohexol；
+ 58                      N,N '-bis(2,3-      碘海醇                                      66108-95-0     C19H26I3N3O9
+    丙基)乙酰胺基]-2,4,6-                                                   Iodohexol
+                              dihydroxypropyl)-2,4,6-
+   三碘代异酞酰胺
+                              triiodoisophthalamide
+
+                          β -Alanine,      N-[4-[2-
+                              (2,6-dichloro-4-
+    4-(2,6-二氯-4-硝基苯
+                              nitrophenyl)diazenyl]-3-                                               1042671-95-
+ 59  基)偶氮基-3-羟基-N,N-                                                                                                                    C20H20Cl2N4O7
+                              hydroxyphenyl]-N-(3-                                                       3
+   二甲氧碳酰乙基苯胺
+                              methoxy-3-oxopropyl)-,
+                              methyl ester
+
+                              L-Alanine,          N-[5-
+    4-(2,4-二硝基-6-溴苯  (acetylamino)-4-[(2-
+    基)偶氮基-2-甲氧基-5-  bromo-4,6-
+ 60                                                                                                 137757-00-7    C20H21BrN6O8
+   乙酰氨基-N-乙氧碳酰异  dinitrophenyl)azo]-2-
+   丙基苯胺                methoxyphenyl]-,    ethyl
+                              ester (9CI)
+
+                              3H-Pyrazol-3-one,    2,4-
+    4-(4-硝基苯基)偶氮基-  dihydro-5-methyl-4-[2-
+ 61  3-甲基-1-苯基-5-吡唑  (4-                                                                    4702-91-4       C16H13N5O3
+   酮                      nitrophenyl)diazenyl]-2-
+                              phenyl-
+
+                     —  11 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+
+                              3-Pyridinecarbonitrile,
+                              1,2-dihydro-6-hydroxy-4-
+    5-(4-甲基苯基)偶氮基-
+                              methyl-1-[3-(1-
+    4-甲基-3-氰基-6-羟基-
+ 62                           methylethoxy)propyl]-5-                                                    2329515-61-7     C20H24N4O3
+    N-异丙基氧丙基-吡啶-2
+                              [2-(4-
+   酮
+                              methylphenyl)diazenyl]-
+                              2-oxo-
+
+
+                              Ethanol,   2-[butyl[4-[2-
+    4-(2,6-二溴-4-硝基苯  (2,6-dibromo-4-
+ 63  基)偶氮基-3-甲基-N-丁  nitrophenyl)diazenyl]-3-                                               73733-27-4    C21H24Br2N4O4
+    基-N-乙酰氧乙基苯胺     methylphenyl]amino]-,  1-
+                              acetate
+
+                              Acetamide,          N-[5-
+    4-(6-氰基-2,4-二硝基
+                              [bis(phenylmethyl)amino]
+    苯基)偶氮基-2-甲氧基-
+ 64                           -2-[2-(2-cyano-4,6-                                                    52583-51-4      C30H25N7O6
+    5-乙酰氨基-N,N-二苄基
+                              dinitrophenyl)diazenyl]-
+   苯胺
+                              4-methoxyphenyl]-
+
+                              Benzoic  acid,  4-[2-[8-
+      4-[2-[8-[[4- 氯-6-[[4-  [[4-chloro-6-[[4-[[2-
+    [[2-(磺氧基)乙基]磺酰  (sulfooxy)ethyl]sulfonyl
+    基]苯基]氨基]-1,3,5-  ]phenyl]amino]-1,3,5-                            C.I.  Reactive  Red                     C28H18ClN7Na4
+ 65                                                      C.I. 活性红108                             228574-07-0
+    三嗪-2-基]氨基]-1-羟  triazin-2-yl]amino]-1-                           108                                                 O15S4
+    基-3,6-二磺基-2-萘基]  hydroxy-3,6-disulfo-2-
+   偶氮基]苯甲酸钠         naphthalenyl]diazenyl]-,
+                              sodium salt(1:4);
+
+                     —  12 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                              Cuprate(5-),  [3-[[8-[[4-
+                              chloro-6-[(3-
+     铜络合物，[3-[[8-[[4-  sulfophenyl)amino]-
+    氯-6-[(3-磺基苯基)氨  1,3,5-triazin-2-
+     基]-1,3,5-三嗪-2-基]  yl]amino]-1-hydroxy-3,6-                                                                           C29H13ClCuN7
+ 66                                                                                                 749144-68-1
+    氨基]-1-羟基-3,6-二磺  disulfo-2-                                                                                                           O17S5
+    基-2-萘基]偶氮]-4-羟  naphthalenyl]azo]-4-
+    基-1,5-萘二磺酸         hydroxy-1,5-
+                              naphthalenedisulfonato(7
+                              -)]- (9CI)
+                              2,7-
+                              Naphthalenedisulfonic
+     4-氨基-6-[2-[5-[[4-氯  acid,    4-amino-6-[2-[5-
+    -6-[(2-羟乙基)氨基]-  [[4-chloro-6-[(2-
+      1,3,5- 三嗪-2- 基] 氨  hydroxyethyl)amino]-
+                                                                                                                                                                 C27H23ClN10O17
+ 67  基]-2-磺苯基]偶氮基]-  1,3,5-triazin-2-                                                        2128746-19-8
+                                                                                                                                                           S5
+     3-[2-(2,5-二磺苯基)偶  yl]amino]-2-
+    氮]-5-羟基-2,7-萘二磺  sulfophenyl]diazenyl]-3-
+   酸                      [2-(2,5-
+                              disulfophenyl)diazenyl]-
+                              5-hydroxy-
+
+                              2,7-
+                              Naphthalenedisulfonic
+      4- 氨基-3,6- 双[2-[4-
+                              acid,  4-amino-3,6-bis[2-
+ 68  (乙烯砜基)苯基]偶氮]-                                                                        156805-54-8    C26H21N5O11S4
+                              [4-
+    5-羟基-2,7-萘二磺酸
+                              (ethenylsulfonyl)phenyl]
+                              diazenyl]-5-hydroxy-
+
+                     —  13 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+
+                              3-
+                              Pyridinemethanesulfonic
+      5-[2-[5-[[4- 氯-6-[(2-
+                              acid,        5-[2-[5-[[4-
+    羟乙基)氨基]-1,3,5-三
+                              chloro-6-[(2-
+    嗪-2-基]氨基]-2-磺酸
+                              hydroxyethyl)amino]-                                                                                    C20H23ClN8O9
+ 69  苯基] 偶氮]-1- 乙基-                                                                           2259728-23-7
+                              1,3,5-triazin-2-                                                                                              S2
+    1,2-二氢-6-羟基-4-甲
+                              yl]amino]-2-
+    基-2-氧代-3-吡啶甲磺
+                              sulfophenyl]diazenyl]-1-
+   酸
+                              ethyl-1,2-dihydro-6-
+                              hydroxy-4-methyl-2-oxo-
+
+
+                              2-Anthracenesulfonic
+      4,4'-[ 亚 甲 基 双  acid,               4,4'-
+     [(2,4,6-三甲基-3,1-亚  [methylenebis[(2,4,6-
+ 70  苯基)亚氨基]]双[1-氨  trimethyl-3,1-                                                          1184179-46-1   C47H40N4O10S2
+     基-9,10- 二氢-9,10- 二  phenylene)imino]]bis[1-
+    氧代-2-蒽磺酸           amino-9,10-dihydro-9,10-
+                              dioxo-
+
+                              1,2-Cyclopentane
+ 71  1,2-环戊二甲酰亚胺                                                                             5763-44-0       C7H9NO2
+                              dicarboximide
+
+ 72   β -叶绿素             β -Chlorophyll                                                          519-62-0      C55H70MgN4O6
+
+                                                                               Expandable
+                              Sulphuric acid, compound
+ 73  硫酸化石墨                    可膨胀石墨            graphite ；Graphite   12777-87-6      CxH2O4S
+                              with graphite
+                                                                               sulphate
+                              Chloric  acid,  magnesium
+ 74  氯酸镁                                                                                         10326-21-3    Mg(ClO3)2
+                              salt (2:1)
+                     —  14 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                              Phenol,          4,4'-(1-
+                              methylethylidene)bis-,
+    4,4'-(1-甲基亚乙基)二
+                              polymer    with    N1,N2-
+    苯酚与N,N-二(2-氨乙
+                              bis(2-aminoethyl)-1,2-
+    基)-1,2-乙二胺、2-(氯
+                              ethanediamine,         2-
+   甲基)环氧乙烷和α -氢-
+ 75                           (chloromethyl)oxirane                                                 362679-94-5
+    ω -羟基聚(氧基-1,2-乙
+                              and        α -hydro-ω -
+   二基)的聚合物与邻甲苯
+                              hydroxypoly(oxy-1,2-
+   基缩水甘油醚的反应产
+                              ethanediyl),     reaction
+   物
+                              products  with  glycidyl
+                              o-tolyl ether
+
+                              Urea, N,N ''-
+     N,N ''-(亚甲基二-4,1-
+ 76                           (methylenedi-4,1-                                                      77703-56-1      C23H32N4O2
+    亚苯基)二[N '-丁基]脲
+                             phenylene)bis[N '-butyl-
+
+                              Phenol,          4,4'-(1-
+    4,4'-(1-甲基亚乙基)二
+                              methylethylidene)bis-,
+   苯酚与2-(氯甲基)环氧
+                              polymer      with      2-                                                                     (C15H16O2·
+   乙烷、3-(三甲氧基甲硅
+                              (chloromethyl)oxirane,                                                                    C9H20O5Si·
+ 77  烷基)-1-丙胺和2-[[3-                                                                           1641563-25-8
+                              3-(trimethoxysilyl)-1-                                                                              C6H17NO3Si
+   (三甲氧基甲硅烷基)丙
+                              propanamine  and   2-[[3-                                                              ·C3H5ClO)x
+   氧基]甲基]环氧乙烷的
+                               (trimethoxysilyl)propoxy]
+   聚合物
+                              methyl]oxirane
+
+                                  3-甲基氰基吡啶；3-甲
+                              3-Methylpyridine-2-
+ 78  2-氰基-3-甲基吡啶                    基-2-氰基吡啶；2-氰                        20970-75-6       C7H6N2
+                              carbonitrile
+                                   基-3-甲基吡啶
+
+ 79  锥冰晶石                Chiolite          天然锥冰晶石；亚冰晶石                        1302-84-7     Na5(Al3F14)
+
+                     —  15 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                              Tetraammineplatinum  (II)                        Tetraammineplatinou                  Pt(NH3)4(C
+ 80  醋酸四氨合铂(II)                 醋酸四氨合亚铂                              127733-97-5
+                              diacetate                                        sacetate                                 H3COO)2
+
+ 81  硝酸铂(IV)              Platinum(IV) nitrate                                                  250584-28-2    Pt(NO3)4
+
+                              Tetraammineplatinum                                 Tetraammineplatin(II)
+ 82  氯化四氨铂(II)                  氯化四氨亚铂                                13933-32-9   Pt(NH3)4C12
+                              dichloride                                       chloride
+
+ 83  三碘化铑                Rhodium(3+) triiodide   碘化铑                Rhodium(III) iodide   15492-38-3       RhI3
+
+ 84  铱                      Iridium                                                                7439-88-5       Ir
+
+                              Hexafluoropropylene
+ 85  六氟环氧丙烷                                                                                    428-59-1        C3F6O
+                              oxide
+                              2-Amino-6-methyl-4-
+    2-氨基-6-甲基-4-丙基-
+                              propyl-
+ 86   [1,2,4]三唑并[1,5-α ]              三氮唑嘧啶酮                                27277-00-5      C9H13N5O
+                              [1,2,4]triazolo[1,5-
+    嘧啶-5-酮
+                          α ]pyrimidin-5-one
+                              Methoxyamine        甲氧胺盐酸盐；O-甲基  Methyloxyammonium
+ 87  甲氧基胺盐酸盐                                                                                  593-56-6      CH6ClNO
+                              hydrochloride       羟胺盐酸盐            chloride
+
+                            3β -            普拉睾酮醋酸酯；5-雄  5-Androsten-3β -ol-
+      3β - 羟基- 雄甾-5- 烯-
+ 88                           Acetoxydehydroepiandrost  甾烯-3β -醇-17-酮-3-  17-one 3-acetate ；    853-23-6         C21H30O3
+    17-酮-3-醋酸酯
+                              erone            醋酸酯；醋酸去氢表雄酮  Prasteroneacetate
+
+                                                                          3β -Hydroxy-5-
+      3β -羟基孕甾-5-烯-20-  3β -Hydroxypregn-5-ene-
+ 89                           孕烯醇酮；妊娠烯醇酮  pregnen-20-one ；    145-13-1         C21H32O2
+   酮                      20-one
+                                                                               Pregnenolone
+
+                                                                     β -Hydroxy-β -
+                              Calcium   β -hydroxy-β -
+ 90   β -羟基-β -甲基丁酸钙                                                    methyl-butyrate      135236-72-5   Ca(C5H9O3)2
+                              methylbutyrate
+                                                                               calcium salt
+
+                     —  16 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                                                                           17α -Hydroxy-4-
+                                                                               pregnene-3,20-
+ 91   17α -羟基黄体酮        17α -Hydroxyprogesterone 羟孕酮                dione  ；   17α -    68-96-2         C21H30O3
+                                                                               Hydroxypregn-4-ene-
+                                                                               3,20-dione
+
+                                                                               Hydroxyprogesterone
+                                                                               acetate ；  17α -
+                                                                               Acetoxy-4-pregnene-
+                                                                               3,20-dione ；17α -
+                             17α -Hydroxy-
+ 92   17α -羟基黄体酮醋酸酯               醋酸孕酮              Hydroxy-4-pregnene-    302-23-8         C23H32O4
+                              progesterone acetate
+                                                                               3,20-dione      17-
+                                                                           acetate；4-Pregnen-
+                                                                           17α -ol-3,20-dione
+                                                                               acetate
+
+    孕甾-4-烯-3-酮-17β -  3-Oxo-4-androstene-17β -                         Progesterone
+ 93                           黄体酮羧酸                                   302-97-6         C20H28O3
+   羧酸                    carboxylic acid                                  carboxylic acid
+      11β ,21- 二羟基孕烯-  11β ,21-Dihydroxypregn-
+ 94                           皮质酮                Corticosterone         50-22-6         C21H30O4
+     3,20-二酮               4-ene-3,20-dione
+
+                                                                               7-Keto-
+                              7-Oxo-                   3β -羟基雄甾-5-烯-
+                                                                               dheaacetate ；7,17-
+ 95  7-酮基醋酸去氢表雄酮    dehydroepiandroserone    7,17-二酮-3-醋酸酯；                        1449-61-2        C21H28O4
+                                                                               Dioxoandrost-5-en-
+                              acetate            7-酮基去氢表雄酮醋酸酯
+                                                                               3-yl acetate
+
+ 96  镨                      Praseodymium                                                           7440-10-0       Pr
+
+ 97  铈                      Cerium                                                                 7440-45-1       Ce
+
+ 98  铪                      Hafnium                                                                7440-58-6       Hf
+
+                     —  17 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                                                                               20-
+                                                                               Hydroxyecdysone ；
+                                                                     β -Ecdysone；
+                                  蜕皮激素；beta-蜕皮  Hydroxyecdysone；
+ 99   β -蜕皮甾酮           β -Ecdysterone       激素；20-羟基蜕皮甾  (2β ,3β ,5β ,22R)-    5289-74-7        C27H44O7
+                            酮                    2,3,14,20,22,25-
+                                                                               hexahydroxycholest-
+                                                                         7-en-6-one；
+                                                                               Ecdysterone
+                                                                               2-Nitro-4-
+                                                                               (trifluoromethyl)be
+                              2-Nitro-4-
+                                  4-氰基-3-硝基三氟甲  nzonitrile;
+ 100  2-硝基-4-三氟甲基苯腈   trifluoromethylbenzonitr                                                778-94-9       C8H3F3N2O2
+                            基苯                  4-Cyano-3-
+                              ile
+                                                                               nitrobenzotrifluori
+                                                                               de
+
+ 101 对苯二甲醇              p-Benzenedimethanol     1,4-苯二甲醇          p-Xylylene glycol      589-29-7         C8H10O2
+
+                            p-                                               2-Hydroxy-4-
+ 102 对三氟甲基水杨酸        Trifluoromethylsalicylic  4-三氟甲基水杨酸      (trifluoromethyl)be    328-90-5        C8H5F3O3
+                              acid                                             nzoic acid
+                              3,5-Dichloro-4-oxo-                              3,5-Dichloro-4-
+      3,5- 二氯-4- 氧代-                     3,5-二氯-4-吡啶酮-1-
+ 103                           1(4H)-pyridineacetic                             pyridone-1-           56187-37-2     C7H5Cl2NO3
+    1(4H)-吡啶乙酸                  乙酸
+                              acid                                             aceticacid
+                              2-Hydroxy-3-                                     3-Methoxy-2-
+ 104  2-羟基-3-甲氧基苯甲酸                 3-甲氧基水杨酸                               877-22-5         C8H8O4
+                              methoxybenzoic acid                              hydroxybenzoic acid
+                              2-Allyloxy-3-
+    2-烯丙氧基-3-甲氧基苯
+ 105                           methoxybenzoic       acid                                              836649-59-3      C14H16O4
+   甲酸烯丙酯
+                              allyl ester
+
+                     —  18 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                              N-(2-Amino-5-
+    N-(2-氨基-5-硝基苯甲
+ 106                           nitrobenzoyl)-o-                                                       23076-31-5      C14H13N3O3
+   酰基)邻甲苯胺
+                              toluidine
+                              (Z)-2-Methoxyimino-2-
+      (Z)-2- 甲氧亚氨基-2-
+ 107                           (furyl-2-yl)acetic   acid 呋喃铵盐              SMIA                  97148-39-5      C7H10N2O4
+    (呋喃-2-基)乙酸铵
+                              ammonium salt
+                                                         2- 乙氧基-5- 氟尿嘧
+                                                                               2-Ethoxy-5-
+     2-乙氧基-5-氟-4(3H)-  4(3H)-Pyrimidinone,    2- 啶；
+ 108                                                                            fluoropyrimidin-4-    56177-80-1     C6H7FN2O2
+   嘧啶酮                  ethoxy-5-fluoro-        2-乙氧基-4-酮基-5-氟
+                                                                               (3H)-one
+                            嘧啶
+     6-氨基-5-氟-2(1H)-嘧  2(1H)-Pyrimidinone,    6-                        5-Fluorocytosin; 5-
+ 109                             5-氟胞嘧啶；氟胞嘧啶                         2022-85-7      C4H4FN3O
+   啶酮                    amino-5-fluoro-                                  Fluorocytosine
+                              2,4(1H,3H)-
+      5- 氟-2,4(1H,3H)- 嘧啶
+ 110                           Pyrimidinedione,       5- 5-氟脲嘧啶；氟尿嘧啶  5-Fluorouracil         51-21-8       C4H3FN2O2
+   二酮
+                              fluoro-
+                                                                               Anilinoacetonitrile
+                              2-
+ 111  2-苯胺基乙腈                              ；              N-   3009-97-0        C8H8N2
+                               (Phenylamino)acetonitrile
+                                                                                       Phenylglycinonitrile
+                              4-[4-                  4,4’- 氧代双苯磺酰
+                                                                  4,4’-
+      4-[4-( 氯磺酰基) 苯氧  (Chlorosulfonyl)phenoxy] 氯；对’对-氧代双苯
+ 112                                                                            Bis(chlorosulfonyl)    121-63-1      C12H8Cl2O5S2
+    基]苯-1-磺酰氯          benzene-1-sulfonyl     磺酰氯；4,4’-二(氯
+                                                                               diphenyl ether
+                              chloride          磺酰基)二苯醚
+                                                                               Dicyclopropyl
+ 113 二环丙基甲酮            Dicyclopropylmethanone  二环丙基酮                                   1121-37-5        C7H10O
+                                                                               ketone
+
+ 114 环丙腈                  Cyclopropanecarbonitrile 环丙基腈              Cyclopropyl cyanide   5500-21-0        C4H5N
+
+ 115 磷酸铑                  Rhodium phosphate                                                      67859-71-6      RhPO4
+
+                     —  19 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+
+                                                                               Manganese   alumina
+ 116  C.I.颜料红231          C.I. Pigment Red 231   锰铝桃红刚玉                                68186-99-2
+                                                                               pink corundum
+
+
+ 117 脒基硫脲                Guanyl thiourea                                  Amidinothiourea       2114-02-5       C2H6N4S
+
+
+ 118 硫酰胺                  Sulfamide                                                              7803-58-9       H4N2O2S
+                              Butanoyl   chloride,   4-                        γ -Chlorobutyroyl
+ 119  4-氯丁酰氯                                         γ -氯代丁酰氯                                4635-59-0      C4H6Cl2O
+                              chloro-                                          chloride
+                              1,2-
+ 120  1,2-苯二甲腈                   邻苯腈                Phthalonitrile         91-15-6         C8H4N2
+                              Benzenedicarbonitrile
+
+ 121  1-乙基哌嗪              1-Ethylpiperazine      N-乙基哌嗪            N-Ethylpiperazine     5308-25-8        C6H14N2
+
+ 122 十六酰氯                Hexadecanoyl chloride   棕榈酰氯              Palmitoyl chloride     112-67-4       C16H31ClO
+
+                              Benzeneacetic  acid,  α -
+ 123   (α S)-α -羟基-苯乙酸                   L-扁桃酸              L-Mandelic acid       17199-29-0       C8H8O3
+                              hydroxy-, (α S)-
+ 124  2-甲基哌嗪              Piperazine, 2-methyl-                                                   109-07-9         C5H12N2
+
+                              1,2-Ethanediamine,     N-                        Ethylenediamine, N-
+ 125  N-乙基-1,2-乙二胺                   N-乙基乙二胺                                 110-72-5         C4H12N2
+                              ethyl-                                           ethyl-
+ 126  3-氯-1-丙炔             1-Propyne, 3-chloro-                                                    624-65-7       C3H3Cl
+ 127  5-羟基-2-戊酮           5-Hydroxypentan-2-one   乙酰正丙醇            3-Acetyl-1-propanol   1071-73-4        C5H10O2
+ 128  2,3-二甲基-2-丁烯       2-Butene, 2,3-dimethyl-                                                 563-79-1          C6H12
+                              Hydrocarbons,           C4,
+   制备乙烯的副产物的C4
+ 129                           ethylene-manuf.-by-                                                    68476-52-8
+   烃
+                              product
+                              1-Propanamine,       N,N-
+ 130  N,N-二甲基-1-丙胺                 二甲基丙胺            Dimethylpropylamine    926-63-6         C5H13N
+                              dimethyl-
+                     —  20 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+
+ 131  1-乙基哌啶              Piperidine, 1-ethyl-    N-乙基哌啶            N-Ethylpiperidine      766-09-6         C7H15N
+
+                              3-
+ 132  3-三氟甲基苯甲醛        (Trifluoromethyl)benzald                                                454-89-7        C8H5F3O
+                              ehyde
+                              2-Nitro-3-methylbenzoic
+ 133  2-硝基-3-甲基苯甲酸                                                                            5437-38-7       C8H7NO4
+                              acid
+
+                              2-Hydroxy-6-
+                                                                               Ethyl  2-hydroxy-6-
+    2-羟基-6-(三氟甲基)-  (trifluoromethyl)-3-    2-羟基-6-三氟甲基烟
+ 134                                                                            (trifluoromethyl)ni  116548-02-8     C9H8F3NO3
+    3-吡啶甲酸乙酯          pyridinecarboxylic   acid 酸乙酯
+                                                                               cotinate
+                              ethyl ester
+
+                              1-Aminooxy-propan-2-ol
+ 135  1-氨氧基-2-丙醇盐酸盐                                                                         950595-72-9   C3H9NO2·HCl
+                              hydrochloride
+
+                              Methyl        2-fluoro-6-
+ 136  2-氟-6-羟基苯甲酸甲酯                                                                          72373-81-0      C8H7FO3
+                              hydroxybenzoate
+
+     2-(3,4-二氟苯基)-1,3-  2-(3,4-Difluorophenyl)-
+ 137                                                                                                 773101-62-5      C9H8F2O2
+   二氧戊环                1,3-dioxolane
+
+                              1-(4-Chlorophenyl)-2-                            1,1'-Biphenyl,  4'-
+ 138  1-(4-氯苯基)-2-硝基苯                                                                          6271-80-3     C12H8ClNO2
+                              nitro-benzene                                    chloro-2-nitro-
+                              N-methoxy-1-(2,4,6-                              Benzeneethanamine,
+      N- 甲氧基-1-(2,4,6- 三                                                                        1228284-78-
+ 139                           trichlorophenyl)-propan-                         2,4,6-trichloro-N-                      C10H12Cl3NO
+    氯苯基)-2-丙胺                                                                                     3
+                              2-amine                                         methoxy-α -methyl-
+                              3-(Dimethylamino)-2-
+ 140  3-(二甲氨基)丙烯腈                                                                             2407-68-3        C5H8N2
+                              propenenitrile
+                              1-(Dichloromethyl)-2-
+ 141 邻三氟甲基二氯苄        (trifluoromethyl)-                                                      707-72-2       C8H5Cl2F3
+                              benzene
+
+                     —  21 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                              2-(1-Chlorocyclopropyl)-
+      2-(2- 氯苄基)-2-(1- 氯  2-[(2-
+ 142                                                                                                 134818-68-1     C12H12Cl2O
+   环丙基)环氧乙烷         chlorophenyl)methyl]-
+                              oxirane
+                              (5-Bromo-2-chloro-                               4-Pyrimidinamine,
+    5-溴-2-氯-4-环戊胺基-
+ 143                           pyrimidin-4-yl)-                                 5-bromo-2-chloro-N-  733039-20-8   C9H11BrClN3
+   嘧啶
+                              cyclopentyl-amine                                cyclopentyl-
+                                                                               Iodine,
+ 144 碘苯二乙酸              Iodobenzene diacetate                            bis(acetato-          3240-34-4       C10H11IO4
+                                                                               κ O)phenyl-
+                              (S)-2-N-(1-Oxopentyl)-N-                         L-Valine,     N-(1-
+     (S)-2-N-(1-氧代戊基)-
+                              {[2'-(1H-tetrazol-5-yl)-                         oxopentyl)-N-[[2'-
+      N-{[2'–(1H- 四唑-5-
+                              1,1'-biphenyl-4-                                 (2H-tetrazol-5-
+ 145  基)-1,1'-联苯-4-基]甲                                                                        137863-20-8     C31H35N5O3
+                              yl]methyl}amino-3-                               yl)[1,1'-biphenyl]-
+   基}氨基-3-甲基丁酸苯
+                              methylbutyric        acid                        4-yl]methyl]-,
+   甲酯
+                              phenylmethyl ester                               phenylmethyl ester
+    4-甲氧基-2-亚甲基-4-  4-Methoxy-2-methylene-4-
+ 146                           衣康酸单甲酯                                 7338-27-4        C6H8O4
+   氧代丁酸                oxobutanoic acid
+                              1-(2-Chlorophenyl)-2-                            Ethanone,     1-(2-
+     1-(2-氯苯基)-2-(1H-四                                                                        1259059-68-
+ 147                           (1H-tetrazol-1-                                  chlorophenyl)-2-                        C9H7ClN4O
+   氮唑基)乙酮                                                                                        1
+                              yl)ethanone                                      (1H-tetrazol-1-yl)-
+                                                                               3-
+    2,5-二氯-4,6-二甲基烟  2,5-Dichloro-4,6-                                Pyridinecarbonitril
+ 148                                                                                                 91591-63-8     C8H6Cl2N2
+   腈                      dimethylnicotinonitrile                          e,    2,5-dichloro-
+                                                                               4,6-dimethyl-
+
+ 149 碘酸钙                  Calcium iodate                                                         7789-80-2     Ca(IO3)2
+
+
+                     —  22 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                                                                               Carbonochloridic
+ 150 氯甲酸苯酯              Phenyl Chloroformate   苯基氯甲酸酯                                 1885-14-9      C7H5ClO2
+                                                                               acid, phenyl ester
+
+                              4,5-Epoxycyclohexane-
+    4,5-环氧环己烷-1,2-二
+ 151                           1,2-dicarboxylic     acid                                              25293-64-5       C14H18O7
+   甲酸二缩水甘油酯
+                              diglycidyl ester
+
+                              Acetyl dipeptide-1 cetyl
+ 152  乙酰基二肽-1 鲸蜡酯                                                                           196604-48-5     C33H57N5O5
+                              ester
+
+                              Reaction   mass   of   2-
+   2-己基癸醇，2-己基十  hexyldecan-1-ol  and  2-
+ 153  二醇，2-辛基癸醇及2-  hexyldodecan-1-ol and 2-                                                 9560
+   辛基十二醇的反应产物    octyldecan-1-ol  and  2-
+                              octyldodecan-1-ol
+
+
+                                                                               3,4-Dimethyl-N-
+                                                                               (pentan-3-
+                                                                               yl)aniline;
+                                                                               Benzenamine,  N-(1-
+     N-(1-乙基丙基)-3,4-二  N-(1-ethylpropyl)-3,4-
+ 154                                                                            ethylpropyl)-3,4-     56038-89-2       C13H21N
+   甲基苯胺                xylidine
+                                                                               dimethyl-;
+                                                                               Benzenamine,  N-(1-
+                                                                               ethylpropyl)-4,5-
+                                                                               dimethyl-
+
+
+
+ 155 铝酸钙                  Calcium aluminate                                                      12042-68-1      Al2CaO4
+
+
+                     —  23 —
+
+CAS 号或
+序号   中 文 名 称      英 文 名 称     中 文 别 名    英 文 别 名          分 子 式
+                                                   流水号
+                              Disodium  (2S,5R,6R)-3,3-
+     (2S,5R,6R)-3,3-二甲基  dimethyl-7-oxo-6-[(R)-2-
+    -6-(2-苯基-2-磺酸基乙  phenyl-2-         格达西林；磺西林；磺
+                                                                                                                                                         C16H16N2Na2O7
+ 156  酰氨基)-7-氧代-4-硫杂  sulfonatoacetamido]-4-  苄青霉素钠；磺苄西林  Sulbenicillinsodium   28002-18-8
+                                                                                                                                                           S2
+    -1-氮杂双环[3.2.0]庚  thia-           钠
+    烷-2-甲酸二钠盐         azabicyclo[3.2.0]heptane
+                              -2-carboxylate
+
+
+
+
+
+                     —  24 —
