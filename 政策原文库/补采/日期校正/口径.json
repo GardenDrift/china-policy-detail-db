@@ -1,0 +1,29 @@
+{
+  "source_revision": "3f09ec2e22762abaef0dfb665c4a9722480d803c",
+  "base_revision": "f0b68efb74f697dfb6ae5fd6d743247073b01de3",
+  "source_sha256": "c1d0a8537a2d273984ab7f4436c2f72c30bc0029ee04d95d2b0b76a08bd66781",
+  "join": "政策ID",
+  "scope": "原索引国务院文件及部门文件。保留原始发布日期。建议分析年仅为研究分组，不能当作核定成文日。公报和解读不推定政策签发日期。",
+  "basis": {
+    "signed_YYYYMMDD": "原件落款",
+    "ptime+number": "北京时间 raw_ptime 与文号年份一致",
+    "number_only": "仅文号年份，待核",
+    "ptime_only": "仅有原始候选时间，待核",
+    "review": "文号年与时间戳冲突，暂留空",
+    "unknown": "信息不足，暂留空"
+  },
+  "evidence": {
+    "bumenfile:21400887": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202312/t20231229_1363000.html",
+    "bumenfile:26147513": "https://www.ndrc.gov.cn/xwdt/tzgg/202605/t20260520_1405314.html"
+  },
+  "counts": {
+    "ptime_only": 1559,
+    "ptime+number": 16061,
+    "adjusted": 4213,
+    "unknown": 30,
+    "review": 42,
+    "signed_20260514": 1,
+    "number_only": 16,
+    "signed_20231225": 1
+  }
+}
